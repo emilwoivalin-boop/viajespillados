@@ -1,6 +1,21 @@
 [
  {
   "kind": "photos",
+  "title": "Ofertas: Santiago de Chile",
+  "files": [
+   "instagram/img/santiago-de-chile-2026-11-28-1379041.jpg"
+  ],
+  "caption": "📍 Santiago de Chile, Chile\n\nSube al cerro San Cristóbal, visita viñedos del valle del Maipo y escápate a los cerros de colores de Valparaíso.\n\n💡 Dato: De junio a agosto puedes esquiar a menos de 2 horas de la ciudad.\n\n¿Con quién irías? 👇\nVuelos baratos desde Bogotá en viajespillados.com ✈️\n\n#santiagodechile #chile #viajes #quehacer #viajespillados",
+  "yt_title": "Qué hacer en Santiago de Chile, Chile ✈️",
+  "instagram": "https://www.instagram.com/p/DgTDVlPo1M2/",
+  "at": "2026-11-28 14:54",
+  "id": "photos-2026-11-28 14:54",
+  "destinos": [
+   "Santiago de Chile"
+  ]
+ },
+ {
+  "kind": "photos",
   "title": "Ofertas: San Andrés",
   "files": [
    "instagram/img/san-andres-2026-11-27-176300.jpg"
@@ -940,22 +955,6 @@
   "destinos": [
    "San Juan",
    "Punta Cana"
-  ]
- },
- {
-  "kind": "video",
-  "title": "Reel: 7 días en Caracas",
-  "files": [
-   "reels/caracas-2027-04-01/reel.mp4",
-   "reels/caracas-2027-04-01/cover_ig.jpg"
-  ],
-  "caption": "📍 Caracas, Venezuela\n\nSube en teleférico al Ávila, recorre el centro histórico y vuela al archipiélago de Los Roques.\n\n💡 Dato: Revisa los requisitos de entrada vigentes y lleva dólares en efectivo.\n\n¿Con quién irías? 👇\nVuelos baratos desde Bogotá en viajespillados.com ✈️\n\n#caracas #venezuela #viajes #quehacer #viajespillados",
-  "yt_title": "Qué hacer en Caracas, Venezuela ✈️",
-  "instagram": "https://www.instagram.com/reel/DfVGj6pDSYf/",
-  "at": "2026-11-04 13:29",
-  "id": "video-2026-11-04 13:29",
-  "destinos": [
-   "Caracas"
   ]
  }
 ]
