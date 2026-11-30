@@ -40,6 +40,11 @@ import stickman  # noqa: E402
 W, H, FPS = 1080, 1920, 30
 YELLOW, NAVY, WHITE, CORAL = (255, 198, 49), (20, 34, 59), (255, 255, 255), (255, 90, 78)
 BLUR = {"hook": 46, "clue1": 46, "clue2": 30, "clue3": 16, "pause": 16, "reveal": 0}
+TXT = {"es": {"title": "¿ADIVINA EL DESTINO?", "clue": "PISTA", "photo": "Foto", "answer": "¡ES {}!",
+              "cover": ["¿ADIVINAS", "EL DESTINO?"], "chip": "3 PISTAS · 1 OFERTA"},
+       "en": {"title": "GUESS THE DESTINATION", "clue": "CLUE", "photo": "Photo", "answer": "IT'S {}!",
+              "cover": ["CAN YOU GUESS", "THE DESTINATION?"], "chip": "3 CLUES · 1 DEAL"}}
+T = dict(TXT["es"])
 UA = {"User-Agent": "ViajesPilladosBot/1.0 (https://viajespillados.com; reels)"}
 
 
@@ -188,7 +193,7 @@ def progress_img(done, current):
 def credit_layer(text):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if text:
-        ImageDraw.Draw(im).text((W - 30, H - 26), "Foto: " + text, font=ig.font("SemiBold", 20),
+        ImageDraw.Draw(im).text((W - 30, H - 26), T["photo"] + ": " + text, font=ig.font("SemiBold", 20),
                                 fill=(255, 255, 255, 200), anchor="rs")
     return im
 
@@ -233,6 +238,7 @@ def voice_all(sb, work, dry):
 def render(rid, dry=False):
     base = base_dir(rid)
     sb = json.load(open(os.path.join(base, "storyboard.json")))
+    T.update(TXT[sb.get("lang", "es")])
     work = f"/tmp/guess-{rid}"
     os.makedirs(work, exist_ok=True)
     photo = load_photo(sb, base, dry)
@@ -249,7 +255,7 @@ def render(rid, dry=False):
             keys.append(sc["kind"])
     top = top_layer()
     credit = credit_layer(sb.get("credit"))
-    title = pill_img(sb.get("title", "¿ADIVINA EL DESTINO?"), ig.font("Black", 58), YELLOW, NAVY, padx=44, h=110)
+    title = pill_img(sb.get("title", T["title"]), ig.font("Black", 58), YELLOW, NAVY, padx=44, h=110)
 
     # end card (the deal), with the owner's flight screenshots when the offer has them
     end = dict(sb.get("end") or {})
@@ -257,8 +263,9 @@ def render(rid, dry=False):
     endcard = os.path.join(work, "endcard.png")
     reel.end_png({**end, "cta": end.get("cta", "viajespillados.com")}, endcard, shots)
     endcard = Image.open(endcard).convert("RGBA")
-    answer = shadow_text(f"¡ES {sb['answer'].upper()}!", ig.fit_font(ImageDraw.Draw(Image.new("RGB", (1, 1))),
-                         f"¡ES {sb['answer'].upper()}!", "Black", 150, W - 140, 80), YELLOW, 10)
+    ans = T["answer"].format(sb["answer"].upper())
+    answer = shadow_text(ans, ig.fit_font(ImageDraw.Draw(Image.new("RGB", (1, 1))), ans, "Black", 150, W - 140, 80),
+                         YELLOW, 10)
 
     # stick man: one move per scene
     stick_moves = {"hook": "shrug", "clue": "teach", "pause": "shrug", "reveal": "celebrate"}
@@ -357,7 +364,7 @@ def render(rid, dry=False):
             fr.alpha_composite(chip_cache[pk], (0, 390))
         if sc["kind"] == "clue":
             n = int(key[-1])
-            chip = chip_cache.setdefault(("pista", n), pill_img(f"PISTA {n}", ig.font("Black", 64), WHITE, NAVY, padx=46))
+            chip = chip_cache.setdefault(("pista", n), pill_img(f"{T['clue']} {n}", ig.font("Black", 64), WHITE, NAVY, padx=46))
             paste_scaled(fr, chip, W / 2, 600, pop(lt))
             # countdown bar while you think
             frac = max(0.0, 1 - lt / tm["dur"])
@@ -414,12 +421,12 @@ def make_cover(sb, levels, title, path):
     img = levels[BLUR["clue2"]].copy()
     img.alpha_composite(top_layer())
     d = ImageDraw.Draw(img)
-    big = ig.fit_font(d, "¿ADIVINAS", "Black", 150, W - 120, 80)
-    for k, line in enumerate(["¿ADIVINAS", "EL DESTINO?"]):
-        im = shadow_text(line, ig.fit_font(d, line, "Black", 150, W - 120, 80), WHITE if k == 0 else YELLOW, 10)
+    big = ig.fit_font(d, max(T["cover"], key=len), "Black", 150, W - 120, 80)
+    for k, line in enumerate(T["cover"]):
+        im = shadow_text(line, big, WHITE if k == 0 else YELLOW, 10)
         img.alpha_composite(im, ((W - im.width) // 2, 330 + k * (big.size + 30)))
     paste_scaled(img, sticker("❓", 360), W / 2, 1060, 1.0)
-    chip = pill_img("3 PISTAS · 1 OFERTA", ig.font("Black", 56), WHITE, NAVY, padx=44)
+    chip = pill_img(T["chip"], ig.font("Black", 56), WHITE, NAVY, padx=44)
     img.alpha_composite(chip, ((W - chip.width) // 2, 1270))
     fig = next(stickman.frames("shrug", 12, FPS, x0=0.85, x1=0.85, feet=int(0.93 * H), size=280, facing=-1, band_h=H,
                                patch=True), None)

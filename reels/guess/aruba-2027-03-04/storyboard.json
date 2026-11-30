@@ -6,24 +6,116 @@
  "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fofoti_Tree%2C_Eagle_Beach%2C_Aruba_%2828568601953%29.jpg?width=1080",
  "credit": "Jason Boldero / Wikimedia Commons, CC BY 2.0",
  "answer": "Aruba",
- "offer": {"sheet_row": 119, "destino": "Aruba", "precio": 890930, "fechas": "2027-03-04/2027-03-07"},
+ "offer": {
+  "sheet_row": 119,
+  "destino": "Aruba",
+  "precio": 890930,
+  "fechas": "2027-03-04/2027-03-07"
+ },
  "scenes": [
-  {"kind": "hook", "text": "¿Adivinas a dónde vamos? Tienes tres pistas.",
-   "stickers": [{"emoji": "❓", "at": "Adivinas", "x": 0.5, "y": 0.5, "size": 340}]},
-  {"kind": "clue", "text": "Pista uno: aquí te reciben con un «Bon bini», que significa bienvenido.",
-   "stickers": [{"emoji": "👋", "at": "Bon", "x": 0.32, "y": 0.47, "size": 250},
-                {"emoji": "💬", "at": "bienvenido", "x": 0.68, "y": 0.41, "size": 210}]},
-  {"kind": "clue", "text": "Pista dos: pagas con florines, y los árboles crecen torcidos por el viento.",
-   "stickers": [{"emoji": "💰", "at": "florines", "x": 0.24, "y": 0.45, "size": 220},
-                {"emoji": "🌳", "at": "árboles", "x": 0.52, "y": 0.53, "size": 240},
-                {"emoji": "💨", "at": "viento", "x": 0.79, "y": 0.42, "size": 200}]},
-  {"kind": "clue", "text": "Pista tres: es una isla del Reino de los Países Bajos, a menos de 30 kilómetros de Venezuela.",
-   "stickers": [{"emoji": "🏝", "at": "isla", "x": 0.3, "y": 0.48, "size": 250},
-                {"emoji": "🇳🇱", "at": "Países", "x": 0.7, "y": 0.42, "size": 210}]},
-  {"kind": "pause", "text": "¿Ya sabes? Escríbelo en los comentarios. Tres, dos, uno.", "count": ["Tres", "dos", "uno"]},
-  {"kind": "reveal", "text": "¡Es Aruba! ¿Le atinaste? Vuelos directos desde 891 mil pesos, ida y vuelta.", "card_at": "Vuelos"}
+  {
+   "kind": "hook",
+   "text": "¿Adivinas a dónde vamos? Tienes tres pistas.",
+   "stickers": [
+    {
+     "emoji": "❓",
+     "at": "Adivinas",
+     "x": 0.5,
+     "y": 0.5,
+     "size": 340
+    }
+   ]
+  },
+  {
+   "kind": "clue",
+   "text": "Pista uno: aquí te reciben con un «Bon bini», que significa bienvenido.",
+   "stickers": [
+    {
+     "emoji": "👋",
+     "at": "Bon",
+     "x": 0.32,
+     "y": 0.47,
+     "size": 250
+    },
+    {
+     "emoji": "💬",
+     "at": "bienvenido",
+     "x": 0.68,
+     "y": 0.41,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "kind": "clue",
+   "text": "Pista dos: pagas con florines, y los árboles crecen torcidos por el viento.",
+   "stickers": [
+    {
+     "emoji": "💰",
+     "at": "florines",
+     "x": 0.24,
+     "y": 0.45,
+     "size": 220
+    },
+    {
+     "emoji": "🌳",
+     "at": "árboles",
+     "x": 0.52,
+     "y": 0.53,
+     "size": 240
+    },
+    {
+     "emoji": "💨",
+     "at": "viento",
+     "x": 0.79,
+     "y": 0.42,
+     "size": 200
+    }
+   ]
+  },
+  {
+   "kind": "clue",
+   "text": "Pista tres: es una isla del Reino de los Países Bajos, a menos de 30 kilómetros de Venezuela.",
+   "stickers": [
+    {
+     "emoji": "🏝",
+     "at": "isla",
+     "x": 0.3,
+     "y": 0.48,
+     "size": 250
+    },
+    {
+     "emoji": "🇳🇱",
+     "at": "Países",
+     "x": 0.7,
+     "y": 0.42,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "kind": "pause",
+   "text": "¿Ya sabes? Tres, dos, uno.",
+   "count": [
+    "Tres",
+    "dos",
+    "uno"
+   ]
+  },
+  {
+   "kind": "reveal",
+   "text": "¡Es Aruba! Vuelos directos desde 891 mil pesos, ida y vuelta. ¿Le atinaste? ¡Cuéntanos en los comentarios!",
+   "card_at": "Vuelos"
+  }
  ],
- "end": {"title": "Aruba", "airline": "Wingo · directo", "price": "$890.930", "detail": "ida y vuelta · jue 4 – dom 7 mar"},
+ "end": {
+  "title": "Aruba",
+  "airline": "Wingo · directo",
+  "price": "$890.930",
+  "detail": "ida y vuelta · jue 4 – dom 7 mar",
+  "cta": "¿Le atinaste? ¡Comenta!",
+  "small": "viajespillados.com"
+ },
  "captura": "https://drive.google.com/file/d/1p7cVza6LxcQw2TWIkxxm2Do0ahlPJFti/view",
- "caption": "¿Adivinaste el destino? 🤔 Tres pistas, y la respuesta está al final del video.\n\nEscribe tu respuesta en los comentarios antes de ver el final 👀 y etiqueta a quien se iría contigo.\n\nVuelos baratos desde Bogotá en viajespillados.com (link en la bio).\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #adivinaeldestino #viajarbarato"
+ "caption": "¿Adivinas el destino? 🤔 Tres pistas, y la respuesta está al final del video.\n\n¿Le atinaste? Cuéntanos en los comentarios 👇\n\nVuelos baratos desde Bogotá en viajespillados.com (link en la bio).\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #adivinaeldestino #viajarbarato"
 }

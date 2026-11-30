@@ -1,0 +1,122 @@
+{
+ "id": "aruba-2027-03-04-en",
+ "kind": "guess",
+ "lang": "en",
+ "voice": "en-US-BrianNeural",
+ "rate": "+10%",
+ "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fofoti_Tree%2C_Eagle_Beach%2C_Aruba_%2828568601953%29.jpg?width=1080",
+ "credit": "Jason Boldero / Wikimedia Commons, CC BY 2.0",
+ "answer": "Aruba",
+ "offer": {
+  "sheet_row": 119,
+  "destino": "Aruba",
+  "precio": 890930,
+  "fechas": "2027-03-04/2027-03-07"
+ },
+ "scenes": [
+  {
+   "kind": "hook",
+   "text": "Can you guess where we're going? You get three clues.",
+   "stickers": [
+    {
+     "emoji": "❓",
+     "at": "guess",
+     "x": 0.5,
+     "y": 0.5,
+     "size": 340
+    }
+   ]
+  },
+  {
+   "kind": "clue",
+   "text": "Clue one: the locals welcome you with a \"Bon bini\".",
+   "stickers": [
+    {
+     "emoji": "👋",
+     "at": "welcome",
+     "x": 0.32,
+     "y": 0.47,
+     "size": 250
+    },
+    {
+     "emoji": "💬",
+     "at": "Bon",
+     "x": 0.68,
+     "y": 0.41,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "kind": "clue",
+   "text": "Clue two: you pay with florins, and the trees grow bent by the wind.",
+   "stickers": [
+    {
+     "emoji": "💰",
+     "at": "florins",
+     "x": 0.24,
+     "y": 0.45,
+     "size": 220
+    },
+    {
+     "emoji": "🌳",
+     "at": "trees",
+     "x": 0.52,
+     "y": 0.53,
+     "size": 240
+    },
+    {
+     "emoji": "💨",
+     "at": "wind",
+     "x": 0.79,
+     "y": 0.42,
+     "size": 200
+    }
+   ]
+  },
+  {
+   "kind": "clue",
+   "text": "Clue three: it's an island in the Kingdom of the Netherlands, less than 30 kilometers from Venezuela.",
+   "stickers": [
+    {
+     "emoji": "🏝",
+     "at": "island",
+     "x": 0.3,
+     "y": 0.48,
+     "size": 250
+    },
+    {
+     "emoji": "🇳🇱",
+     "at": "Netherlands",
+     "x": 0.7,
+     "y": 0.42,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "kind": "pause",
+   "text": "Got it? Three, two, one.",
+   "count": [
+    "Three",
+    "two",
+    "one"
+   ]
+  },
+  {
+   "kind": "reveal",
+   "text": "It's Aruba! Nonstop flights from Bogotá for 891 thousand pesos, round trip. Did you get it right? Tell us in the comments!",
+   "card_at": "Nonstop"
+  }
+ ],
+ "end": {
+  "title": "Aruba",
+  "airline": "Wingo · nonstop from Bogotá",
+  "price": "COP 890,930",
+  "detail": "round trip · Thu Mar 4 – Sun Mar 7",
+  "cta": "Got it right? Comment below!",
+  "small": "viajespillados.com"
+ },
+ "captura": "https://drive.google.com/file/d/1p7cVza6LxcQw2TWIkxxm2Do0ahlPJFti/view",
+ "caption": "Can you guess the destination? 🤔 Three clues, and the answer is at the end of the video.\n\nGot it right? Tell us in the comments 👇\n\nCheap flights from Bogotá at viajespillados.com (link in bio).\n\n#guessthedestination #travelquiz #viajespillados #cheapflights #travel"
+}
