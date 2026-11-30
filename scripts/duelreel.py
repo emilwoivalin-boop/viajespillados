@@ -216,12 +216,12 @@ def single_image(o, p, n, path):
     d = ImageDraw.Draw(img)
     y = 520
     pill(d, W / 2, y, f"OPCIÓN {n}", ig.font("Black", 48), YELLOW, NAVY); y += 110
-    ig.draw_text_with_shadow(img, (W // 2, y), o["destino"], ig.fit_font(d, o["destino"], "Black", 110, W - 90, 60),
+    ig.draw_text_with_shadow(img, (W // 2, y), o["destino"], ig.fit_font(d, o["destino"], "Black", 110, W - 180, 60),
                              "white", anchor="mm"); y += 110
     ig.draw_text_with_shadow(img, (W // 2, y), ig.cop(o["precio_num"]), ig.font("Black", 96), YELLOW, anchor="mm")
     y += 100
     sub = " · ".join(x for x in [o["tipo"], o["escalas"], ig.dates_short(o)] if x)
-    ig.draw_text_with_shadow(img, (W // 2, y), sub, ig.fit_font(d, sub, "Bold", 46, W - 100, 30), "white", anchor="mm")
+    ig.draw_text_with_shadow(img, (W // 2, y), sub, ig.fit_font(d, sub, "Bold", 46, W - 180, 30), "white", anchor="mm")
     if ig.no_days_off(o):
         y += 90
         pill(ImageDraw.Draw(img), W / 2, y, "SIN PEDIR DÍAS LIBRES", ig.font("Black", 38), WHITE, NAVY)
@@ -250,7 +250,7 @@ def final_image(a, b, pa, pb, path):
         sub = " · ".join(x for x in [o["tipo"], o["escalas"], ig.dates_short(o)] if x)
         d.text((250, y + 74), sub, font=ig.fit_font(d, sub, "SemiBold", 36, W - 370, 24), fill=NAVY, anchor="lm")
     d = ImageDraw.Draw(img)
-    pill(d, W / 2, 1290, "Comenta 1 o 2", ig.font("Black", 60), YELLOW, NAVY, padx=46)
+    pill(d, W / 2, 1270, "Comenta 1 o 2", ig.font("Black", 60), YELLOW, NAVY, padx=46)
     credit(img, " · ".join(c for c in dict.fromkeys([a.get("credito"), b.get("credito")]) if c))
     img.convert("RGB").save(path, "JPEG", quality=92)
     return path
@@ -279,6 +279,7 @@ def build(a, b):
         "voice": "es-CO-SalomeNeural",
         "rate": "+22%",
         "pad": 0.25,
+        "zoom": 0.035,                             # gentle: the names and prices are part of the pictures
         "banner": {"logo": True},
         "caption_margin": 330,
         "scenes": [
@@ -293,7 +294,7 @@ def build(a, b):
             {"text": "¿Uno o dos? Comenta cuál eliges y etiqueta a quien te llevarías. "
                      "Los vuelos están en viajespillados punto com.", "hold": 0.8,
              "media": {"type": "file", "path": rel("final.jpg")},
-             "stick": {"action": "celebrate", "x0": 0.5, "y": 0.86, "size": 300}},
+             "stick": {"action": "celebrate", "x0": 0.85, "y": 0.86, "size": 280, "facing": -1}},
         ],
         "caption": caption(a, b),
         "yt_title": f"¿{a['destino']} o {b['destino']}? Mismo precio desde Bogotá ✈️",
