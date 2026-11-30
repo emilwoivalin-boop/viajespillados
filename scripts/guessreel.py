@@ -296,14 +296,18 @@ def render(rid, dry=False):
             sfx.append((t0 + tm["dur"] - 0.8, "drumroll", 0.28))
         if sc["kind"] == "reveal":
             sfx.append((t0, "tada", 0.32))
-            sc["_card"] = word_at(tm["words"], sc.get("card_at", "Vuelos"), 1.4)
+            sc["_card"] = max(sc.get("answer_min", 1.8), word_at(tm["words"], sc.get("card_at", "Vuelos"), 1.4))
             sfx.append((t0 + sc["_card"], "whoosh", 0.2))
             sfx.append((t0 + sc["_card"] + 0.6, "coin", 0.26))
 
     # subtitles
     subs = []
     for sc, tm in zip(scenes, timing):
-        subs += reel.chunk_words(reel.attach_punctuation(tm["words"], sc["text"]), tm["start"])
+        ch = reel.chunk_words(reel.attach_punctuation(tm["words"], sc["text"]), tm["start"])
+        if sc["kind"] == "reveal":                 # no captions over the price card (its own call to action says it)
+            cut = tm["start"] + sc["_card"]
+            ch = [(a, min(b, cut), x) for a, b, x in ch if a < cut]
+        subs += ch
     ass = os.path.join(work, "subs.ass")
     reel.subtitles(subs, ass, sb.get("caption_margin", 300))
 
