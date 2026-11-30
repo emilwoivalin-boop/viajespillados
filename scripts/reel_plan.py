@@ -5,7 +5,7 @@ same structure as the approved Aruba Reel, and makes a quick placement preview.
     python scripts/reel_plan.py preview <id>    # contact sheet of every scene with stick man + sticker
     python scripts/reel_plan.py info <ida> <vuelta>   # Spanish dates + workdays off, for writing the plan
     python scripts/reel_plan.py buddy [<YYYY-MM-DD>]  # "yes" if today's Reel is a travel-buddy Reel (every third)
-    python scripts/reel_plan.py kind [<YYYY-MM-DD>]   # "facts" (fact Reel day, every other day) or "plan"
+    python scripts/reel_plan.py kind [<YYYY-MM-DD>]   # "plan", "facts" or "guess" (3-day cycle from 1 Dec 2026)
 
 plan.json (written by the morning task, completed by the build task):
 {
@@ -90,14 +90,20 @@ def buddy_next(today=None):
     actually made (statuses other than skipped) has the travel buddy."""
     today = today or reel_day()
     daily = json.load(open(os.path.join(ROOT, "reels", "daily.json")))
-    made = sum(1 for k, v in daily.items() if k < today and v.get("status") != "skipped")
+    # only travel-plan Reels count (fact and guess Reels have no buddy): every third plan Reel
+    made = sum(1 for k, v in daily.items() if k < today and v.get("status") != "skipped"
+               and v.get("kind", "plan") == "plan")
     return (made + 1) % 3 == 0
 
 
 def reel_kind(day=None):
     """Owner's rule (Nov 2026): every other day the daily Reel is a fact Reel ("datos curiosos" on a map, scripts/
-    factreel.py) instead of the travel-plan Reel. Odd day numbers since 0001-01-01 (13 Nov 2026, 15 Nov…) = facts."""
+    factreel.py) instead of the travel-plan Reel. Odd day numbers since 0001-01-01 (13 Nov 2026, 15 Nov…) = facts.
+    From the Reel day 1 Dec 2026 (owner's rule, 30 Nov 2026) a three-day cycle: travel plan → fact Reel →
+    "adivina el destino" (scripts/guessreel.py) → repeat; 30 Nov 2026 was a plan day."""
     d = date.fromisoformat(day or reel_day())
+    if d >= date(2026, 12, 1):
+        return ["plan", "facts", "guess"][(d - date(2026, 11, 30)).days % 3]
     return "facts" if d.toordinal() % 2 == 1 else "plan"
 
 

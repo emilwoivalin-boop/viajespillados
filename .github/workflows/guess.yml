@@ -1,12 +1,12 @@
 name: Reel – adivina el destino
 
 # "Adivina el destino" Reels (scripts/guessreel.py): reels/guess/<id>/storyboard.json → reel.mp4.
-# For now only renders (vista previa); nothing is posted.
+# Renders only (step A on "guess" days, every third day); step C (reel.yml daily-post) posts it at 8:14.
 on:
   workflow_dispatch:
     inputs:
       id:
-        description: "Carpeta en reels/guess/ (ej. aruba-2027-03-04)"
+        description: "Carpeta en reels/ (ej. aruba-2027-03-04; ejemplos: guess/aruba-2027-03-04)"
         required: true
 
 permissions:

@@ -47,9 +47,11 @@ Common facts
   `python scripts/reel_plan.py build <id>` (plan.json → storyboard.json), `python scripts/reel_plan.py preview <id> <out.jpg>`
   (one frame per scene with stick man + sticker – look at it with the Read tool).
 
-**Every other day it is a FACT REEL instead (owner's rule, from 13 Nov 2026):** `python scripts/reel_plan.py kind`
-prints `facts` or `plan` for today. On `facts` days step A follows section **F · fact Reel day** below (it makes and renders
-the whole video, no Picsart), step B does nothing, and step C posts it at 8:14 exactly like the travel-plan Reel.
+**Three-day cycle (owner's rule, from the Reel day 1 Dec 2026):** travel-plan Reel → FACT Reel → "ADIVINA EL DESTINO"
+Reel → repeat. `python scripts/reel_plan.py kind` prints `plan`, `facts` or `guess` for today. On `facts` days step A follows
+section **F · fact Reel day**, on `guess` days section **G · adivina el destino** (both make and render the whole video, no
+Picsart); step B only re-renders them if the owner added flight screenshots, and step C posts them at 8:14 exactly like the
+travel-plan Reel. The travel buddy appears in every third travel-plan Reel (fact and guess Reels never count).
 
 ---------------------------------------------------------------------------------------------------
 
@@ -347,6 +349,45 @@ or pulls back over the city with emoji stickers and a big number – the stick m
    storyboard caption and `cover_ig.jpg`, the teaser cover without price).
 6. **Final output** (short, Spanish): "Hoy toca Reel de datos curiosos: <Destino>", the 5 facts in one line each, the offer
    (fechas, precio, why it was picked – Reel score) and "Se publica mañana a las 8:14". Send the contact sheet if you can.
+
+## G · adivina el destino (step A on `guess` days)
+
+A ~35 s quiz Reel approved by the owner (30 Nov 2026; reference: `reels/guess/aruba-2027-03-04/reel.mp4`): the offer's photo,
+heavily blurred, gets sharper with each of **3 clues** (hard → medium → easy), each clue with a "PISTA n" tag, emoji
+stickers that pop on the key words, a countdown bar and a ticking clock; then "¿Ya sabes? Tres, dos, uno" with a drum roll,
+the reveal "¡ES <DESTINO>!" on the sharp photo, and the price card with the owner's flight screenshots and the call to action
+"¿Le atinaste? ¡Comenta!". No "write your guess in the comments" line before the reveal (owner's rule). The caption never
+names the destination (no spoiler, no destination hashtag). Keep the work short – it saves credits.
+
+You only write the answer and the clues; `scripts/guessreel.py` adds the hook, the countdown, the reveal line with the
+price, the price card, the screenshots (Ofertas column R), the cover ("¿ADIVINAS EL DESTINO?", never the answer) and the
+caption from the offer row at render time.
+
+1. **Pick the offer** like A.2 (new destination first, same exclusions and Reel score) but WITHOUT the 0–1 workdays-off
+   preference; among close candidates prefer a destination with a recognisable culture/landmark (better clues) and a
+   recognisable offer photo (column K). `id` = `<slug-destino>-<ida>`. Write `reels/<id>/plan.json`:
+   `{"id": ..., "kind": "guess", "offer": {destino, pais, region, aerolinea, precio, escalas, ida, vuelta, fechas, link,
+   sheet_row}}` (`fechas` exactly as Ofertas column P).
+2. **Three clues** (Colombian Spanish, tú, 8–20 words each, checked facts only – Where Next data first:
+   `python scripts/reel_caption.py find <IATA>`, then at most 2 web searches). Never say the destination's name; the
+   country only in clue 3 and only when the answer is a city. Clue 1 hard (a local word or greeting, a dish, a custom),
+   clue 2 medium (currency, nature, a famous thing described without its name), clue 3 easy (geography: island/coast,
+   neighbouring country, distance, the landmark that is in the photo). Write each clue WITHOUT "Pista uno:" (added
+   automatically), e.g. "aquí te reciben con un «Bon bini», que significa bienvenido."
+   Stickers: 1–3 per clue, OBJECT emoji or flags only, never faces (list: `python scripts/factreel.py stickers`; add a
+   missing Twemoji with `pip install --break-system-packages cairosvg && python scripts/guessreel.py sticker 🦩`, then
+   commit `assets/stickers/`). Each `{"emoji", "at": <a word of that clue>, "x", "y", "size"}`: x .2–.8 spread out,
+   y .40–.55, size 200–260.
+3. Write `reels/<id>/storyboard.json`: `{"answer": "<destino as said in Spanish>", "clues": [{"text", "stickers"}, …×3]}`.
+   Optional: `"photo"` + `"credit"` (a better Wikimedia Commons photo, `Special:FilePath/<file>?width=1080`, CC BY / BY-SA /
+   CC0 / public domain, ≥1080 px) when the offer photo does not show the place clearly; `"focus_y"` (0–1) to move the crop.
+   Add today to `reels/daily.json`: `{"id": <id>, "destino": ..., "kind": "guess", "status": "rendering"}`. Commit + push.
+4. **Render**: `gh api -X POST repos/emilwoivalin-boop/viajespillados/actions/workflows/guess.yml/dispatches -f ref=main
+   -f 'inputs[id]=<id>'` (≈ 3 min), poll it (`-w guess.yml`), `git pull`. On failure read the log, fix and run once more.
+5. **Check** one contact sheet: `ffmpeg -i reels/<id>/reel.mp4 -vf "fps=1/3,scale=200:-1,tile=6x2" -frames:v 1 /tmp/sheet.jpg`
+   (stickers not covering the tags, the reveal sharp, price card at the end). Set today's status to `rendered`, commit + push.
+6. **Final output** (short, Spanish): "Mañana toca Reel de adivina el destino: <Destino>", the 3 clues, the offer (fechas,
+   precio, why it was picked), "Se publica mañana a las 8:14" and the Offer check screenshot line. Send the contact sheet.
 
 ## Renew the Picsart sign-in (only when a Picsart run says it is not signed in)
 

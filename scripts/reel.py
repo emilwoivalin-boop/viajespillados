@@ -896,13 +896,26 @@ def publish(rid):
         return
     rel = f"reels/{rid}/reel.mp4"
     if not os.path.exists(os.path.join(ROOT, rel)):
-        render(rid)
+        kind = ""
+        try:
+            kind = json.load(open(os.path.join(base, "plan.json"))).get("kind", "")
+        except Exception:
+            pass
+        if kind == "guess":                    # "adivina el destino" Reel (every third day)
+            import guessreel
+            guessreel.render(rid)
+        else:
+            render(rid)
         ig.commit_push([f"reels/{rid}"], f"Reel: {rid}")
     url = ig.public_image_url(rel)   # works for any file: waits for viajespillados.com, else raw GitHub
     sb = json.load(open(os.path.join(base, "storyboard.json")))
     try:                     # owner's rule: the caption is about the destination, not the flight
         plan = json.load(open(os.path.join(base, "plan.json")))
-        if plan.get("kind") == "facts":        # fact Reel (every other day): caption written with the facts
+        if plan.get("kind") == "guess":        # "adivina el destino": caption made by guessreel.py, no spoiler
+            sb["yt_title"] = sb.get("yt_title") or "¿Adivinas el destino? 🤔 3 pistas"
+            json.dump(sb, open(os.path.join(base, "storyboard.json"), "w"), ensure_ascii=False, indent=1)
+            raise StopIteration
+        if plan.get("kind") == "facts":        # fact Reel: caption written with the facts
             sb["yt_title"] = sb.get("yt_title") or f"Datos curiosos de {plan['offer']['destino']} 📍"
             json.dump(sb, open(os.path.join(base, "storyboard.json"), "w"), ensure_ascii=False, indent=1)
             raise StopIteration

@@ -3,7 +3,16 @@
 "Adivina el destino" Reels (owner's idea #8, 30 Nov 2026): three clues, the photo gets sharper with every clue,
 a 3-2-1 pause to comment, then the reveal and the flight deal.
 
-  reels/guess/<id>/storyboard.json → reels/guess/<id>/reel.mp4 (+ cover_ig.jpg, cover.jpg, caption.txt)
+  reels/<id>/plan.json ({"kind": "guess", "offer": {"sheet_row", "destino", "fechas", …}})
+  reels/<id>/storyboard.json → reels/<id>/reel.mp4 (+ cover_ig.jpg, cover.jpg, caption.txt, rendered_with.json)
+
+Daily storyboard (what step A writes – the rest is filled in from the offer row at render time):
+{"answer": "Aruba",
+ "clues": [{"text": "aquí te reciben con un «Bon bini», que significa bienvenido.",
+            "stickers": [{"emoji": "👋", "at": "Bon", "x": 0.32, "y": 0.47, "size": 250}]},
+           {"text": "…medium…"}, {"text": "…easy…"}]}
+
+The reference examples in reels/guess/ have the full format below (rid "guess/<id>"):
 
 storyboard.json:
 {
@@ -23,7 +32,8 @@ storyboard.json:
   "caption": "…"
 }
 
-Usage: python scripts/guessreel.py render <id> [--dry]   (--dry: no TTS/downloads, silent, estimated timing – local tests)
+Usage: python scripts/guessreel.py render <id> [--dry]
+       python scripts/guessreel.py sticker <emoji>   (add a Twemoji sticker to assets/stickers, needs cairosvg)   (--dry: no TTS/downloads, silent, estimated timing – local tests)
 """
 import io, json, math, os, re, subprocess, sys
 
@@ -49,7 +59,68 @@ UA = {"User-Agent": "ViajesPilladosBot/1.0 (https://viajespillados.com; reels)"}
 
 
 def base_dir(rid):
-    return os.path.join(ROOT, "reels", "guess", rid)
+    """Daily Reels: reels/<id>/ (like the other daily Reels). The reference examples: rid "guess/<id>"."""
+    return os.path.join(ROOT, "reels", rid)
+
+
+NUM = {"es": ["uno", "dos", "tres"], "en": ["one", "two", "three"]}
+
+
+def find_offer(plan):
+    """The offer row in Ofertas (fresh, so a corrected price or newly added screenshots are used)."""
+    o = plan.get("offer") or {}
+    offers = ig.load_offers()
+    row = [x for x in offers if x["row"] == o.get("sheet_row") and ig.slug(x["destino"]) == ig.slug(o.get("destino", ""))]
+    if not row:
+        row = [x for x in offers if ig.slug(x["destino"]) == ig.slug(o.get("destino", ""))
+               and x["fechas"] == o.get("fechas", x["fechas"])]
+    if not row:
+        raise RuntimeError(f"No encuentro la oferta {o} en Ofertas")
+    return row[-1]
+
+
+def spoken_price(n):
+    k = round(n / 1000)
+    m, r = divmod(k, 1000)
+    if m == 0:
+        return f"{k} mil"
+    return ("un millón" if m == 1 else f"{m} millones") + (f" {r} mil" if r else "")
+
+
+def expand(sb, offer):
+    """Daily format: the storyboard only has the answer and 3 clues; the rest comes from the offer (Ofertas row).
+    Spanish only (the daily Reels are in Colombian Spanish)."""
+    if "scenes" in sb:                             # reference examples written out in full
+        return sb
+    ans = sb["answer"]
+    clues = sb["clues"]
+    stops = (offer["escalas"] or "").lower()
+    how = "directos" if stops.startswith("directo") else f"con {stops}"
+    tipo = offer["tipo"] or "ida y vuelta"
+    scenes = [{"kind": "hook", "text": "¿Adivinas a dónde vamos? Tienes tres pistas.",
+               "stickers": [{"emoji": "❓", "at": "Adivinas", "x": 0.5, "y": 0.5, "size": 340}]}]
+    for k, c in enumerate(clues[:3]):
+        t = c["text"].strip()
+        scenes.append({"kind": "clue", "text": f"Pista {NUM['es'][k]}: {t[0].lower() + t[1:]}",
+                       "stickers": c.get("stickers", [])})
+    scenes.append({"kind": "pause", "text": "¿Ya sabes? Tres, dos, uno.", "count": ["Tres", "dos", "uno"]})
+    scenes.append({"kind": "reveal", "card_at": "Vuelos",
+                   "text": f"¡Es {ans}! Vuelos {how} desde {spoken_price(offer['precio_num'])} pesos, {tipo}. "
+                           "¿Le atinaste? ¡Cuéntanos en los comentarios!"})
+    end = {"title": ans, "airline": " · ".join(x for x in [offer["aerolinea"], offer["escalas"]] if x),
+           "price": ig.cop(offer["precio_num"]), "detail": " · ".join(x for x in [tipo, ig.dates_short(offer)] if x),
+           "cta": "¿Le atinaste? ¡Comenta!", "small": "viajespillados.com"}
+    full = {"voice": "es-CO-SalomeNeural", "rate": "+18%", "photo": sb.get("photo") or offer["foto"],
+            "credit": sb.get("credit") or offer["credito"], "scenes": scenes, "end": end, "captura": offer["captura"],
+            "caption": sb.get("caption") or (
+                "¿Adivinas el destino? 🤔 Tres pistas, y la respuesta está al final del video.\n\n"
+                "¿Le atinaste? Cuéntanos en los comentarios 👇\n\n"
+                "Vuelos baratos desde Bogotá en viajespillados.com (link en la bio).\n\n"
+                "#viajespillados #vuelosbaratos #vuelosdesdebogota #adivinaeldestino #viajarbarato")}
+    full.update({k: v for k, v in sb.items() if k not in ("clues",)})
+    full["scenes"], full["end"] = scenes, end
+    full.setdefault("photo", offer["foto"])
+    return full
 
 
 # ---------------------------------------------------------------- pictures
@@ -227,7 +298,7 @@ def voice_all(sb, work, dry):
             vdur, wav = words[-1][1], None
         else:
             wav, vdur, words = reel.tight_voice(sc["text"], voice, os.path.join(work, f"v{i}.mp3"), rate)
-        hold = sc.get("hold", {"hook": 0.35, "clue": 0.9, "pause": 0.45, "reveal": 3.2}.get(sc["kind"], 0.4))
+        hold = sc.get("hold", {"hook": 0.35, "clue": 2.0, "pause": 0.45, "reveal": 3.2}.get(sc["kind"], 0.4))
         dur = vdur + hold
         out.append({"start": t, "dur": dur, "vdur": vdur, "words": words, "wav": wav})
         t += dur
@@ -239,6 +310,16 @@ def render(rid, dry=False):
     base = base_dir(rid)
     sb = json.load(open(os.path.join(base, "storyboard.json")))
     T.update(TXT[sb.get("lang", "es")])
+    used = None
+    if "scenes" not in sb:                         # daily Reel: take price, dates, photo, screenshots from the offer
+        plan = json.load(open(os.path.join(base, "plan.json")))
+        offer = None if dry else find_offer(plan)
+        if dry:
+            offer = {"destino": sb["answer"], "precio_num": 890930, "tipo": "ida y vuelta", "escalas": "directo",
+                     "aerolinea": "Wingo", "fechas": "2027-03-04/2027-03-07", "mes": "", "foto": "", "credito": "",
+                     "captura": ""}
+        sb = expand(sb, offer)
+        used = {"captura": offer["captura"], "price": offer["precio_num"]}
     work = f"/tmp/guess-{rid}"
     os.makedirs(work, exist_ok=True)
     photo = load_photo(sb, base, dry)
@@ -416,6 +497,11 @@ def render(rid, dry=False):
     make_cover(sb, levels, title, os.path.join(base, "cover_ig.jpg"))
     reel.sh("ffmpeg", "-y", "-ss", "1.0", "-i", out, "-frames:v", "1", "-q:v", "3", os.path.join(base, "cover.jpg"))
     open(os.path.join(base, "caption.txt"), "w").write(sb.get("caption", "") + "\n")
+    if used is not None:                           # step B compares this with the sheet (new screenshots / price)
+        json.dump(used, open(os.path.join(base, "rendered_with.json"), "w"), ensure_ascii=False)
+        full = json.load(open(os.path.join(base, "storyboard.json")))
+        full["caption"] = sb["caption"]            # reel.publish posts the caption from storyboard.json
+        json.dump(full, open(os.path.join(base, "storyboard.json"), "w"), ensure_ascii=False, indent=1)
     print(f"Reel listo: {out} ({total:.1f} s)")
     return out
 
@@ -443,7 +529,16 @@ def make_cover(sb, levels, title, path):
 if __name__ == "__main__":
     cmd, rid = sys.argv[1], sys.argv[2]
     dry = "--dry" in sys.argv
-    if cmd == "render":
+    if cmd == "sticker":
+        import cairosvg
+        e = rid
+        code = "-".join(f"{ord(ch):x}" for ch in e if ord(ch) != 0xFE0F)
+        r = requests.get(f"https://raw.githubusercontent.com/jdecked/twemoji/main/assets/svg/{code}.svg", timeout=30)
+        r.raise_for_status()
+        cairosvg.svg2png(bytestring=r.content, write_to=os.path.join(ROOT, "assets", "stickers", code + ".png"),
+                         output_width=512, output_height=512)
+        print("sticker", e, code)
+    elif cmd == "render":
         render(rid, dry)
         if not dry and os.environ.get("GITHUB_ACTIONS"):
-            ig.commit_push([f"reels/guess/{rid}"], f"Reel adivina el destino (vista previa): {rid}")
+            ig.commit_push([f"reels/{rid}"], f"Reel adivina el destino: {rid}")
