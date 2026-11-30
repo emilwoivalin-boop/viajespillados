@@ -1,0 +1,33 @@
+name: Reel – adivina el destino
+
+# "Adivina el destino" Reels (scripts/guessreel.py): reels/guess/<id>/storyboard.json → reel.mp4.
+# For now only renders (vista previa); nothing is posted.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Carpeta en reels/guess/ (ej. aruba-2027-03-04)"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  guess:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install --quiet pillow requests edge-tts
+      - name: Configurar git
+        run: |
+          git config user.name "viajespillados-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Crear video
+        run: python scripts/guessreel.py render "${{ github.event.inputs.id }}"
