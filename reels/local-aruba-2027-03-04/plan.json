@@ -1,0 +1,26 @@
+{
+ "id": "local-aruba-2027-03-04",
+ "kind": "local",
+ "offer": {
+  "destino": "Aruba",
+  "pais": "Aruba",
+  "region": "Caribe e islas",
+  "aerolinea": "Wingo",
+  "precio": 890930,
+  "escalas": "directo",
+  "ida": "2027-03-04",
+  "vuelta": "2027-03-07",
+  "sheet_row": 119,
+  "escala_larga": ""
+ },
+ "prompts": {
+  "h0630": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Inside a small simple bedroom of a colourful Caribbean country house at sunrise: a bed with white sheets, an open window with light curtains blowing in the wind, outside a dry island landscape with cactus, a divi-divi tree and a glimpse of turquoise sea, soft orange morning light. A wide, empty floor area clearly visible across the lower third of the picture.",
+  "h0700": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Inside a small simple neighbourhood bakery in the Caribbean: a glass counter full of golden half-moon shaped fried pastries (pastechi), a coffee machine and small paper cups, pastel yellow walls, no signs, no letters, no words, morning light. A wide, empty floor area clearly visible across the lower third of the picture.",
+  "h0800": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A small wooden fishing pier on a calm turquoise Caribbean bay at morning: a small colourful wooden fishing boat tied to the pier, fishing nets and a cooler box on the wooden planks, a few palm trees, clear blue sky. A wide, empty floor area clearly visible across the lower third of the picture.",
+  "h1230": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A simple open-air seaside fish restaurant on a wooden deck by turquoise water: wooden tables with plates of fried whole fish with yellow cornmeal (funchi) slices and lime, plastic chairs, pelicans on posts, bright midday sun. A wide, empty floor area clearly visible across the lower third of the picture.",
+  "h1600": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A wide white-sand Caribbean beach in the afternoon with turquoise water and two famous wind-bent fofoti trees leaning strongly to one side, their trunks twisted, clear blue sky, no buildings. A wide, empty floor area clearly visible across the lower third of the picture.",
+  "h1830": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The front porch of a pastel-coloured Caribbean house at sunset: a small square wooden table with domino tiles laid out, four empty plastic chairs, a hanging lamp, cactus fence, orange and pink sunset sky. A wide, empty floor area clearly visible across the lower third of the picture.",
+  "h2100": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A small colourful Dutch-Caribbean town street at night: pastel gabled buildings with white trim, string lights across the street, a small empty stage with a microphone stand and speakers, warm night lights, no signs, no letters. A wide, empty floor area clearly visible across the lower third of the picture.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A wide white-sand Caribbean beach in the morning with turquoise water, a wind-bent fofoti tree leaning to one side, a small colourful wooden fishing boat on the shore, clear blue sky, bright cheerful colours."
+ }
+}
