@@ -1,0 +1,329 @@
+{
+ "id": "local-aruba-2027-03-04",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Y si hubieras nacido en Aruba? Son las seis y media y te despierta la brisa, que aquí sopla casi todo el año.",
+   "tag": "6:30 AM",
+   "media": {
+    "type": "file",
+    "path": "reels/local-aruba-2027-03-04/img/h0630.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.88,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "stand",
+      "x0": 0.55
+     },
+     {
+      "action": "wave",
+      "word": "brisa"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.05,
+     "gain": 0.3
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Desayuno en la panadería del barrio: pastechi calientico y café.",
+   "tag": "7:00 AM",
+   "media": {
+    "type": "file",
+    "path": "reels/local-aruba-2027-03-04/img/h0700.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 400,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.1,
+      "x1": 0.62
+     },
+     {
+      "action": "eat",
+      "word": "pastechi"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.05,
+     "gain": 0.3
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "A trabajar: sales en el bote de pesca desde el muelle, con el mar turquesa de oficina.",
+   "tag": "8:00 AM",
+   "media": {
+    "type": "file",
+    "path": "reels/local-aruba-2027-03-04/img/h0800.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 380,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": 1.1,
+      "x1": 0.6
+     },
+     {
+      "action": "lookout",
+      "word": "turquesa"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "fish",
+     "word": "pesca",
+     "x": 0.25,
+     "y": 0.42,
+     "size": 170
+    }
+   ],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.05,
+     "gain": 0.3
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Almuerzo con los compañeros: pescado frito con funchi, bien criollo.",
+   "tag": "12:30 PM",
+   "media": {
+    "type": "file",
+    "path": "reels/local-aruba-2027-03-04/img/h1230.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.1,
+      "x1": 0.4
+     },
+     {
+      "action": "eat",
+      "word": "pescado"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.05,
+     "gain": 0.3
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Saliendo del trabajo, un chapuzón en Eagle Beach, junto a los árboles torcidos por el viento.",
+   "tag": "4:00 PM",
+   "media": {
+    "type": "file",
+    "path": "reels/local-aruba-2027-03-04/img/h1600.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.1,
+      "x1": 0.4
+     },
+     {
+      "action": "celebrate",
+      "word": "chapuzón"
+     },
+     {
+      "action": "wave",
+      "word": "árboles"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "sun",
+     "word": "Eagle",
+     "x": 0.78,
+     "y": 0.3,
+     "size": 170
+    }
+   ],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.05,
+     "gain": 0.3
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Al atardecer, dominó con los vecinos en el porche. Aquí se juega en serio.",
+   "tag": "6:30 PM",
+   "media": {
+    "type": "file",
+    "path": "reels/local-aruba-2027-03-04/img/h1830.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.92,
+    "size": 400,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.1,
+      "x1": 0.72
+     },
+     {
+      "action": "laugh",
+      "word": "serio"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "crickets"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.05,
+     "gain": 0.3
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Y de noche, música en vivo en Oranjestad, antes de dormir, que el bote sale temprano.",
+   "tag": "9:00 PM",
+   "media": {
+    "type": "file",
+    "path": "reels/local-aruba-2027-03-04/img/h2100.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "dance",
+      "x0": 0.35
+     },
+     {
+      "action": "wave",
+      "word": "dormir"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "heart",
+     "word": "música",
+     "x": 0.75,
+     "y": 0.35,
+     "size": 160
+    }
+   ],
+   "ambience": [
+    "steeldrum"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "tick",
+     "at": 0.05,
+     "gain": 0.3
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  }
+ ],
+ "end": {
+  "text": "¿Te animas a vivirlo? Vuelos directos a Aruba desde 891 mil pesos, ida y vuelta con Wingo. Esta y más ofertas en viajespillados punto com.",
+  "title": "Vive Aruba como local",
+  "kicker": "",
+  "airline": "Wingo · directo",
+  "price": "$890.930",
+  "detail": "ida y vuelta · 4 mar – 7 mar",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "coin": true,
+  "media": {
+   "type": "file",
+   "path": "reels/local-aruba-2027-03-04/img/cover.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "¿Y si hubieras nacido en Aruba? 🇦🇼 Así sería un día normal: pastechi al desayuno, pesca en el mar turquesa, pescado frito con funchi, chapuzón en Eagle Beach y dominó con los vecinos al atardecer.\n\n¿Te imaginas viviendo así? Cuéntanos 👇\n\n#viajespillados #aruba #vuelosbaratos #vuelosdesdebogota #undiaen"
+}
