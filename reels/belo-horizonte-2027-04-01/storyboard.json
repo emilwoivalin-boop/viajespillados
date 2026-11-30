@@ -1,0 +1,190 @@
+{
+ "id": "belo-horizonte-2027-04-01",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Arte gigante en plena selva, iglesias de oro y pan de queso en un solo viaje? Jueves 1 de abril. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa' Brasil!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  },
+  {
+   "text": "Mira pa' abajo, parce: después de una escala, cerros verdes y tierra rojiza por todo lado. ¿Adivinas la ciudad?",
+   "media": {
+    "type": "file",
+    "path": "reels/belo-horizonte-2027-04-01/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Redoble de tambores… ¡Belo Horizonte! Sales del aeropuerto y te recibe una brisa suave de montaña.",
+   "media": {
+    "type": "file",
+    "path": "reels/belo-horizonte-2027-04-01/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Primer plan: la iglesita de Pampulha, de Oscar Niemeyer, toda en curvas y con azulejos azules junto a la laguna.",
+   "media": {
+    "type": "file",
+    "path": "reels/belo-horizonte-2027-04-01/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Día dos arranca así: Inhotim, un parque gigante de arte con obras enormes escondidas entre jardines tropicales.",
+   "media": {
+    "type": "file",
+    "path": "reels/belo-horizonte-2027-04-01/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Mañanita de paseo a Ouro Preto: calles empinadas de piedra e iglesias barrocas que por dentro brillan en oro.",
+   "media": {
+    "type": "file",
+    "path": "reels/belo-horizonte-2027-04-01/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Por la tarde, al Mercado Central: pan de queso calientico, queso mineiro y frascos de dulce de leche.",
+   "media": {
+    "type": "file",
+    "path": "reels/belo-horizonte-2027-04-01/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Y pa' despedirse como un local: boteco de esquina, cerveza helada y torresmo crocante en mesitas en la acera.",
+   "media": {
+    "type": "file",
+    "path": "reels/belo-horizonte-2027-04-01/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "El jueves aterrizas en Bogotá, feliz y descansado.",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  }
+ ],
+ "end": {
+  "text": "¿Cuánto? un millón 723 mil pesos, ida y vuelta con COPA. ¡Vuelo pillado! Esta y más ofertas en viajespillados punto com.",
+  "title": "8 días en Belo Horizonte",
+  "kicker": "",
+  "airline": "COPA · 1 escala",
+  "price": "$1.723.135",
+  "detail": "ida y vuelta · 1 abr – 8 abr",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/belo-horizonte-2027-04-01/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "8 días en Belo Horizonte desde Bogotá ✈️ Visita el museo al aire libre de Inhotim, recorre la Pampulha de Niemeyer y escápate a la ciudad colonial de Ouro Preto. Ida y vuelta con COPA desde $1.723.135 (1 abr – 8 abr). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #belohorizonte #ofertasdevuelos"
+}
