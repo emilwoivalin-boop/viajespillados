@@ -953,7 +953,9 @@ def publish(rid):
     except Exception:
         destino = None
     files = [rel] + ([f"reels/{rid}/cover_ig.jpg"] if os.path.exists(os.path.join(base, "cover_ig.jpg")) else [])
-    feed = tiktok_feed.add("video", "Reel: " + sb.get("end", {}).get("title", rid), files, sb.get("caption", ""),
+    destino = destino or sb.get("destinos")       # "Mismo precio, dos destinos" Reels (scripts/duelreel.py)
+    feed = tiktok_feed.add("video", sb.get("feed_title") or "Reel: " + sb.get("end", {}).get("title", rid), files,
+                           sb.get("caption", ""),
                            permalink, destinos=destino, yt_title=sb.get("yt_title", ""))   # yt_title set = keep the full caption
     import x_post        # same Reel on X (skipped if the X keys are not set)
     xp = x_post.share_latest()

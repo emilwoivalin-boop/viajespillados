@@ -1,0 +1,56 @@
+name: Reel – mismo precio, dos destinos
+
+# Owner's rule (30 Nov 2026): when two published offers of the same trip type, both published today or
+# yesterday, cost within 5% of each other, post an EXTRA Reel "¿A o B?" (never replaces another post).
+# At most one per day; every offer is used once. No Claude needed. See scripts/duelreel.py.
+on:
+  schedule:
+    - cron: "37 0 * * *"    # 19:37 Bogotá
+    - cron: "7 2 * * *"     # 21:07 Bogotá (backup: GitHub starts scheduled runs late or skips them)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = solo mostrar la pareja · preview = crear el video sin publicar · post = crear y publicar"
+        type: choice
+        options: [check, preview, post]
+        default: check
+      max_age_days:
+        description: "Antigüedad máxima de las ofertas en días (1 = hoy o ayer, la regla normal)"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-publish
+  cancel-in-progress: false
+
+jobs:
+  duel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: |
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install --quiet pillow requests edge-tts requests_oauthlib
+      - name: Configurar git
+        run: |
+          git config user.name "viajespillados-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Reel de dos destinos
+        env:
+          MAX_AGE_DAYS: ${{ github.event.inputs.max_age_days || '1' }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python scripts/duelreel.py "${{ github.event.inputs.mode || 'post' }}"
