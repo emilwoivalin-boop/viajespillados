@@ -44,7 +44,12 @@
    "pops": [],
    "ambience": [],
    "crowd": [],
-   "sfx": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ],
    "steps": false,
    "action_sfx": true
   },
@@ -56,14 +61,35 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.88,
+    "size": 420,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": 1.12,
+      "x1": 0.55
+     },
+     {
+      "action": "celebrate",
+      "word": "Horizonte",
+      "mood": "laugh"
+     },
+     {
+      "action": "wave",
+      "word": "brisa",
+      "mood": "love"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Primer plan: la iglesita de Pampulha, de Oscar Niemeyer, toda en curvas y con azulejos azules junto a la laguna.",
@@ -73,14 +99,42 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.84,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.15,
+      "x1": 0.3
+     },
+     {
+      "action": "point",
+      "word": "Niemeyer",
+      "mood": "wow"
+     },
+     {
+      "action": "photo",
+      "word": "azulejos"
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
+   "pops": [
+    {
+     "icon": "pin",
+     "word": "iglesita",
+     "x": 0.45,
+     "y": 0.37,
+     "size": 190
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Día dos arranca así: Inhotim, un parque gigante de arte con obras enormes escondidas entre jardines tropicales.",
@@ -90,14 +144,35 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.9,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.2,
+      "x1": 0.5
+     },
+     {
+      "action": "scared",
+      "word": "enormes",
+      "mood": "wow"
+     },
+     {
+      "action": "laugh",
+      "word": "jardines",
+      "mood": "laugh"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Mañanita de paseo a Ouro Preto: calles empinadas de piedra e iglesias barrocas que por dentro brillan en oro.",
@@ -107,14 +182,50 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.97,
+    "size": 450,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.5,
+      "x1": 0.5,
+      "y1": 0.8,
+      "size1": 320
+     },
+     {
+      "action": "point",
+      "word": "iglesias",
+      "mood": "wow"
+     },
+     {
+      "action": "selfie",
+      "word": "oro",
+      "mood": "love"
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
+   "pops": [
+    {
+     "icon": "sparkle",
+     "word": "oro",
+     "x": 0.66,
+     "y": 0.36,
+     "size": 180
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
-   "sfx": [],
+   "sfx": [
+    {
+     "kind": "bell",
+     "frac": 0.55
+    }
+   ],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Por la tarde, al Mercado Central: pan de queso calientico, queso mineiro y frascos de dulce de leche.",
@@ -124,11 +235,47 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.3,
+      "x1": 0.5,
+      "y1": 0.86
+     },
+     {
+      "action": "eat",
+      "word": "calientico",
+      "mood": "love"
+     },
+     {
+      "action": "shrug",
+      "word": "leche",
+      "mood": "laugh"
+     }
+    ]
    },
    "pops": [],
    "ambience": [],
-   "crowd": [],
+   "crowd": [
+    {
+     "action": "walk",
+     "x0": 0.56,
+     "x1": 0.44,
+     "y": 0.64,
+     "size": 200,
+     "facing": -1
+    },
+    {
+     "action": "stand",
+     "x0": 0.68,
+     "y": 0.68,
+     "size": 230,
+     "facing": 1
+    }
+   ],
    "sfx": [],
    "steps": false,
    "action_sfx": true
@@ -141,14 +288,62 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.4
+     },
+     {
+      "action": "sip",
+      "word": "cerveza",
+      "mood": "laugh"
+     },
+     {
+      "action": "eat",
+      "word": "torresmo",
+      "mood": "love"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
-   "crowd": [],
-   "sfx": [],
+   "ambience": [
+    "crickets"
+   ],
+   "crowd": [
+    {
+     "action": "sip",
+     "x0": 0.8,
+     "y": 0.72,
+     "size": 270,
+     "facing": -1
+    },
+    {
+     "action": "laugh",
+     "x0": 0.6,
+     "y": 0.71,
+     "size": 260,
+     "facing": 1
+    },
+    {
+     "action": "stand",
+     "x0": 0.33,
+     "y": 0.66,
+     "size": 220,
+     "facing": 1
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.6
+    }
+   ],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "El jueves aterrizas en Bogotá, feliz y descansado.",

@@ -71,5 +71,240 @@
     "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Inside a busy-looking but empty indoor food market: simple stall counters with round golden cheese bread rolls in baskets, big round white cheeses, glass jars of caramel-brown sweet milk spread, hanging strings of garlic and colourful fruit, plain stalls with no signs, no letters and no words, warm light. A wide, empty tiled aisle clearly visible across the lower third of the picture.",
     "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Evening scene on a street corner: a small simple corner bar with an open front and a completely plain awning and plain walls with absolutely no signs, no signboard, no lettering, no words and no logos anywhere, a few plastic tables and chairs on the sidewalk with bottles of beer and a plate of crispy fried pork snacks, warm yellow string lights and street lamps, low colourful buildings, orange and purple sunset sky. A wide, empty sidewalk across the lower third of the picture.",
     "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic bright daytime view of a green hilly Brazilian city: a calm blue lagoon with a small white wavy modernist church on its shore and palm trees, a modern city skyline in front of a line of green mountains, bright blue sky. The middle of the picture is calm open sky and water. An empty lakeside lawn in the bottom fifth of the picture."
+  },
+  "scenes": {
+    "vuelo": {
+      "stick": null,
+      "pop": null,
+      "ambience": null,
+      "sfx": [
+        {
+          "kind": "engine",
+          "frac": 0.05
+        }
+      ]
+    },
+    "llegada": {
+      "stick": {
+        "y": 0.88,
+        "size": 420,
+        "facing": -1,
+        "beats": [
+          {
+            "action": "suitcase",
+            "x0": 1.12,
+            "x1": 0.55
+          },
+          {
+            "action": "celebrate",
+            "word": "Horizonte",
+            "mood": "laugh"
+          },
+          {
+            "action": "wave",
+            "word": "brisa",
+            "mood": "love"
+          }
+        ]
+      },
+      "pop": null,
+      "ambience": "birds"
+    },
+    "dia1": {
+      "stick": {
+        "y": 0.84,
+        "size": 400,
+        "facing": 1,
+        "beats": [
+          {
+            "action": "walk",
+            "x0": -0.15,
+            "x1": 0.3
+          },
+          {
+            "action": "point",
+            "word": "Niemeyer",
+            "mood": "wow"
+          },
+          {
+            "action": "photo",
+            "word": "azulejos"
+          }
+        ]
+      },
+      "pop": {
+        "icon": "pin",
+        "word": "iglesita",
+        "x": 0.45,
+        "y": 0.37,
+        "size": 190
+      },
+      "ambience": "birds"
+    },
+    "dia2": {
+      "stick": {
+        "y": 0.9,
+        "size": 420,
+        "facing": 1,
+        "beats": [
+          {
+            "action": "walk",
+            "x0": 0.2,
+            "x1": 0.5
+          },
+          {
+            "action": "scared",
+            "word": "enormes",
+            "mood": "wow"
+          },
+          {
+            "action": "laugh",
+            "word": "jardines",
+            "mood": "laugh"
+          }
+        ]
+      },
+      "pop": null,
+      "ambience": "birds"
+    },
+    "dia3": {
+      "stick": {
+        "y": 0.97,
+        "size": 450,
+        "facing": 1,
+        "beats": [
+          {
+            "action": "walk",
+            "x0": 0.5,
+            "x1": 0.5,
+            "y1": 0.8,
+            "size1": 320
+          },
+          {
+            "action": "point",
+            "word": "iglesias",
+            "mood": "wow"
+          },
+          {
+            "action": "selfie",
+            "word": "oro",
+            "mood": "love"
+          }
+        ]
+      },
+      "pop": {
+        "icon": "sparkle",
+        "word": "oro",
+        "x": 0.66,
+        "y": 0.36,
+        "size": 180
+      },
+      "ambience": "birds",
+      "sfx": [
+        {
+          "kind": "bell",
+          "frac": 0.55
+        }
+      ]
+    },
+    "dia4": {
+      "stick": {
+        "y": 0.9,
+        "size": 430,
+        "facing": 1,
+        "beats": [
+          {
+            "action": "walk",
+            "x0": 0.3,
+            "x1": 0.5,
+            "y1": 0.86
+          },
+          {
+            "action": "eat",
+            "word": "calientico",
+            "mood": "love"
+          },
+          {
+            "action": "shrug",
+            "word": "leche",
+            "mood": "laugh"
+          }
+        ]
+      },
+      "crowd": [
+        {
+          "action": "walk",
+          "x0": 0.56,
+          "x1": 0.44,
+          "y": 0.64,
+          "size": 200,
+          "facing": -1
+        },
+        {
+          "action": "stand",
+          "x0": 0.68,
+          "y": 0.68,
+          "size": 230,
+          "facing": 1
+        }
+      ],
+      "pop": null,
+      "ambience": null
+    },
+    "dia5": {
+      "stick": {
+        "y": 0.9,
+        "size": 430,
+        "facing": 1,
+        "beats": [
+          {
+            "action": "walk",
+            "x0": -0.12,
+            "x1": 0.4
+          },
+          {
+            "action": "sip",
+            "word": "cerveza",
+            "mood": "laugh"
+          },
+          {
+            "action": "eat",
+            "word": "torresmo",
+            "mood": "love"
+          }
+        ]
+      },
+      "crowd": [
+        {
+          "action": "sip",
+          "x0": 0.8,
+          "y": 0.72,
+          "size": 270,
+          "facing": -1
+        },
+        {
+          "action": "laugh",
+          "x0": 0.6,
+          "y": 0.71,
+          "size": 260,
+          "facing": 1
+        },
+        {
+          "action": "stand",
+          "x0": 0.33,
+          "y": 0.66,
+          "size": 220,
+          "facing": 1
+        }
+      ],
+      "pop": null,
+      "ambience": "crickets",
+      "sfx": [
+        {
+          "kind": "clink",
+          "frac": 0.6
+        }
+      ]
+    }
   }
 }
