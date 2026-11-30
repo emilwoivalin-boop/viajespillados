@@ -355,3 +355,12 @@ Needs the owner (one minute on the phone). Run `picsart.yml` with mode `login`, 
 the `direct:` link and the `code:` ("Abre este link, entra con tu cuenta Picsart Pro y aprueba"). The run waits up to ~15 min for
 the approval and then shows `status: ok` (with the account and credits) or `failed`. The sign-in is kept encrypted in the Actions
 cache and refreshes itself on every run; it is lost only if nothing uses Picsart for 7 days (cache eviction) or the owner revokes it.
+
+## D · "Mismo precio, dos destinos" (extra Reel, owner's rule 30 Nov 2026)
+Fully automatic, no Claude: `.github/workflows/duel.yml` runs `scripts/duelreel.py post` at 19:37 Bogotá (backup 21:07).
+When two "sí" offers in Ofertas of the same trip type, both published today or yesterday, are priced within 5% of
+each other (different destinations; similar ones are fine), it makes and posts an EXTRA Reel "¿A o B?"
+(split screen → option 1 → option 2 → both prices + "Comenta 1 o 2"). It never replaces the daily Reel or the
+offer posts. At most one per day, each offer used once (state: `reels/duelos.json`). Pictures = the offers'
+destination photos (credits in small print on the pictures, not in the caption). Test without posting:
+run duel.yml in mode `check` or `preview` (`max_age_days` > 1 to test with older offers; delete the preview folder after).
