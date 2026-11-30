@@ -12,7 +12,7 @@
  },
  "scenes": [
   {
-   "text": "¿Y si hubieras nacido en Aruba? Son las seis y media y te despierta la brisa, que aquí sopla casi todo el año.",
+   "text": "¿Y si hubieras nacido en Aruba? Seis y media: te despierta la brisa del mar.",
    "tag": "6:30 AM",
    "media": {
     "type": "file",
@@ -87,7 +87,7 @@
    "action_sfx": false
   },
   {
-   "text": "A trabajar: sales en el bote de pesca desde el muelle, con el mar turquesa de oficina.",
+   "text": "A trabajar: sales a pescar desde el muelle, con el mar turquesa de oficina.",
    "tag": "8:00 AM",
    "media": {
     "type": "file",
@@ -113,7 +113,7 @@
    "pops": [
     {
      "icon": "fish",
-     "word": "pesca",
+     "word": "pescar",
      "x": 0.25,
      "y": 0.42,
      "size": 170
@@ -263,7 +263,7 @@
    "action_sfx": false
   },
   {
-   "text": "Y de noche, música en vivo en Oranjestad, antes de dormir, que el bote sale temprano.",
+   "text": "Y de noche, música en vivo en Oranjestad, que mañana el bote sale temprano.",
    "tag": "9:00 PM",
    "media": {
     "type": "file",
@@ -281,7 +281,7 @@
      },
      {
       "action": "wave",
-      "word": "dormir"
+      "word": "bote"
      }
     ]
    },
@@ -310,7 +310,7 @@
   }
  ],
  "end": {
-  "text": "¿Te animas a vivirlo? Vuelos directos a Aruba desde 891 mil pesos, ida y vuelta con Wingo. Esta y más ofertas en viajespillados punto com.",
+  "text": "¿Te animas a vivirlo? Vuelos directos a Aruba desde 891 mil pesos. Más ofertas en viajespillados punto com.",
   "title": "Vive Aruba como local",
   "kicker": "",
   "airline": "Wingo · directo",
