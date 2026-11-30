@@ -1,0 +1,75 @@
+{
+  "id": "belo-horizonte-2027-04-01",
+  "offer": {
+    "destino": "Belo Horizonte",
+    "pais": "Brasil",
+    "region": "Sudamérica",
+    "aerolinea": "COPA",
+    "precio": 1723135,
+    "escalas": "1 escala",
+    "ida": "2027-04-01",
+    "vuelta": "2027-04-08",
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20CNF%20from%20BOG%20on%202027-04-01%20through%202027-04-08&curr=COP&hl=es-419",
+    "sheet_row": 57,
+    "escala_larga": ""
+  },
+  "hora_salida": null,
+  "hook": "¿Arte gigante en plena selva, iglesias de oro y pan de queso en un solo viaje?",
+  "buddy": false,
+  "que_hacer": "Visita el museo al aire libre de Inhotim, recorre la Pampulha de Niemeyer y escápate a la ciudad colonial de Ouro Preto.",
+  "end_image": "dia1",
+  "lines": {
+    "vuelo": "Mira pa' abajo, parce: después de una escala, cerros verdes y tierra rojiza por todo lado. ¿Adivinas la ciudad?",
+    "llegada": "Redoble de tambores… ¡Belo Horizonte! Sales del aeropuerto y te recibe una brisa suave de montaña.",
+    "dia1": "Primer plan: la iglesita de Pampulha, de Oscar Niemeyer, toda en curvas y con azulejos azules junto a la laguna.",
+    "dia2": "Día dos arranca así: Inhotim, un parque gigante de arte con obras enormes escondidas entre jardines tropicales.",
+    "dia3": "Mañanita de paseo a Ouro Preto: calles empinadas de piedra e iglesias barrocas que por dentro brillan en oro.",
+    "dia4": "Por la tarde, al Mercado Central: pan de queso calientico, queso mineiro y frascos de dulce de leche.",
+    "dia5": "Y pa' despedirse como un local: boteco de esquina, cerveza helada y torresmo crocante en mesitas en la acera."
+  },
+  "caption_es": {
+    "hook": "¿Belo Horizonte en 5 días, entre arte, pueblos coloniales y comida mineira? Pilla este plan, parce.",
+    "intro": "La capital de Minas Gerais, rodeada de montañas, mezcla arquitectura moderna, historia colonial y una cocina que enamora.",
+    "pais": "Brasil",
+    "dias": [
+      {
+        "titulo": "Pampulha de Niemeyer",
+        "texto": "recorre la laguna y entra a la iglesia de São Francisco de Assis, toda en curvas."
+      },
+      {
+        "titulo": "Inhotim",
+        "texto": "camina entre jardines tropicales y obras de arte gigantes al aire libre."
+      },
+      {
+        "titulo": "Ouro Preto",
+        "texto": "sube por sus calles de piedra y entra a las iglesias barrocas llenas de oro."
+      },
+      {
+        "titulo": "Mercado Central",
+        "texto": "prueba pan de queso recién horneado, queso mineiro y dulce de leche."
+      },
+      {
+        "titulo": "Noche de botecos",
+        "texto": "siéntate en un boteco de esquina con una cerveza fría y torresmo."
+      }
+    ],
+    "dato": "el Conjunto Moderno de Pampulha, diseñado por Oscar Niemeyer, es patrimonio de la Unesco desde 2016",
+    "para": "te gustan el arte, la historia y comer rico",
+    "no_para": "quieres playa: aquí no hay mar. Ojo: Inhotim queda a 1,5 horas y no abre todos los días, revisa el horario antes de ir",
+    "hashtags": [
+      "#belohorizonte",
+      "#brasil",
+      "#quehacerenbelohorizonte"
+    ]
+  },
+  "prompts": {
+    "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white modern passenger jet airliner with two engines under its wings (not a propeller plane), and far below a generic inland landscape of rolling green hills and patches of reddish-brown earth, small winding rivers, no sea, no city, no buildings, no landmark, clear bright blue sky. The top third is calm blue sky.",
+    "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a modern low airport terminal with a long glass facade and flat roof, completely plain walls with no signs, no lettering, no words and no logos anywhere, a few tropical trees and palms, a line of green mountains with a rocky ridge in the distance, mild sunny blue sky. A wide, empty light-grey sidewalk across the lower third of the picture.",
+    "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A small white modernist church made of several rounded wavy concrete vaults side by side, its side wall covered with blue and white tiles, standing on green lawn next to a calm blue lagoon with palm trees, sunny blue sky. A wide, empty paved lakeside path across the lower third of the picture.",
+    "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A huge lush tropical garden park with palm trees, big green lawns, a calm pond, and a few giant colourful abstract modern art sculptures and a simple glass pavilion among the plants, sunny blue sky. A wide, empty garden path clearly visible across the lower third of the picture.",
+    "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. An old colonial hill town: a steep cobblestone street lined with white houses with colourful window frames and red tile roofs, a white baroque church with two bell towers at the top of the hill, green mountains behind, morning blue sky. The steep cobblestone street in the lower third of the picture is clearly visible, wide and empty.",
+    "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Inside a busy-looking but empty indoor food market: simple stall counters with round golden cheese bread rolls in baskets, big round white cheeses, glass jars of caramel-brown sweet milk spread, hanging strings of garlic and colourful fruit, plain stalls with no signs, no letters and no words, warm light. A wide, empty tiled aisle clearly visible across the lower third of the picture.",
+    "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Evening scene on a street corner: a small simple corner bar with an open front, a few plastic tables and chairs on the sidewalk with bottles of beer and a plate of crispy fried pork snacks, warm yellow string lights and street lamps, low colourful buildings, orange and purple sunset sky. A wide, empty sidewalk across the lower third of the picture.",
+    "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic bright daytime view of a green hilly Brazilian city: a calm blue lagoon with a small white wavy modernist church on its shore and palm trees, a modern city skyline in front of a line of green mountains, bright blue sky. The middle of the picture is calm open sky and water. An empty lakeside lawn in the bottom fifth of the picture."
+  }
+}
