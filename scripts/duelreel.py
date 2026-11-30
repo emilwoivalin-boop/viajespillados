@@ -116,10 +116,31 @@ def caption(a, b):
 
 
 # ---------------------------------------------------------------- pictures
+def gradient(stops, bottom=False):
+    """Same as instagram.gradient, but for the 1080x1920 Reel frame (instagram.py works at post size)."""
+    g = Image.new("L", (1, H))
+    for y in range(H):
+        f = y / (H - 1)
+        f = 1 - f if bottom else f
+        a = 0.0
+        for (f0, a0), (f1, a1) in zip(stops, stops[1:]):
+            if f0 <= f <= f1:
+                a = a0 + (a1 - a0) * ((f - f0) / (f1 - f0) if f1 > f0 else 0)
+                break
+        g.putpixel((0, y), int(255 * a))
+    return g.resize((W, H))
+
+
 def photo(o):
     try:
         if o.get("foto"):
-            return ig.download_photo(o["foto"])
+            import io, requests
+            r = requests.get(re.sub(r"width=\d+", "width=1600", o["foto"]), timeout=60, headers=ig.UA)
+            r.raise_for_status()
+            im = ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert("RGB")
+            w, h = im.size
+            im = im.crop((int(w * .02), int(h * .02), int(w * .98), int(h * .98)))   # thin borders some photos have
+            return ImageOps.fit(im, (W, H), Image.LANCZOS, centering=(0.5, 0.5))
     except Exception as e:
         print(f"Foto de {o['destino']}: {e}")
     return Image.new("RGB", (W, H), NAVY)
@@ -168,15 +189,15 @@ def split_image(a, b, pa, pb, price_text, path, headline=None):
         band, pos = half(p, top)
         img.paste(band, pos)
     shade = Image.new("RGBA", (W, H), (10, 18, 34, 255))
-    img = Image.composite(shade, img, ig.gradient([(0, .62), (.22, 0), (1, 0)]))
-    img = Image.composite(shade, img, ig.gradient([(0, .60), (.26, 0), (1, 0)], bottom=True))
+    img = Image.composite(shade, img, gradient([(0, .62), (.22, 0), (1, 0)]))
+    img = Image.composite(shade, img, gradient([(0, .60), (.26, 0), (1, 0)], bottom=True))
     d = ImageDraw.Draw(img)
     d.rectangle([0, H // 2 - 7, W, H // 2 + 7], fill=WHITE)
-    label(img, 1, a["destino"], 640)
+    label(img, 1, a["destino"], 560)
     label(img, 2, b["destino"], H // 2 + 200)
     d = ImageDraw.Draw(img)
     pill(d, W / 2, H // 2, price_text, ig.font("Black", 70), YELLOW, NAVY, padx=44, h=124)
-    credit(img, a.get("credito"), H // 2 - 20)
+    credit(img, a.get("credito"), H // 2 - 78)
     credit(img, b.get("credito"))
     if headline:                                   # cover only (the video has the banner and subtitles there)
         ig.draw_text_with_shadow(img, (W // 2, 300), headline, ig.fit_font(d, headline, "Black", 104, W - 100, 60),
@@ -191,7 +212,7 @@ def split_image(a, b, pa, pb, price_text, path, headline=None):
 def single_image(o, p, n, path):
     img = p.convert("RGBA")
     shade = Image.new("RGBA", (W, H), (10, 18, 34, 255))
-    img = Image.composite(shade, img, ig.gradient([(0, .70), (.34, .25), (.5, 0), (1, 0)]))
+    img = Image.composite(shade, img, gradient([(0, .70), (.34, .25), (.5, 0), (1, 0)]))
     d = ImageDraw.Draw(img)
     y = 520
     pill(d, W / 2, y, f"OPCIÓN {n}", ig.font("Black", 48), YELLOW, NAVY); y += 110
@@ -264,7 +285,7 @@ def build(a, b):
             {"text": f"Con unos {pesos_words(avg)} pesos, {trip} desde Bogotá… ¿te vas a {a['destino']} o a "
                      f"{b['destino']}?", "hold": 0.4,
              "media": {"type": "file", "path": rel("split.jpg")},
-             "stick": {"action": "shrug", "x0": 0.82, "y": 0.47, "size": 300, "facing": -1}},
+             "stick": {"action": "shrug", "x0": 0.88, "y": 0.497, "size": 240, "facing": -1}},
             {"text": option_line(1, a), "media": {"type": "file", "path": rel("op1.jpg")},
              "stick": {"action": "point", "x0": 0.22, "y": 0.86, "size": 330, "facing": 1}},
             {"text": option_line(2, b), "media": {"type": "file", "path": rel("op2.jpg")},
