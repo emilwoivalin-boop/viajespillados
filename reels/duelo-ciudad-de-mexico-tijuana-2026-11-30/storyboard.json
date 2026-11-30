@@ -1,0 +1,95 @@
+{
+ "id": "duelo-ciudad-de-mexico-tijuana-2026-11-30",
+ "kind": "duelo",
+ "voice": "es-CO-SalomeNeural",
+ "rate": "+22%",
+ "pad": 0.25,
+ "banner": {
+  "logo": true
+ },
+ "caption_margin": 330,
+ "scenes": [
+  {
+   "text": "Con unos 957 mil pesos, ida y vuelta desde Bogotá… ¿te vas a Ciudad de México o a Tijuana?",
+   "hold": 0.4,
+   "media": {
+    "type": "file",
+    "path": "reels/duelo-ciudad-de-mexico-tijuana-2026-11-30/img/split.jpg"
+   },
+   "stick": {
+    "action": "shrug",
+    "x0": 0.88,
+    "y": 0.497,
+    "size": 240,
+    "facing": -1
+   }
+  },
+  {
+   "text": "Opción 1: Ciudad de México, ida y vuelta del jueves 6 al miércoles 12 de mayo, con 4 días libres. Plan: sube a las pirámides de Teotihuacán.",
+   "media": {
+    "type": "file",
+    "path": "reels/duelo-ciudad-de-mexico-tijuana-2026-11-30/img/op1.jpg"
+   },
+   "stick": {
+    "action": "point",
+    "x0": 0.22,
+    "y": 0.86,
+    "size": 330,
+    "facing": 1
+   }
+  },
+  {
+   "text": "Opción 2: Tijuana, ida y vuelta del lunes 10 al domingo 16 de mayo, con 4 días libres. Plan: recorre la Avenida Revolución.",
+   "media": {
+    "type": "file",
+    "path": "reels/duelo-ciudad-de-mexico-tijuana-2026-11-30/img/op2.jpg"
+   },
+   "stick": {
+    "action": "point",
+    "x0": 0.78,
+    "y": 0.86,
+    "size": 330,
+    "facing": -1
+   }
+  },
+  {
+   "text": "¿Uno o dos? Comenta cuál eliges y etiqueta a quien te llevarías. Los vuelos están en viajespillados punto com.",
+   "hold": 0.8,
+   "media": {
+    "type": "file",
+    "path": "reels/duelo-ciudad-de-mexico-tijuana-2026-11-30/img/final.jpg"
+   },
+   "stick": {
+    "action": "celebrate",
+    "x0": 0.5,
+    "y": 0.86,
+    "size": 300
+   }
+  }
+ ],
+ "caption": "¿Ciudad de México o Tijuana? Casi el mismo precio desde Bogotá ✈️\n\n1️⃣ Ciudad de México: $955.598 (ida y vuelta, con Viva, 1 escala, jue 6 – mié 12 may)\n2️⃣ Tijuana: $958.446 (ida y vuelta, con Viva, 1 escala, lun 10 – dom 16 may)\n\n¿Cuál eliges? Comenta 1 o 2 👇 y etiqueta a quien te llevarías.\nLos vuelos están en viajespillados.com (link en la bio). Los precios cambian rápido.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #ciudaddemexico #tijuana",
+ "yt_title": "¿Ciudad de México o Tijuana? Mismo precio desde Bogotá ✈️",
+ "feed_title": "Duelo: Ciudad de México o Tijuana",
+ "destinos": [
+  "Ciudad de México",
+  "Tijuana"
+ ],
+ "offers": [
+  {
+   "id": "ciudad-de-mexico-2026-11-26-955598",
+   "row": 110,
+   "destino": "Ciudad de México",
+   "precio": 955598
+  },
+  {
+   "id": "tijuana-2026-11-26-958446",
+   "row": 109,
+   "destino": "Tijuana",
+   "precio": 958446
+  }
+ ],
+ "photo_credits": [
+  "Gzzz / Wikimedia Commons, CC BY-SA 4.0",
+  "BrokenSphere / Wikimedia Commons, CC BY-SA 3.0"
+ ]
+}
