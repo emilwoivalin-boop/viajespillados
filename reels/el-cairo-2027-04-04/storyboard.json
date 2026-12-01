@@ -1,0 +1,188 @@
+{
+  "id": "el-cairo-2027-04-04",
+  "lang": "es",
+  "city": "El Cairo",
+  "country": "EGY",
+  "place": "Cairo, Egypt",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "+35%",
+  "cover_q": "¿Las pirámides ya eran antiguas cuando nació El Cairo?",
+  "facts": [
+    {
+      "text": "¿Sabías que cuando fundaron El Cairo, en el año 969, las pirámides de Guiza ya tenían más de 3.500 años?",
+      "stickers": [
+        {
+          "emoji": "📜",
+          "x": 0.27,
+          "y": 0.36,
+          "size": 220,
+          "at": "pirámides",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "969",
+        "small": "año de fundación",
+        "at": "969",
+        "x": 0.62,
+        "y": 0.33,
+        "count": false,
+        "drumroll": false,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "teach_walk",
+            "x0": -0.15,
+            "x1": 0.17,
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.4
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Cairo"
+    },
+    {
+      "text": "La Gran Pirámide de Guiza medía 146 metros y fue lo más alto construido por el ser humano durante unos 3.800 años.",
+      "lat": 29.9792,
+      "lon": 31.1342,
+      "view": 1200,
+      "label": "Gran Pirámide",
+      "photo": "File:The Great Pyramid of Giza (Pyramid of Cheops or Khufu) (14823042753).jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "tap",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+    },
+    {
+      "text": "Por la ciudad pasa el Nilo, uno de los ríos más largos del mundo: ¡unos 6.650 kilómetros hasta el Mediterráneo!",
+      "stickers": [
+        {
+          "emoji": "⛵",
+          "x": 0.3,
+          "y": 0.47,
+          "size": 250,
+          "at": "Nilo",
+          "sfx": "bubbles"
+        },
+        {
+          "emoji": "🌊",
+          "x": 0.74,
+          "y": 0.5,
+          "size": 220,
+          "at": "Mediterráneo",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "6.650 km",
+        "small": "de río",
+        "at": "6.650",
+        "y": 0.3,
+        "count": true,
+        "drumroll": true
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "swing",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Nile"
+    },
+    {
+      "text": "En el Cairo islámico está Khan el-Khalili, un bazar abierto desde 1382: ¡más de 600 años de regateo!",
+      "lat": 30.0477,
+      "lon": 31.2623,
+      "view": 1100,
+      "label": "Khan el-Khalili",
+      "photo": "File:Shopping in the spotlight (Cairo).jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "knock",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.7
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Khan_el-Khalili"
+    },
+    {
+      "text": "Y aquí casi nunca llueve: El Cairo recibe apenas unos 25 milímetros de lluvia en todo el año.",
+      "stickers": [
+        {
+          "emoji": "☀",
+          "x": 0.3,
+          "y": 0.45,
+          "size": 280,
+          "at": "llueve",
+          "sfx": "sparkle"
+        },
+        {
+          "emoji": "🌧",
+          "x": 0.75,
+          "y": 0.5,
+          "size": 190,
+          "at": "lluvia",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "25 mm",
+        "small": "de lluvia al año",
+        "at": "25",
+        "y": 0.3,
+        "count": false,
+        "drumroll": false,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "celebrate",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.6
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Cairo#Climate"
+    }
+  ],
+  "end": {
+    "text": "",
+    "stick": {
+      "action": "wave",
+      "x0": 0.5,
+      "y": 0.86,
+      "size": 330
+    },
+    "title": "Datos de El Cairo"
+  },
+  "caption": "5 datos de El Cairo que seguro no sabías 📍\n\n1. Cuando fundaron la ciudad, en el 969, las pirámides ya tenían más de 3.500 años\n2. La Gran Pirámide (146 m) fue lo más alto hecho por el ser humano durante unos 3.800 años\n3. El Nilo, que cruza la ciudad, mide unos 6.650 km\n4. El bazar Khan el-Khalili lleva abierto desde 1382\n5. Llueven apenas unos 25 mm al año\n\n¿Cuál te sorprendió más? ✈️\n\n#elcairo #egipto #datoscuriosos #piramides #viajespillados"
+}
