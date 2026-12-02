@@ -1,5 +1,21 @@
 [
  {
+  "kind": "video",
+  "title": "Reel: barcelona-2026-12-24",
+  "files": [
+   "reels/barcelona-2026-12-24/reel.mp4",
+   "reels/barcelona-2026-12-24/cover_ig.jpg"
+  ],
+  "caption": "¿Adivinas el destino? 🤔 Tres pistas, y la respuesta está al final del video.\n\n¿Le atinaste? Cuéntanos en los comentarios 👇\n\nVuelos baratos desde Bogotá en viajespillados.com (link en la bio).\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #adivinaeldestino #viajarbarato",
+  "yt_title": "¿Adivinas el destino? 🤔 3 pistas",
+  "instagram": "https://www.instagram.com/reel/DgctGnyB_k9/",
+  "at": "2026-12-02 08:53",
+  "id": "video-2026-12-02 08:53",
+  "destinos": [
+   "Barcelona"
+  ]
+ },
+ {
   "kind": "photos",
   "title": "Ofertas: Puerto Plata, Brisbane",
   "files": [
@@ -927,25 +943,6 @@
   "destinos": [
    "Buenos Aires",
    "Río de Janeiro"
-  ]
- },
- {
-  "kind": "photos",
-  "title": "Ofertas: Santiago de Chile, Hong Kong, El Cairo",
-  "files": [
-   "instagram/img/santiago-de-chile-2026-11-06-1092120.jpg",
-   "instagram/img/hong-kong-2026-11-06-5001460.jpg",
-   "instagram/img/el-cairo-2026-11-06-4792700.jpg"
-  ],
-  "caption": "3 destinos que tienes que conocer 🌎\n\n📍 Santiago de Chile, Chile\nSube al cerro San Cristóbal, visita viñedos del valle del Maipo y escápate a los cerros de colores de Valparaíso.\n\n📍 Hong Kong\nSube al Victoria Peak, cruza la bahía en el Star Ferry y visita el Gran Buda de Lantau.\n\n📍 El Cairo, Egipto\nVisita las pirámides de Giza, recorre el Gran Museo Egipcio y navega el Nilo en faluca.\n\n¿Cuál eliges? 👇\nVuelos baratos desde Bogotá en viajespillados.com ✈️\n\n#viajes #santiagodechile #hongkong #elcairo #viajespillados",
-  "yt_title": "3 destinos que tienes que conocer 🌎",
-  "instagram": "https://www.instagram.com/p/DfaV3BeFLk5/",
-  "at": "2026-11-06 14:19",
-  "id": "photos-2026-11-06 14:19",
-  "destinos": [
-   "Santiago de Chile",
-   "Hong Kong",
-   "El Cairo"
   ]
  }
 ]
