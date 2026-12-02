@@ -1,6 +1,6 @@
 Traceback (most recent call last):
-  File "/home/runner/work/viajespillados/viajespillados/scripts/reel.py", line 1067, in <module>
+  File "/home/runner/work/viajespillados/viajespillados/scripts/reel.py", line 1080, in <module>
     daily_post()
   File "/home/runner/work/viajespillados/viajespillados/scripts/reel.py", line 875, in daily_post
     raise RuntimeError(f"No hay Reel para hoy ({today}) en reels/daily.json: el paso A no corrió.")
-RuntimeError: No hay Reel para hoy (2026-11-29) en reels/daily.json: el paso A no corrió.
+RuntimeError: No hay Reel para hoy (2026-12-02) en reels/daily.json: el paso A no corrió.
