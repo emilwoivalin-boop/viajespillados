@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01 07:01",
+ "generado": "2026-12-01 19:21",
  "errores": {},
  "filas": [
   {
@@ -84,7 +84,7 @@
    "titulo": "Hong Kong",
    "enlace": "https://www.instagram.com/p/DgZ54BcG8-x/",
    "metrica": "alcance",
-   "valor": 0
+   "valor": 8
   },
   {
    "fecha": "2026-12-01",
@@ -96,107 +96,107 @@
    "titulo": "Hong Kong",
    "enlace": "https://www.instagram.com/p/DgZ54BcG8-x/",
    "metrica": "vistas",
+   "valor": 16
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "instagram",
+   "tipo": "post",
+   "id": "18102343502450357",
+   "publicado": "2026-12-01 11:46",
+   "destinos": "Hong Kong",
+   "titulo": "Hong Kong",
+   "enlace": "https://www.instagram.com/p/DgZ54BcG8-x/",
+   "metrica": "guardados",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "instagram",
+   "tipo": "post",
+   "id": "18102343502450357",
+   "publicado": "2026-12-01 11:46",
+   "destinos": "Hong Kong",
+   "titulo": "Hong Kong",
+   "enlace": "https://www.instagram.com/p/DgZ54BcG8-x/",
+   "metrica": "compartidos",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "instagram",
+   "tipo": "post",
+   "id": "18102343502450357",
+   "publicado": "2026-12-01 11:46",
+   "destinos": "Hong Kong",
+   "titulo": "Hong Kong",
+   "enlace": "https://www.instagram.com/p/DgZ54BcG8-x/",
+   "metrica": "interacciones",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18392774326232000",
+   "publicado": "2026-12-01 05:06",
+   "destinos": "El Cairo",
+   "titulo": "El Cairo",
+   "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
+   "metrica": "me_gusta",
+   "valor": 18
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18392774326232000",
+   "publicado": "2026-12-01 05:06",
+   "destinos": "El Cairo",
+   "titulo": "El Cairo",
+   "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
+   "metrica": "comentarios",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18392774326232000",
+   "publicado": "2026-12-01 05:06",
+   "destinos": "El Cairo",
+   "titulo": "El Cairo",
+   "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
+   "metrica": "alcance",
+   "valor": 1205
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18392774326232000",
+   "publicado": "2026-12-01 05:06",
+   "destinos": "El Cairo",
+   "titulo": "El Cairo",
+   "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
+   "metrica": "vistas",
+   "valor": 1342
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18392774326232000",
+   "publicado": "2026-12-01 05:06",
+   "destinos": "El Cairo",
+   "titulo": "El Cairo",
+   "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
+   "metrica": "guardados",
    "valor": 2
   },
   {
    "fecha": "2026-12-01",
    "canal": "instagram",
-   "tipo": "post",
-   "id": "18102343502450357",
-   "publicado": "2026-12-01 11:46",
-   "destinos": "Hong Kong",
-   "titulo": "Hong Kong",
-   "enlace": "https://www.instagram.com/p/DgZ54BcG8-x/",
-   "metrica": "guardados",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-01",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18102343502450357",
-   "publicado": "2026-12-01 11:46",
-   "destinos": "Hong Kong",
-   "titulo": "Hong Kong",
-   "enlace": "https://www.instagram.com/p/DgZ54BcG8-x/",
-   "metrica": "compartidos",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-01",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18102343502450357",
-   "publicado": "2026-12-01 11:46",
-   "destinos": "Hong Kong",
-   "titulo": "Hong Kong",
-   "enlace": "https://www.instagram.com/p/DgZ54BcG8-x/",
-   "metrica": "interacciones",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-01",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18392774326232000",
-   "publicado": "2026-12-01 05:06",
-   "destinos": "El Cairo",
-   "titulo": "El Cairo",
-   "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
-   "metrica": "me_gusta",
-   "valor": 13
-  },
-  {
-   "fecha": "2026-12-01",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18392774326232000",
-   "publicado": "2026-12-01 05:06",
-   "destinos": "El Cairo",
-   "titulo": "El Cairo",
-   "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
-   "metrica": "comentarios",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-01",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18392774326232000",
-   "publicado": "2026-12-01 05:06",
-   "destinos": "El Cairo",
-   "titulo": "El Cairo",
-   "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
-   "metrica": "alcance",
-   "valor": 876
-  },
-  {
-   "fecha": "2026-12-01",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18392774326232000",
-   "publicado": "2026-12-01 05:06",
-   "destinos": "El Cairo",
-   "titulo": "El Cairo",
-   "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
-   "metrica": "vistas",
-   "valor": 996
-  },
-  {
-   "fecha": "2026-12-01",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18392774326232000",
-   "publicado": "2026-12-01 05:06",
-   "destinos": "El Cairo",
-   "titulo": "El Cairo",
-   "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
-   "metrica": "guardados",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-01",
-   "canal": "instagram",
    "tipo": "reel",
    "id": "18392774326232000",
    "publicado": "2026-12-01 05:06",
@@ -216,7 +216,7 @@
    "titulo": "El Cairo",
    "enlace": "https://www.instagram.com/reel/DgZMHFgp6U4/",
    "metrica": "interacciones",
-   "valor": 13
+   "valor": 20
   },
   {
    "fecha": "2026-12-01",
@@ -252,7 +252,7 @@
    "titulo": "Aruba",
    "enlace": "https://www.instagram.com/p/DgY03SLGzck/",
    "metrica": "alcance",
-   "valor": 7
+   "valor": 8
   },
   {
    "fecha": "2026-12-01",
@@ -264,7 +264,7 @@
    "titulo": "Aruba",
    "enlace": "https://www.instagram.com/p/DgY03SLGzck/",
    "metrica": "vistas",
-   "valor": 11
+   "valor": 12
   },
   {
    "fecha": "2026-12-01",
@@ -336,7 +336,7 @@
    "titulo": "Belo Horizonte",
    "enlace": "https://www.instagram.com/reel/DgYGwIvTBMb/",
    "metrica": "alcance",
-   "valor": 190
+   "valor": 207
   },
   {
    "fecha": "2026-12-01",
@@ -348,7 +348,7 @@
    "titulo": "Belo Horizonte",
    "enlace": "https://www.instagram.com/reel/DgYGwIvTBMb/",
    "metrica": "vistas",
-   "valor": 214
+   "valor": 235
   },
   {
    "fecha": "2026-12-01",
@@ -372,7 +372,7 @@
    "titulo": "Belo Horizonte",
    "enlace": "https://www.instagram.com/reel/DgYGwIvTBMb/",
    "metrica": "compartidos",
-   "valor": 0
+   "valor": 2
   },
   {
    "fecha": "2026-12-01",
@@ -384,7 +384,7 @@
    "titulo": "Belo Horizonte",
    "enlace": "https://www.instagram.com/reel/DgYGwIvTBMb/",
    "metrica": "interacciones",
-   "valor": 6
+   "valor": 8
   },
   {
    "fecha": "2026-12-01",
@@ -600,7 +600,7 @@
    "titulo": "Río de Janeiro",
    "enlace": "https://www.instagram.com/reel/DgTKM1_tyFM/",
    "metrica": "vistas",
-   "valor": 1658
+   "valor": 1662
   },
   {
    "fecha": "2026-12-01",
@@ -1092,7 +1092,7 @@
    "titulo": "Santo Domingo",
    "enlace": "https://www.instagram.com/reel/DgOKU4xMcIu/",
    "metrica": "alcance",
-   "valor": 300
+   "valor": 301
   },
   {
    "fecha": "2026-12-01",
@@ -1104,7 +1104,7 @@
    "titulo": "Santo Domingo",
    "enlace": "https://www.instagram.com/reel/DgOKU4xMcIu/",
    "metrica": "vistas",
-   "valor": 344
+   "valor": 345
   },
   {
    "fecha": "2026-12-01",
@@ -1860,7 +1860,7 @@
    "titulo": "San Andrés",
    "enlace": "https://www.instagram.com/reel/DgGtBM8qMIJ/",
    "metrica": "vistas",
-   "valor": 2189
+   "valor": 2190
   },
   {
    "fecha": "2026-12-01",
@@ -2100,7 +2100,7 @@
    "titulo": "São Paulo",
    "enlace": "https://www.instagram.com/reel/DgBC9UeukP2/",
    "metrica": "alcance",
-   "valor": 2277
+   "valor": 2278
   },
   {
    "fecha": "2026-12-01",
@@ -2112,7 +2112,7 @@
    "titulo": "São Paulo",
    "enlace": "https://www.instagram.com/reel/DgBC9UeukP2/",
    "metrica": "vistas",
-   "valor": 2497
+   "valor": 2498
   },
   {
    "fecha": "2026-12-01",
@@ -2688,7 +2688,7 @@
    "titulo": "Montego Bay",
    "enlace": "https://www.instagram.com/reel/Df5fe5zJ7J4/",
    "metrica": "alcance",
-   "valor": 854
+   "valor": 855
   },
   {
    "fecha": "2026-12-01",
@@ -2700,7 +2700,7 @@
    "titulo": "Montego Bay",
    "enlace": "https://www.instagram.com/reel/Df5fe5zJ7J4/",
    "metrica": "vistas",
-   "valor": 1015
+   "valor": 1016
   },
   {
    "fecha": "2026-12-01",
@@ -3444,7 +3444,7 @@
    "titulo": "La Habana",
    "enlace": "https://www.instagram.com/reel/Dfu4RGcMrUU/",
    "metrica": "alcance",
-   "valor": 632
+   "valor": 634
   },
   {
    "fecha": "2026-12-01",
@@ -3456,7 +3456,7 @@
    "titulo": "La Habana",
    "enlace": "https://www.instagram.com/reel/Dfu4RGcMrUU/",
    "metrica": "vistas",
-   "valor": 723
+   "valor": 724
   },
   {
    "fecha": "2026-12-01",
@@ -4320,7 +4320,7 @@
    "titulo": "",
    "enlace": "",
    "metrica": "vistas_total",
-   "valor": 8603
+   "valor": 8622
   },
   {
    "fecha": "2026-12-01",
@@ -4332,7 +4332,43 @@
    "titulo": "",
    "enlace": "",
    "metrica": "videos",
-   "valor": 21
+   "valor": 22
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "youtube",
+   "tipo": "short",
+   "id": "kZ2OAXLRfes",
+   "publicado": "2026-12-01 14:24",
+   "destinos": "",
+   "titulo": "Datos curiosos de El Cairo 📍",
+   "enlace": "https://youtube.com/shorts/kZ2OAXLRfes",
+   "metrica": "vistas",
+   "valor": 29
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "youtube",
+   "tipo": "short",
+   "id": "kZ2OAXLRfes",
+   "publicado": "2026-12-01 14:24",
+   "destinos": "",
+   "titulo": "Datos curiosos de El Cairo 📍",
+   "enlace": "https://youtube.com/shorts/kZ2OAXLRfes",
+   "metrica": "me_gusta",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-01",
+   "canal": "youtube",
+   "tipo": "short",
+   "id": "kZ2OAXLRfes",
+   "publicado": "2026-12-01 14:24",
+   "destinos": "",
+   "titulo": "Datos curiosos de El Cairo 📍",
+   "enlace": "https://youtube.com/shorts/kZ2OAXLRfes",
+   "metrica": "comentarios",
+   "valor": 0
   },
   {
    "fecha": "2026-12-01",
@@ -4344,7 +4380,7 @@
    "titulo": "Qué hacer en Belo Horizonte ✈️",
    "enlace": "https://youtube.com/shorts/R-1cB_t4uhY",
    "metrica": "vistas",
-   "valor": 14
+   "valor": 17
   },
   {
    "fecha": "2026-12-01",
@@ -4416,7 +4452,7 @@
    "titulo": "Datos curiosos de Guayaquil 📍",
    "enlace": "https://youtube.com/shorts/5HDXlfagAMk",
    "metrica": "vistas",
-   "valor": 1086
+   "valor": 1087
   },
   {
    "fecha": "2026-12-01",
@@ -4848,7 +4884,7 @@
    "titulo": "San Andrés en 3 días: plan completo 🌴",
    "enlace": "https://youtube.com/shorts/8XPibnlfRRQ",
    "metrica": "vistas",
-   "valor": 250
+   "valor": 251
   },
   {
    "fecha": "2026-12-01",
@@ -5124,7 +5160,7 @@
    "titulo": "Ofertas: Hong Kong",
    "enlace": "https://x.com/viajespillados/status/2127730972821184515",
    "metrica": "vistas",
-   "valor": 0
+   "valor": 1
   },
   {
    "fecha": "2026-12-01",
@@ -5244,7 +5280,7 @@
    "titulo": "Ofertas: Aruba",
    "enlace": "https://x.com/viajespillados/status/2127579241512603727",
    "metrica": "vistas",
-   "valor": 7
+   "valor": 9
   },
   {
    "fecha": "2026-12-01",
@@ -5304,7 +5340,7 @@
    "titulo": "Reel: 8 días en Belo Horizonte",
    "enlace": "https://x.com/viajespillados/status/2127478042276634953",
    "metrica": "vistas",
-   "valor": 45
+   "valor": 48
   },
   {
    "fecha": "2026-12-01",
@@ -5484,7 +5520,7 @@
    "titulo": "Reel: 7 días en Río de Janeiro",
    "enlace": "https://x.com/viajespillados/status/2126781943177969757",
    "metrica": "vistas",
-   "valor": 94
+   "valor": 95
   },
   {
    "fecha": "2026-12-01",
