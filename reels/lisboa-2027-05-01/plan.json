@@ -1,0 +1,77 @@
+{
+ "id": "lisboa-2027-05-01",
+ "kind": "plan",
+ "offer": {
+  "destino": "Lisboa",
+  "pais": "Portugal",
+  "region": "Europa",
+  "aerolinea": "Air Canada",
+  "precio": 2811630,
+  "escalas": "1 escala",
+  "ida": "2027-05-01",
+  "vuelta": "2027-05-08",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20LIS%20from%20BOG%20on%202027-05-01%20through%202027-05-08&curr=COP&hl=es-419",
+  "sheet_row": 118,
+  "escala_larga": "Montreal"
+ },
+ "hora_salida": null,
+ "hook": "¿Y si este mayo recorres una ciudad entera colgado de un tranvía amarillo?",
+ "buddy": true,
+ "que_hacer": "Recorre la ciudad en el tranvía 28, prueba los pasteles de Belém y escápate a los palacios de Sintra.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "Audífonos puestos y ventanilla abierta: escala en Montreal, cruzamos el Atlántico y abajo asoman techitos naranjas junto a un río anchísimo.",
+  "llegada": "Pues sí, parce: ¡Lisboa! Sales del aeropuerto y el sol de mayo te pega en la cara.",
+  "dia1": "Lo primero: colgados del tranvía 28, amarillito, subiendo y bajando por las callecitas empinadas de Alfama.",
+  "dia2": "Al otro día, a Belém: la torre junto al río y pasteles de nata calienticos con canela.",
+  "dia3": "Día tres, de cuento: tren a Sintra y subes al Palacio da Pena, todo amarillo y rojo entre el bosque.",
+  "dia4": "Pa' respirar mar: tren por la costa hasta Cascais, arena dorada, barquitos y el Atlántico bien fresquito.",
+  "dia5": "Pa' cerrar con broche de oro: noche de fado en Alfama, entre faroles y guitarra portuguesa."
+ },
+ "caption_es": {
+  "hook": "¿Lisboa en 5 días, entre tranvías, pasteles y palacios de cuento? Pilla este plan, parce.",
+  "intro": "La capital de Portugal, sobre colinas junto al río Tajo, mezcla miradores, calles de piedra y mucha historia.",
+  "pais": "Portugal",
+  "dias": [
+   {
+    "titulo": "Tranvía 28 por Alfama",
+    "texto": "súbete al tranvía amarillo y recorre las callecitas más antiguas de la ciudad."
+   },
+   {
+    "titulo": "Belém",
+    "texto": "visita la Torre de Belém y prueba los pasteles de nata con canela."
+   },
+   {
+    "titulo": "Sintra",
+    "texto": "toma el tren y sube al Palacio da Pena, de colores, en medio del bosque."
+   },
+   {
+    "titulo": "Playa en Cascais",
+    "texto": "sigue la costa en tren y pasa la tarde en la arena frente al Atlántico."
+   },
+   {
+    "titulo": "Noche de fado",
+    "texto": "cierra el viaje oyendo fado en una tasca de Alfama."
+   }
+  ],
+  "dato": "el fado, la música más típica de Lisboa, es patrimonio cultural inmaterial de la Unesco desde 2011",
+  "epoca": "marzo a mayo y septiembre a octubre",
+  "para": "te gusta caminar, subir a miradores, la historia y comer rico",
+  "no_para": "odias las subidas: las calles son empinadas y de piedra, así que lleva zapatos cómodos",
+  "hashtags": [
+   "#lisboa",
+   "#portugal",
+   "#quehacerenlisboa"
+  ]
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white airplane flying across a calm blue sky in the upper part. Far below, a generic southern European coastline: a wide blue river mouth meeting the ocean, green hills and tiny clusters of white houses with orange roofs, no recognisable landmarks. Calm open sky in the top third.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a modern airport terminal building with big glass windows, a row of tall palm trees and small purple jacaranda trees in bloom, bright spring sunshine and clear blue sky. A wide, empty light grey sidewalk across the lower third of the picture.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A classic small yellow old-fashioned tram with a white roof on rails, climbing a steep narrow cobblestone street between colourful old houses with orange tiled roofs and facades covered in blue and white tiles, a church bell tower in the background, sunny blue sky. A wide, empty cobblestone sidewalk across the lower third of the picture, beside the tram tracks.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The Belem Tower: a white stone fortress tower with small turrets and a lacy balcony standing at the edge of a wide blue river, sunny sky. In the foreground, a small café table with a plate of round custard tarts with dark caramelised tops. A wide, empty stone riverside promenade across the lower third of the picture.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The Pena Palace: a fairytale hilltop palace with bright yellow and red walls, towers and a domed turret, on top of a green forested hill, sunny blue sky with a few clouds. A wide, empty stone terrace with a low wall across the lower third of the picture.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A small golden sandy beach in a calm bay, a few small colourful fishing boats floating on the blue Atlantic water, white houses with orange roofs along the shore, sunny afternoon. A wide, empty stretch of golden sand across the lower third of the picture.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Evening in an old narrow cobblestone alley, warm glowing wall lanterns on old houses with blue tiles, an open tavern doorway with warm light, a round pear-shaped Portuguese twelve-string guitar leaning on a wooden chair by the door, dark blue sky with first stars. A wide, empty cobblestone area across the lower third of the picture.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Lisbon: a yellow old-fashioned tram on a hillside street in the foreground on the left, colourful houses with orange roofs stepping down the hill to the wide blue river, a red suspension bridge far away on the horizon, bright daylight. The middle of the picture is calm open sky. An empty cobblestone viewpoint terrace in the bottom fifth."
+ }
+}
