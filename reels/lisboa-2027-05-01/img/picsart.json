@@ -1,15 +1,9 @@
 {
  "done": [
-  "vuelo 768x1376",
-  "llegada 768x1376",
-  "dia1 768x1376",
   "dia2 768x1376",
-  "dia3 768x1376",
-  "dia4 768x1376",
-  "dia5 768x1376",
   "cover 768x1376"
  ],
  "failed": [],
  "model": "gemini-3.1-flash-image",
- "time": "2026-12-03 03:22:18"
+ "time": "2026-12-03 03:24:48"
 }
