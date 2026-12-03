@@ -1,0 +1,470 @@
+{
+ "id": "lisboa-2027-05-01",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Y si este mayo recorres una ciudad entera colgado de un tranvía amarillo? Sábado 1 de mayo. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa' Europa!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "suitcase",
+     "x0": 0.05,
+     "x1": 0.36,
+     "y": 0.99,
+     "y1": 0.7,
+     "size": 480,
+     "size1": 245
+    }
+   ]
+  },
+  {
+   "text": "Audífonos puestos y ventanilla abierta: escala en Montreal, cruzamos el Atlántico y abajo asoman techitos naranjas junto a un río anchísimo.",
+   "media": {
+    "type": "file",
+    "path": "reels/lisboa-2027-05-01/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Pues sí, parce: ¡Lisboa! Sales del aeropuerto y el sol de mayo te pega en la cara.",
+   "media": {
+    "type": "file",
+    "path": "reels/lisboa-2027-05-01/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.88,
+    "size": 420,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": 1.05,
+      "x1": 0.66
+     },
+     {
+      "action": "celebrate",
+      "word": "Lisboa",
+      "mood": "wow"
+     },
+     {
+      "action": "point",
+      "word": "sol",
+      "facing": 1,
+      "mood": "love"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "pin",
+     "word": "Lisboa",
+     "x": 0.5,
+     "y": 0.44,
+     "size": 200
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.87,
+     "size": 400,
+     "facing": 1,
+     "beats": [
+      {
+       "action": "suitcase",
+       "x0": -0.05,
+       "x1": 0.38
+      },
+      {
+       "action": "dance",
+       "word": "Lisboa"
+      },
+      {
+       "action": "selfie",
+       "word": "sol"
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Lo primero: colgados del tranvía 28, amarillito, subiendo y bajando por las callecitas empinadas de Alfama.",
+   "media": {
+    "type": "file",
+    "path": "reels/lisboa-2027-05-01/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": 0.5,
+      "x1": 0.64,
+      "y": 0.97,
+      "y1": 0.82,
+      "size": 470,
+      "size1": 380
+     },
+     {
+      "action": "point",
+      "word": "tranvía",
+      "facing": -1,
+      "mood": "wow"
+     },
+     {
+      "action": "wave",
+      "word": "Alfama",
+      "facing": -1
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "photo",
+     "x0": 0.86,
+     "y": 0.95,
+     "size": 440,
+     "facing": -1
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "frac": 0.2
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Al otro día, a Belém: la torre junto al río y pasteles de nata calienticos con canela.",
+   "media": {
+    "type": "file",
+    "path": "reels/lisboa-2027-05-01/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.08,
+      "x1": 0.58
+     },
+     {
+      "action": "point",
+      "word": "torre",
+      "facing": -1,
+      "mood": "wow"
+     },
+     {
+      "action": "laugh",
+      "word": "pasteles",
+      "facing": 1,
+      "mood": "love"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "heart",
+     "word": "nata",
+     "x": 0.86,
+     "y": 0.62,
+     "size": 180
+    }
+   ],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Día tres, de cuento: tren a Sintra y subes al Palacio da Pena, todo amarillo y rojo entre el bosque.",
+   "media": {
+    "type": "file",
+    "path": "reels/lisboa-2027-05-01/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.92,
+    "size": 440,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.05,
+      "x1": 0.68
+     },
+     {
+      "action": "point",
+      "word": "Palacio",
+      "mood": "wow"
+     },
+     {
+      "action": "celebrate",
+      "word": "amarillo"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.93,
+     "size": 420,
+     "facing": 1,
+     "beats": [
+      {
+       "action": "walk",
+       "x0": 0.2,
+       "x1": 0.4
+      },
+      {
+       "action": "photo",
+       "word": "Palacio"
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Pa' respirar mar: tren por la costa hasta Cascais, arena dorada, barquitos y el Atlántico bien fresquito.",
+   "media": {
+    "type": "file",
+    "path": "reels/lisboa-2027-05-01/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "facing": -1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": 0.6,
+      "x1": 0.32,
+      "y": 0.93,
+      "y1": 0.74,
+      "size": 450,
+      "size1": 300
+     },
+     {
+      "action": "wade",
+      "word": "Atlántico",
+      "x0": 0.3,
+      "y": 0.69,
+      "size": 270
+     },
+     {
+      "action": "scared",
+      "word": "fresquito"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "relax",
+     "x0": 0.68,
+     "y": 0.92,
+     "size": 380,
+     "facing": -1,
+     "mood": "love"
+    },
+    {
+     "action": "relax",
+     "x0": 0.88,
+     "y": 0.77,
+     "size": 200,
+     "facing": -1
+    },
+    {
+     "action": "sip",
+     "x0": 0.12,
+     "y": 0.8,
+     "size": 210,
+     "facing": 1
+    }
+   ],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Pa' cerrar con broche de oro: noche de fado en Alfama, entre faroles y guitarra portuguesa.",
+   "media": {
+    "type": "file",
+    "path": "reels/lisboa-2027-05-01/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.28,
+      "x1": 0.42,
+      "y": 0.97,
+      "y1": 0.84,
+      "size": 460,
+      "size1": 390
+     },
+     {
+      "action": "point",
+      "word": "faroles",
+      "mood": "wow"
+     },
+     {
+      "action": "sip",
+      "word": "guitarra",
+      "mood": "love"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "sparkle",
+     "word": "faroles",
+     "x": 0.66,
+     "y": 0.37,
+     "size": 170
+    }
+   ],
+   "ambience": [
+    "crickets"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "facing": 1,
+     "beats": [
+      {
+       "action": "walk",
+       "x0": 0.06,
+       "x1": 0.17,
+       "y": 0.99,
+       "y1": 0.88,
+       "size": 470,
+       "size1": 410
+      },
+      {
+       "action": "dance",
+       "word": "guitarra"
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "El sábado aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cinco días libres!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "suitcase",
+     "x0": 0.36,
+     "x1": 0.58,
+     "y": 0.7,
+     "y1": 0.99,
+     "size": 245,
+     "size1": 480
+    }
+   ]
+  }
+ ],
+ "end": {
+  "text": "El tiquete, ida y vuelta con Air Canada: 2 millones 812 mil pesos. Esto no se ve todos los días. El link está en el perfil: viajespillados punto com.",
+  "title": "8 días en Lisboa",
+  "kicker": "",
+  "airline": "Air Canada · 1 escala · escala larga en Montreal",
+  "price": "$2.811.630",
+  "detail": "ida y vuelta · 1 may – 8 may",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/lisboa-2027-05-01/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "8 días en Lisboa desde Bogotá ✈️ Recorre la ciudad en el tranvía 28, prueba los pasteles de Belém y escápate a los palacios de Sintra. Ida y vuelta con Air Canada desde $2.811.630 (1 may – 8 may). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #lisboa #ofertasdevuelos"
+}

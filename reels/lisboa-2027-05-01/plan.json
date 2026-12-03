@@ -73,5 +73,300 @@
   "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A small golden sandy beach in a calm bay, a few small colourful fishing boats floating on the blue Atlantic water, white houses with orange roofs along the shore, sunny afternoon. A wide, empty stretch of golden sand across the lower third of the picture.",
   "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Evening in an old narrow cobblestone alley, warm glowing wall lanterns on old houses with blue tiles, an open tavern doorway with warm light, a round pear-shaped Portuguese twelve-string guitar leaning on a wooden chair by the door, dark blue sky with first stars. A wide, empty cobblestone area across the lower third of the picture.",
   "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Lisbon: a plain yellow old-fashioned tram with no lettering, no signs and no numbers on it, on a hillside street in the foreground on the left, colourful houses with orange roofs stepping down the hill to the wide blue river, a red suspension bridge far away on the horizon, bright daylight. The middle of the picture is calm open sky. An empty cobblestone viewpoint terrace in the bottom fifth."
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.88,
+    "size": 420,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": 1.05,
+      "x1": 0.66
+     },
+     {
+      "action": "celebrate",
+      "word": "Lisboa",
+      "mood": "wow"
+     },
+     {
+      "action": "point",
+      "word": "sol",
+      "facing": 1,
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.87,
+     "size": 400,
+     "facing": 1,
+     "beats": [
+      {
+       "action": "suitcase",
+       "x0": -0.05,
+       "x1": 0.38
+      },
+      {
+       "action": "dance",
+       "word": "Lisboa"
+      },
+      {
+       "action": "selfie",
+       "word": "sol"
+      }
+     ]
+    }
+   ],
+   "pop": {
+    "icon": "pin",
+    "word": "Lisboa",
+    "x": 0.5,
+    "y": 0.44,
+    "size": 200
+   },
+   "ambience": "birds"
+  },
+  "dia1": {
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": 0.5,
+      "x1": 0.64,
+      "y": 0.97,
+      "y1": 0.82,
+      "size": 470,
+      "size1": 380
+     },
+     {
+      "action": "point",
+      "word": "tranvía",
+      "facing": -1,
+      "mood": "wow"
+     },
+     {
+      "action": "wave",
+      "word": "Alfama",
+      "facing": -1
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "photo",
+     "x0": 0.86,
+     "y": 0.95,
+     "size": 440,
+     "facing": -1
+    }
+   ],
+   "pop": null,
+   "ambience": "birds",
+   "sfx": [
+    {
+     "kind": "bell",
+     "frac": 0.2
+    }
+   ]
+  },
+  "dia2": {
+   "stick": {
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.08,
+      "x1": 0.58
+     },
+     {
+      "action": "point",
+      "word": "torre",
+      "facing": -1,
+      "mood": "wow"
+     },
+     {
+      "action": "laugh",
+      "word": "pasteles",
+      "facing": 1,
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "heart",
+    "word": "nata",
+    "x": 0.86,
+    "y": 0.62,
+    "size": 180
+   },
+   "ambience": "waves"
+  },
+  "dia3": {
+   "stick": {
+    "y": 0.92,
+    "size": 440,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.05,
+      "x1": 0.68
+     },
+     {
+      "action": "point",
+      "word": "Palacio",
+      "mood": "wow"
+     },
+     {
+      "action": "celebrate",
+      "word": "amarillo"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.93,
+     "size": 420,
+     "facing": 1,
+     "beats": [
+      {
+       "action": "walk",
+       "x0": 0.2,
+       "x1": 0.4
+      },
+      {
+       "action": "photo",
+       "word": "Palacio"
+      }
+     ]
+    }
+   ],
+   "pop": null,
+   "ambience": "birds"
+  },
+  "dia4": {
+   "stick": {
+    "facing": -1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": 0.6,
+      "x1": 0.32,
+      "y": 0.93,
+      "y1": 0.74,
+      "size": 450,
+      "size1": 300
+     },
+     {
+      "action": "wade",
+      "word": "Atlántico",
+      "x0": 0.3,
+      "y": 0.69,
+      "size": 270
+     },
+     {
+      "action": "scared",
+      "word": "fresquito"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "relax",
+     "x0": 0.68,
+     "y": 0.92,
+     "size": 380,
+     "facing": -1,
+     "mood": "love"
+    },
+    {
+     "action": "relax",
+     "x0": 0.88,
+     "y": 0.77,
+     "size": 200,
+     "facing": -1
+    },
+    {
+     "action": "sip",
+     "x0": 0.12,
+     "y": 0.8,
+     "size": 210,
+     "facing": 1
+    }
+   ],
+   "pop": null,
+   "ambience": "waves"
+  },
+  "dia5": {
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.28,
+      "x1": 0.42,
+      "y": 0.97,
+      "y1": 0.84,
+      "size": 460,
+      "size1": 390
+     },
+     {
+      "action": "point",
+      "word": "faroles",
+      "mood": "wow"
+     },
+     {
+      "action": "sip",
+      "word": "guitarra",
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "facing": 1,
+     "beats": [
+      {
+       "action": "walk",
+       "x0": 0.06,
+       "x1": 0.17,
+       "y": 0.99,
+       "y1": 0.88,
+       "size": 470,
+       "size1": 410
+      },
+      {
+       "action": "dance",
+       "word": "guitarra"
+      }
+     ]
+    }
+   ],
+   "pop": {
+    "icon": "sparkle",
+    "word": "faroles",
+    "x": 0.66,
+    "y": 0.37,
+    "size": 170
+   },
+   "ambience": "crickets"
+  }
  }
 }
