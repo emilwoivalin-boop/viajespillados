@@ -1178,6 +1178,18 @@
       "published_at": "2026-12-03 09:58",
       "carousel": true,
       "captura": false
+    },
+    {
+      "id": "paris-2026-12-03-3190758",
+      "destino": "París",
+      "precio": 3190758,
+      "sheet_row": 131,
+      "media_id": "18139462612636815",
+      "permalink": "https://www.instagram.com/p/DggKw1bj6Bc/",
+      "image": "https://raw.githubusercontent.com/emilwoivalin-boop/viajespillados/main/instagram/img/paris-2026-12-03-3190758.jpg",
+      "published_at": "2026-12-03 17:09",
+      "carousel": false,
+      "captura": false
     }
   ]
 }
