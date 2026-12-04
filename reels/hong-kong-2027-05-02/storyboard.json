@@ -1,0 +1,178 @@
+{
+  "id": "hong-kong-2027-05-02",
+  "lang": "es",
+  "city": "Hong Kong",
+  "country": "HKG",
+  "place": "Hong Kong",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "+35%",
+  "cover_q": "¿Ni Nueva York tiene tantos rascacielos como esta ciudad?",
+  "facts": [
+    {
+      "text": "¿Sabías que Hong Kong es la ciudad con más rascacielos del mundo? ¡Más que Nueva York, Dubái o Shanghái!",
+      "stickers": [
+        {
+          "emoji": "🏙",
+          "x": 0.3,
+          "y": 0.38,
+          "size": 240,
+          "at": "rascacielos",
+          "sfx": "pop"
+        }
+      ],
+      "stick": {
+        "beats": [
+          {
+            "action": "teach_walk",
+            "x0": -0.15,
+            "x1": 0.17,
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.4
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Hong_Kong"
+    },
+    {
+      "text": "Cada noche, el puerto de Victoria se prende con la Sinfonía de Luces, el show permanente de luz y sonido más grande del mundo, según Guinness.",
+      "lat": 22.2935,
+      "lon": 114.1715,
+      "view": 1400,
+      "label": "Puerto de Victoria",
+      "photo": "File:Vista del Puerto de Victoria desde Sky100, Hong Kong, 2013-08-09, DD 02.JPG",
+      "stick": {
+        "beats": [
+          {
+            "action": "tap",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/A_Symphony_of_Lights"
+    },
+    {
+      "text": "Hong Kong no es solo una ciudad: tiene más de 260 islas, y a muchas llegas en ferry.",
+      "stickers": [
+        {
+          "emoji": "🏝",
+          "x": 0.28,
+          "y": 0.47,
+          "size": 250,
+          "at": "islas",
+          "sfx": "pop"
+        },
+        {
+          "emoji": "⛴",
+          "x": 0.75,
+          "y": 0.5,
+          "size": 230,
+          "at": "ferry",
+          "sfx": "whistle"
+        }
+      ],
+      "stat": {
+        "big": "260",
+        "small": "islas",
+        "at": "260",
+        "y": 0.3,
+        "count": true,
+        "drumroll": true
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "swing",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/List_of_islands_of_Hong_Kong"
+    },
+    {
+      "text": "En la isla de Lantau está el Gran Buda de Tian Tan: una estatua de bronce de 34 metros, terminada en 1993.",
+      "lat": 22.254,
+      "lon": 113.9049,
+      "view": 1200,
+      "label": "Gran Buda de Tian Tan",
+      "photo": "File:Tian Tan Buddha by Beria.jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "knock",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.7
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Tian_Tan_Buddha"
+    },
+    {
+      "text": "Y para subir a Victoria Peak está el Peak Tram, un funicular que lleva pasajeros desde 1888. ¡Es más viejo que la Torre Eiffel!",
+      "stickers": [
+        {
+          "emoji": "🚋",
+          "x": 0.3,
+          "y": 0.47,
+          "size": 260,
+          "at": "funicular",
+          "sfx": "ding"
+        },
+        {
+          "emoji": "⛰",
+          "x": 0.75,
+          "y": 0.45,
+          "size": 220,
+          "at": "Victoria",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "1888",
+        "small": "desde",
+        "at": "1888",
+        "y": 0.3,
+        "count": false,
+        "drumroll": false,
+        "sfx": "chime"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "celebrate",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.6
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Peak_Tram"
+    }
+  ],
+  "end": {
+    "text": "",
+    "stick": {
+      "action": "wave",
+      "x0": 0.5,
+      "y": 0.86,
+      "size": 330
+    },
+    "title": "Datos de Hong Kong"
+  },
+  "caption": "5 datos de Hong Kong que seguro no sabías 📍\n\n1. Es la ciudad con más rascacielos del mundo\n2. La Sinfonía de Luces del puerto de Victoria es el show permanente de luz y sonido más grande del mundo\n3. Tiene más de 260 islas\n4. El Gran Buda de Tian Tan mide 34 m y es de bronce\n5. El Peak Tram funciona desde 1888, antes que la Torre Eiffel\n\n¿Cuál te sorprendió más? ✈️\n\n#hongkong #datoscuriosos #asia #viajespillados"
+}
