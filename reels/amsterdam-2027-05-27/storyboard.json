@@ -1,0 +1,62 @@
+{
+ "answer": "Ámsterdam",
+ "clues": [
+  {
+   "text": "aquí te saludan con un «hoi», y el antojo típico es el stroopwafel, una galleta rellena de caramelo.",
+   "stickers": [
+    {
+     "emoji": "👋",
+     "at": "hoi",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 240
+    },
+    {
+     "emoji": "🧀",
+     "at": "antojo",
+     "x": 0.72,
+     "y": 0.5,
+     "size": 220
+    }
+   ]
+  },
+  {
+   "text": "pagas en euros, todo el mundo se mueve en bicicleta y sus canales son Patrimonio de la Humanidad.",
+   "stickers": [
+    {
+     "emoji": "💰",
+     "at": "euros",
+     "x": 0.25,
+     "y": 0.44,
+     "size": 220
+    },
+    {
+     "emoji": "🚲",
+     "at": "bicicleta",
+     "x": 0.72,
+     "y": 0.5,
+     "size": 250
+    }
+   ]
+  },
+  {
+   "text": "queda en los Países Bajos, la tierra de los tulipanes y los molinos, y es su capital.",
+   "stickers": [
+    {
+     "emoji": "🇳🇱",
+     "at": "Países",
+     "x": 0.28,
+     "y": 0.46,
+     "size": 230
+    },
+    {
+     "emoji": "🌷",
+     "at": "tulipanes",
+     "x": 0.7,
+     "y": 0.43,
+     "size": 250
+    }
+   ]
+  }
+ ]
+}
