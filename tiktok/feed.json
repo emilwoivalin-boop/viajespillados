@@ -1,5 +1,22 @@
 [
  {
+  "kind": "photos",
+  "title": "Ofertas: La Paz, Roma",
+  "files": [
+   "instagram/img/la-paz-2026-12-05-1942980.jpg",
+   "instagram/img/roma-2026-12-05-2965813.jpg"
+  ],
+  "caption": "2 destinos que tienes que conocer 🌎\n\n📍 La Paz, Bolivia\nSube en el teleférico sobre la ciudad, recorre el Valle de la Luna y haz una excursión al lago Titicaca.\n\n📍 Roma, Italia\nVisita el Coliseo, lanza una moneda en la Fontana di Trevi y recorre los Museos Vaticanos.\n\n¿Cuál eliges? 👇\nVuelos baratos desde Bogotá en viajespillados.com ✈️\n\n#viajes #lapaz #roma #viajespillados",
+  "yt_title": "2 destinos que tienes que conocer 🌎",
+  "instagram": "https://www.instagram.com/p/Dgl8CSckYiX/",
+  "at": "2026-12-05 22:56",
+  "id": "photos-2026-12-05 22:56",
+  "destinos": [
+   "La Paz",
+   "Roma"
+  ]
+ },
+ {
   "kind": "video",
   "title": "Reel: amsterdam-2027-05-27",
   "files": [
@@ -940,23 +957,6 @@
   "id": "video-2026-11-11 18:29",
   "destinos": [
    "Ciudad de México"
-  ]
- },
- {
-  "kind": "photos",
-  "title": "Ofertas: Montego Bay, Puerto Plata",
-  "files": [
-   "instagram/img/montego-bay-2026-11-11-574495.jpg",
-   "instagram/img/puerto-plata-2026-11-11-570685.jpg"
-  ],
-  "caption": "2 destinos que tienes que conocer 🌎\n\n📍 Montego Bay, Jamaica\nRelájate en Doctor's Cave Beach, ve hasta las playas de Negril y sube las cascadas de Dunn's River en Ocho Ríos.\n\n📍 Puerto Plata, República Dominicana\nSube en teleférico a la Loma Isabel de Torres, salta las cascadas de Damajagua y pasa la tarde en las playas de Sosúa o Cabarete.\n\n¿Cuál eliges? 👇\nVuelos baratos desde Bogotá en viajespillados.com ✈️\n\n#viajes #montegobay #puertoplata #viajespillados",
-  "yt_title": "2 destinos que tienes que conocer 🌎",
-  "instagram": "https://www.instagram.com/p/DfnPHXXmkEo/",
-  "at": "2026-11-11 14:30",
-  "id": "photos-2026-11-11 14:30",
-  "destinos": [
-   "Montego Bay",
-   "Puerto Plata"
   ]
  }
 ]
