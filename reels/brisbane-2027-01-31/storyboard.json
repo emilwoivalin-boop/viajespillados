@@ -1,0 +1,190 @@
+{
+ "id": "brisbane-2027-01-31",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Diez días de verano en pleno febrero, entre koalas, olas y playa en la ciudad? Domingo 31 de enero. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa' Oceanía!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  },
+  {
+   "text": "Agárrate, que esto se pone bueno: escala en Doha, cruzamos medio planeta y abajo aparecen playas larguísimas junto a un océano enorme.",
+   "media": {
+    "type": "file",
+    "path": "reels/brisbane-2027-01-31/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Plot twist: ¡estamos en Brisbane! Sales del aeropuerto y te abraza un calorcito húmedo de verano.",
+   "media": {
+    "type": "file",
+    "path": "reels/brisbane-2027-01-31/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Arrancamos en South Bank: una laguna con playa de arena en plena ciudad, junto al río y con rascacielos al fondo.",
+   "media": {
+    "type": "file",
+    "path": "reels/brisbane-2027-01-31/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Al otro día, a Lone Pine: koalas dormilones colgados de los eucaliptos y canguros que comen de tu mano.",
+   "media": {
+    "type": "file",
+    "path": "reels/brisbane-2027-01-31/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Mañanita de playa: escapada a la Gold Coast, olas pa' surfear y arena dorada que no se acaba.",
+   "media": {
+    "type": "file",
+    "path": "reels/brisbane-2027-01-31/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Ya de noche, al ferry CityCat por el río, pasando debajo del puente Story todo iluminado.",
+   "media": {
+    "type": "file",
+    "path": "reels/brisbane-2027-01-31/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Último día, y se viene la joya: atardecer en el mirador del monte Coot-tha, con toda la ciudad a tus pies.",
+   "media": {
+    "type": "file",
+    "path": "reels/brisbane-2027-01-31/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "El martes aterrizas en Bogotá, feliz y descansado.",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  }
+ ],
+ "end": {
+  "text": "¿Lo mejor? El vuelo ida y vuelta con Qatar Airways y Virgin Australia sale en 6 millones 62 mil pesos. Pilas, que vuela. Esta y más ofertas en viajespillados punto com.",
+  "title": "10 días en Brisbane",
+  "kicker": "",
+  "airline": "Qatar Airways y Virgin Australia · 2 escalas · escala larga en Doha",
+  "price": "$6.062.057",
+  "detail": "ida y vuelta · 31 ene – 9 feb",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/brisbane-2027-01-31/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "10 días en Brisbane desde Bogotá ✈️ Nada en la laguna de South Bank, conoce koalas en Lone Pine y escápate a las playas de la Gold Coast. Ida y vuelta con Qatar Airways y Virgin Australia desde $6.062.057 (31 ene – 9 feb). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #brisbane #ofertasdevuelos"
+}

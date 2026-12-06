@@ -1,0 +1,74 @@
+{
+ "id": "brisbane-2027-01-31",
+ "kind": "plan",
+ "offer": {
+  "destino": "Brisbane",
+  "pais": "Australia",
+  "region": "Oceanía",
+  "aerolinea": "Qatar Airways y Virgin Australia",
+  "precio": 6062057,
+  "escalas": "2 escalas",
+  "ida": "2027-01-31",
+  "vuelta": "2027-02-09",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20BNE%20from%20BOG%20on%202027-01-31%20through%202027-02-09&curr=COP&hl=es-419",
+  "sheet_row": 122,
+  "escala_larga": "Doha"
+ },
+ "hora_salida": null,
+ "hook": "¿Diez días de verano en pleno febrero, entre koalas, olas y playa en la ciudad?",
+ "buddy": false,
+ "que_hacer": "Nada en la laguna de South Bank, conoce koalas en Lone Pine y escápate a las playas de la Gold Coast.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "Agárrate, que esto se pone bueno: escala en Doha, cruzamos medio planeta y abajo aparecen playas larguísimas junto a un océano enorme.",
+  "llegada": "Plot twist: ¡estamos en Brisbane! Sales del aeropuerto y te abraza un calorcito húmedo de verano.",
+  "dia1": "Arrancamos en South Bank: una laguna con playa de arena en plena ciudad, junto al río y con rascacielos al fondo.",
+  "dia2": "Al otro día, a Lone Pine: koalas dormilones colgados de los eucaliptos y canguros que comen de tu mano.",
+  "dia3": "Mañanita de playa: escapada a la Gold Coast, olas pa' surfear y arena dorada que no se acaba.",
+  "dia4": "Ya de noche, al ferry CityCat por el río, pasando debajo del puente Story todo iluminado.",
+  "dia5": "Último día, y se viene la joya: atardecer en el mirador del monte Coot-tha, con toda la ciudad a tus pies."
+ },
+ "caption_es": {
+  "hook": "¿Brisbane en 5 días, entre koalas, olas y una playa en plena ciudad? Pilla este plan, parce.",
+  "pais": "Australia",
+  "dias": [
+   {
+    "titulo": "Laguna de South Bank",
+    "texto": "date un chapuzón en la playa artificial junto al río, con los rascacielos al frente."
+   },
+   {
+    "titulo": "Koalas en Lone Pine",
+    "texto": "mira koalas de cerquita y dales de comer a los canguros."
+   },
+   {
+    "titulo": "Gold Coast",
+    "texto": "escápate a sus playas larguísimas de arena dorada y olas pa' surfear."
+   },
+   {
+    "titulo": "Ferry CityCat",
+    "texto": "recorre el río de noche y pasa debajo del puente Story iluminado."
+   },
+   {
+    "titulo": "Mirador Coot-tha",
+    "texto": "cierra el viaje viendo el atardecer sobre toda la ciudad."
+   }
+  ],
+  "dato": "Lone Pine, abierto en 1927, es el santuario de koalas más antiguo del mundo",
+  "no_para": "quieres viajar sin papeleo: Australia exige visa de visitante tramitada antes de viajar",
+  "hashtags": [
+   "#brisbane",
+   "#australia",
+   "#quehacerenbrisbane"
+  ]
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white modern passenger jet airliner with two engines under its wings (not a propeller plane), and far below a generic coastline: a huge deep-blue ocean, long golden sandy beaches and green bushland, no city, no buildings, no landmark, clear bright blue sky. The top third is calm blue sky.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a modern low airport terminal with a long glass facade and flat roof, completely plain walls with no signs, no lettering, no words and no logos anywhere, a few tall palm trees and gum trees, hot sunny summer blue sky. A wide, empty light-grey sidewalk across the lower third of the picture.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A city lagoon beach: a calm turquoise swimming lagoon with a small sandy beach and palm trees, a wide brown river behind it and a row of modern skyscrapers on the far bank, sunny blue sky. A wide, empty stretch of light sand across the lower third of the picture.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A wildlife sanctuary: several grey koalas sleeping in the forks of tall eucalyptus trees, a few brown kangaroos resting on a green grassy field with a low wooden fence, sunny blue sky. A wide, empty dirt path clearly visible across the lower third of the picture.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A very long golden surf beach with rolling white-capped waves, a row of tall white high-rise apartment towers along the shore in the distance, a few colourful surfboards stuck upright in the sand, bright blue sky. A wide, empty stretch of golden sand across the lower half of the picture.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Night scene on a wide river: a large grey steel cantilever bridge lit up with blue and purple lights, a sleek white catamaran ferry boat on the water, city skyscrapers with lit windows, dark blue night sky with stars, plain boat and buildings with no signs, no lettering and no words. A wide, empty wooden boardwalk along the river across the lower third of the picture.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A hilltop lookout at sunset: a simple wooden viewing platform with a railing, green bushland and gum trees on the hillside, and far below a city skyline beside a winding river, orange and pink sunset sky. The wooden platform floor in the lower third of the picture is wide and empty.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic bright daytime view of a sunny subtropical riverside city: a wide winding river with a large steel cantilever bridge, modern skyscrapers, palm trees and a turquoise city lagoon on the riverbank, bright blue sky. The middle of the picture is calm open sky and water. An empty sandy lagoon beach in the bottom fifth of the picture."
+ }
+}

@@ -294,5 +294,13 @@
   "status": "published",
   "note": "Ámsterdam 27 may–2 jun, destino nuevo. Destinos nuevos con ida y vuelta: Ámsterdam 27 may–2 jun, Brisbane 31 ene–9 feb, Nueva York 13–20 jun, Curaçao 19–26 jun, Malta 3–9 jun. Con fila en el Price log: Ámsterdam score 7 − 1 (sale en 173 días) + 0 (4 días libres) + 0 (7 días) = 6, Brisbane 8 + 1 − 2 − 1 = 6, Curaçao 6 − 1 − 2 + 0 = 3; empate → menos días libres (Ámsterdam 4 vs 7). Canales en la foto y cultura reconocible (bicis, tulipanes) para las pistas. Air Canada 1 escala (escala larga en Montreal).",
   "permalink": "https://www.instagram.com/reel/DglOYqSRHK1/"
+ },
+ "2026-12-06": {
+  "id": "brisbane-2027-01-31",
+  "destino": "Brisbane",
+  "status": "prompts_pending",
+  "buddy": false,
+  "drive_folder_id": "",
+  "note": "Brisbane 31 ene–9 feb, destino nuevo. Ningún candidato con 0–1 días libres. Destinos nuevos: Brisbane, Nueva York, Curaçao, Malta, La Paz, Roma. Con fila en el Price log: Brisbane score 8 + 1 (sale en 56 días) − 2 (7 días libres) − 1 (10 días) = 6; Roma 7 − 1 − 2 + 0 = 4; Curaçao 6 − 1 − 2 + 0 = 3; La Paz 4 − 1 + 0 + 0 = 3; Nueva York y Malta sin fila coincidente (precio >3 %). 20% bajo el mínimo usual. Qatar Airways y Virgin Australia, 2 escalas (escala larga en Doha). Brisbane no está en Where Next: plan desde Qué hacer + ferry CityCat y monte Coot-tha. Sin ocasión."
  }
 }
