@@ -70,5 +70,242 @@
   "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Night scene on a wide river: a large grey steel cantilever bridge lit up with blue and purple lights, a sleek white catamaran ferry boat on the water, city skyscrapers with lit windows, dark blue night sky with stars, plain boat and buildings with no signs, no lettering and no words. A wide, empty wooden boardwalk along the river across the lower third of the picture.",
   "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Full-bleed illustration filling the whole canvas edge to edge, no border, no frame, no white margin. A hilltop lookout at sunset: a simple wooden viewing platform with a railing, green bushland and gum trees on the hillside, and far below a city skyline beside a winding river, orange and pink sunset sky. The wooden platform floor in the lower third of the picture is wide and empty.",
   "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic bright daytime view of a sunny subtropical riverside city: a wide winding river with a large steel cantilever bridge, modern skyscrapers, palm trees and a turquoise city lagoon on the riverbank, bright blue sky. The middle of the picture is calm open sky and water. An empty sandy lagoon beach in the bottom fifth of the picture."
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.87,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "Brisbane",
+      "mood": "wow"
+     },
+     {
+      "action": "laugh",
+      "word": "calorcito",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "birds",
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ]
+  },
+  "dia1": {
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": 0.12,
+      "x1": 0.42,
+      "y": 0.95,
+      "y1": 0.76,
+      "size": 470,
+      "size1": 340
+     },
+     {
+      "action": "wade",
+      "word": "laguna",
+      "x0": 0.45,
+      "y": 0.68,
+      "size": 300
+     },
+     {
+      "action": "point",
+      "word": "rascacielos",
+      "mood": "wow"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "action": "relax",
+     "x0": 0.74,
+     "y": 0.88,
+     "size": 330,
+     "facing": -1
+    },
+    {
+     "action": "sip",
+     "x0": 0.88,
+     "y": 0.76,
+     "size": 250,
+     "facing": -1
+    }
+   ],
+   "pop": null,
+   "ambience": "waves",
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.4
+    }
+   ]
+  },
+  "dia2": {
+   "stick": {
+    "y": 0.9,
+    "size": 440,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.05,
+      "x1": 0.32
+     },
+     {
+      "action": "point",
+      "word": "koalas",
+      "mood": "love"
+     },
+     {
+      "action": "laugh",
+      "word": "mano",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "heart",
+    "word": "koalas",
+    "x": 0.72,
+    "y": 0.4,
+    "size": 180
+   },
+   "ambience": "birds"
+  },
+  "dia3": {
+   "stick": {
+    "facing": -1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": 0.88,
+      "x1": 0.42,
+      "y": 0.93,
+      "y1": 0.68,
+      "size": 470,
+      "size1": 320
+     },
+     {
+      "action": "swim",
+      "word": "olas",
+      "x0": 0.35,
+      "x1": 0.15,
+      "y": 0.52,
+      "size": 280
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "action": "relax",
+     "x0": 0.22,
+     "y": 0.88,
+     "size": 330,
+     "facing": 1
+    },
+    {
+     "action": "sip",
+     "x0": 0.62,
+     "y": 0.64,
+     "size": 230,
+     "facing": -1
+    }
+   ],
+   "pop": {
+    "icon": "sun",
+    "word": "playa",
+    "x": 0.15,
+    "y": 0.1,
+    "size": 210
+   },
+   "ambience": "waves"
+  },
+  "dia4": {
+   "stick": {
+    "y": 0.9,
+    "size": 450,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.05,
+      "x1": 0.5
+     },
+     {
+      "action": "wave",
+      "word": "ferry",
+      "facing": -1
+     },
+     {
+      "action": "photo",
+      "word": "puente",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "sparkle",
+    "word": "iluminado",
+    "x": 0.78,
+    "y": 0.37,
+    "size": 180
+   },
+   "ambience": "crickets",
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.3
+    }
+   ]
+  },
+  "dia5": {
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.28,
+      "x1": 0.48,
+      "y": 0.97,
+      "y1": 0.83,
+      "size": 470,
+      "size1": 390
+     },
+     {
+      "action": "selfie",
+      "word": "atardecer",
+      "mood": "love"
+     },
+     {
+      "action": "point",
+      "word": "ciudad",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "birds"
+  }
  }
 }

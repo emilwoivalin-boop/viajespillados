@@ -56,14 +56,40 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.87,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "Brisbane",
+      "mood": "wow"
+     },
+     {
+      "action": "laugh",
+      "word": "calorcito",
+      "mood": "laugh"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
-   "sfx": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Arrancamos en South Bank: una laguna con playa de arena en plena ciudad, junto al río y con rascacielos al fondo.",
@@ -73,14 +99,59 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": 0.12,
+      "x1": 0.42,
+      "y": 0.95,
+      "y1": 0.76,
+      "size": 470,
+      "size1": 340
+     },
+     {
+      "action": "wade",
+      "word": "laguna",
+      "x0": 0.45,
+      "y": 0.68,
+      "size": 300
+     },
+     {
+      "action": "point",
+      "word": "rascacielos",
+      "mood": "wow"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
-   "crowd": [],
-   "sfx": [],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [
+    {
+     "action": "relax",
+     "x0": 0.74,
+     "y": 0.88,
+     "size": 330,
+     "facing": -1
+    },
+    {
+     "action": "sip",
+     "x0": 0.88,
+     "y": 0.76,
+     "size": 250,
+     "facing": -1
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.4
+    }
+   ],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Al otro día, a Lone Pine: koalas dormilones colgados de los eucaliptos y canguros que comen de tu mano.",
@@ -90,14 +161,43 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.9,
+    "size": 440,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.05,
+      "x1": 0.32
+     },
+     {
+      "action": "point",
+      "word": "koalas",
+      "mood": "love"
+     },
+     {
+      "action": "laugh",
+      "word": "mano",
+      "mood": "laugh"
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
+   "pops": [
+    {
+     "icon": "heart",
+     "word": "koalas",
+     "x": 0.72,
+     "y": 0.4,
+     "size": 180
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Mañanita de playa: escapada a la Gold Coast, olas pa' surfear y arena dorada que no se acaba.",
@@ -107,14 +207,58 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "facing": -1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": 0.88,
+      "x1": 0.42,
+      "y": 0.93,
+      "y1": 0.68,
+      "size": 470,
+      "size1": 320
+     },
+     {
+      "action": "swim",
+      "word": "olas",
+      "x0": 0.35,
+      "x1": 0.15,
+      "y": 0.52,
+      "size": 280
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
-   "crowd": [],
+   "pops": [
+    {
+     "icon": "sun",
+     "word": "playa",
+     "x": 0.15,
+     "y": 0.1,
+     "size": 210
+    }
+   ],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [
+    {
+     "action": "relax",
+     "x0": 0.22,
+     "y": 0.88,
+     "size": 330,
+     "facing": 1
+    },
+    {
+     "action": "sip",
+     "x0": 0.62,
+     "y": 0.64,
+     "size": 230,
+     "facing": -1
+    }
+   ],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Ya de noche, al ferry CityCat por el río, pasando debajo del puente Story todo iluminado.",
@@ -124,14 +268,48 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.9,
+    "size": 450,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.05,
+      "x1": 0.5
+     },
+     {
+      "action": "wave",
+      "word": "ferry",
+      "facing": -1
+     },
+     {
+      "action": "photo",
+      "word": "puente",
+      "mood": "wow"
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
+   "pops": [
+    {
+     "icon": "sparkle",
+     "word": "iluminado",
+     "x": 0.78,
+     "y": 0.37,
+     "size": 180
+    }
+   ],
+   "ambience": [
+    "crickets"
+   ],
    "crowd": [],
-   "sfx": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.3
+    }
+   ],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Último día, y se viene la joya: atardecer en el mirador del monte Coot-tha, con toda la ciudad a tus pies.",
@@ -141,14 +319,37 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.28,
+      "x1": 0.48,
+      "y": 0.97,
+      "y1": 0.83,
+      "size": 470,
+      "size1": 390
+     },
+     {
+      "action": "selfie",
+      "word": "atardecer",
+      "mood": "love"
+     },
+     {
+      "action": "point",
+      "word": "ciudad",
+      "mood": "wow"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "El martes aterrizas en Bogotá, feliz y descansado.",
