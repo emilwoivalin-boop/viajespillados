@@ -1,0 +1,18 @@
+{
+  "id": "roma-2027-06-10",
+  "kind": "facts",
+  "offer": {
+    "destino": "Roma",
+    "pais": "Italia",
+    "region": "Europa",
+    "aerolinea": "Air Canada",
+    "precio": 2965813,
+    "escalas": "1 escala",
+    "ida": "2027-06-10",
+    "vuelta": "2027-06-16",
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20FCO%20from%20BOG%20on%202027-06-10%20through%202027-06-16&curr=COP&hl=es-419",
+    "sheet_row": 140,
+    "escala_larga": ""
+  },
+  "note": "Roma 10–16 jun, destino nuevo. Destinos nuevos con ida y vuelta: Nueva York 13–20 jun, Curaçao 19–26 jun, Malta 3–9 jun, La Paz 3–9 jun, Roma 10–16 jun. Con fila en el Price log: Roma score 7 − 1 (sale en 185 días) − 2 (5 días libres) + 0 (7 días) = 4; Curaçao 6 − 1 − 2 + 0 = 3; La Paz 4 − 1 + 0 + 0 = 3; Nueva York y Malta sin fila coincidente (precio >3 %). 13% bajo el mínimo usual. Air Canada 1 escala."
+}

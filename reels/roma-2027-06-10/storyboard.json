@@ -1,0 +1,188 @@
+{
+  "id": "roma-2027-06-10",
+  "lang": "es",
+  "city": "Roma",
+  "country": "ITA",
+  "place": "Roma, Italia",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "+35%",
+  "cover_q": "¿Hay un país entero escondido dentro de Roma?",
+  "facts": [
+    {
+      "text": "¿Sabías que dentro de Roma hay otro país? El Vaticano, el más pequeño del mundo, mide apenas 0,44 kilómetros cuadrados.",
+      "stickers": [
+        {
+          "emoji": "📍",
+          "x": 0.27,
+          "y": 0.38,
+          "size": 220,
+          "at": "país",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "0,44 km²",
+        "small": "mide el Vaticano",
+        "at": "0,44",
+        "x": 0.62,
+        "y": 0.33,
+        "count": false,
+        "drumroll": false,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "teach_walk",
+            "x0": -0.15,
+            "x1": 0.17,
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.4
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Vatican_City"
+    },
+    {
+      "text": "El Coliseo se inauguró en el año 80 y le cabían unas 50.000 personas para ver a los gladiadores.",
+      "lat": 41.8902,
+      "lon": 12.4922,
+      "view": 1200,
+      "label": "Coliseo",
+      "photo": "File:Rom (IT), Kolosseum -- 2024 -- 0610.jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "tap",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://www.britannica.com/topic/Colosseum"
+    },
+    {
+      "text": "Roma tiene más de 900 iglesias: podrías entrar a una distinta cada día durante casi dos años y medio.",
+      "stickers": [
+        {
+          "emoji": "⛪",
+          "x": 0.3,
+          "y": 0.47,
+          "size": 280,
+          "at": "iglesias",
+          "sfx": "chime"
+        },
+        {
+          "emoji": "🧭",
+          "x": 0.76,
+          "y": 0.5,
+          "size": 200,
+          "at": "cada",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "900",
+        "small": "iglesias",
+        "at": "900",
+        "y": 0.3,
+        "count": true,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "swing",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/List_of_churches_in_Rome"
+    },
+    {
+      "text": "En la Fontana di Trevi tiran unos 3.000 euros en monedas cada día, y esa plata se dona a Cáritas.",
+      "lat": 41.9009,
+      "lon": 12.4833,
+      "view": 1100,
+      "label": "Fontana di Trevi",
+      "photo": "File:Trevi Fountain, Rome, Italy 2 - May 2007.jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "knock",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.7
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Trevi_Fountain"
+    },
+    {
+      "text": "Y según la leyenda, Rómulo fundó Roma en el año 753 antes de Cristo: ¡la ciudad tiene más de 2.700 años!",
+      "stickers": [
+        {
+          "emoji": "🏛",
+          "x": 0.3,
+          "y": 0.47,
+          "size": 260,
+          "at": "fundó",
+          "sfx": "pop"
+        },
+        {
+          "emoji": "📜",
+          "x": 0.75,
+          "y": 0.5,
+          "size": 220,
+          "at": "leyenda",
+          "sfx": "sparkle"
+        }
+      ],
+      "stat": {
+        "big": "753 a. C.",
+        "small": "fundación de Roma",
+        "at": "753",
+        "y": 0.3,
+        "count": false,
+        "drumroll": true,
+        "sfx": "tada"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "celebrate",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.5
+          }
+        ]
+      },
+      "source": "https://www.britannica.com/place/Rome/History"
+    }
+  ],
+  "end": {
+    "text": "",
+    "stick": {
+      "action": "wave",
+      "x0": 0.5,
+      "y": 0.86,
+      "size": 330
+    },
+    "title": "Datos de Roma"
+  },
+  "caption": "5 datos de Roma que seguro no sabías 📍\n\n1. Dentro de Roma está el Vaticano, el país más pequeño del mundo\n2. El Coliseo se inauguró en el año 80 y le cabían unas 50.000 personas\n3. Tiene más de 900 iglesias\n4. En la Fontana di Trevi tiran unos 3.000 euros diarios, que se donan a Cáritas\n5. Según la leyenda, Roma se fundó en el 753 a. C.\n\n¿Cuál te sorprendió más? ✈️\n\n#roma #italia #datoscuriosos #europa #viajespillados"
+}
