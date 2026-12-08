@@ -1274,6 +1274,18 @@
       "published_at": "2026-12-05 22:56",
       "carousel": true,
       "captura": false
+    },
+    {
+      "id": "san-andres-2026-12-07-80300",
+      "destino": "San Andrés",
+      "precio": 80300,
+      "sheet_row": 140,
+      "media_id": "18017697911763168",
+      "permalink": "https://www.instagram.com/p/Dgq27yfie23/",
+      "image": "https://viajespillados.com/instagram/img/san-andres-2026-12-07-80300.jpg",
+      "published_at": "2026-12-07 20:47",
+      "carousel": false,
+      "captura": false
     }
   ]
 }
