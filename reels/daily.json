@@ -311,5 +311,12 @@
   "status": "published",
   "note": "Roma 10–16 jun, destino nuevo. Destinos nuevos con ida y vuelta: Nueva York 13–20 jun, Curaçao 19–26 jun, Malta 3–9 jun, La Paz 3–9 jun, Roma 10–16 jun. Con fila en el Price log: Roma score 7 − 1 (sale en 185 días) − 2 (5 días libres) + 0 (7 días) = 4; Curaçao 6 − 1 − 2 + 0 = 3; La Paz 4 − 1 + 0 + 0 = 3; Nueva York y Malta sin fila coincidente (precio >3 %). 13% bajo el mínimo usual. Air Canada 1 escala.",
   "permalink": "https://www.instagram.com/reel/Dgq-8SwNbQ2/"
+ },
+ "2026-12-08": {
+  "id": "la-paz-2027-06-03",
+  "destino": "La Paz",
+  "kind": "guess",
+  "status": "rendering",
+  "note": "La Paz 3–9 jun, destino nuevo. Destinos nuevos con ida y vuelta: Nueva York 13–20 jun, Curaçao 19–26 jun, Malta 3–9 jun, La Paz 3–9 jun. Con fila en el Price log: La Paz score 4 − 1 (sale en 177 días) + 0 (4 días libres) + 0 (7 días) = 3; Curaçao 6 − 1 − 2 + 0 = 3 (empate → menos días libres: La Paz); Nueva York y Malta sin fila coincidente (precio >3 %). Avianca directo. Foto: Illimani desde La Paz."
  }
 }

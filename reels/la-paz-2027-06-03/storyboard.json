@@ -1,0 +1,55 @@
+{
+ "answer": "La Paz",
+ "clues": [
+  {
+   "text": "Aquí el antojo de media mañana es la salteña, una empanada horneada tan jugosa que toca comerla sin regarla.",
+   "stickers": [
+    {
+     "emoji": "🥟",
+     "at": "salteña",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 240
+    }
+   ]
+  },
+  {
+   "text": "La gente va al trabajo en teleférico, y una montaña nevada de más de seis mil metros vigila la ciudad.",
+   "stickers": [
+    {
+     "emoji": "🚠",
+     "at": "teleférico",
+     "x": 0.25,
+     "y": 0.45,
+     "size": 240
+    },
+    {
+     "emoji": "🏔",
+     "at": "montaña",
+     "x": 0.72,
+     "y": 0.5,
+     "size": 240
+    }
+   ]
+  },
+  {
+   "text": "Es la sede de gobierno más alta del mundo, a unos 3.600 metros de altura, en Bolivia.",
+   "stickers": [
+    {
+     "emoji": "🏛",
+     "at": "gobierno",
+     "x": 0.28,
+     "y": 0.47,
+     "size": 230
+    },
+    {
+     "emoji": "🇧🇴",
+     "at": "Bolivia",
+     "x": 0.72,
+     "y": 0.45,
+     "size": 240
+    }
+   ]
+  }
+ ]
+}
