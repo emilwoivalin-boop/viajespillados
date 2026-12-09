@@ -56,9 +56,37 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.85,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "parachute",
+      "x0": 0.42,
+      "y": 0.85
+     },
+     {
+      "action": "suitcase",
+      "word": "aeropuerto",
+      "x0": 0.42,
+      "x1": 0.62
+     },
+     {
+      "action": "laugh",
+      "word": "despeina",
+      "mood": "wow"
+     }
+    ]
    },
-   "pops": [],
+   "pops": [
+    {
+     "icon": "sun",
+     "word": "calientico",
+     "x": 0.2,
+     "y": 0.42,
+     "size": 180
+    }
+   ],
    "ambience": [],
    "crowd": [],
    "sfx": [],
@@ -73,14 +101,47 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.85,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.08,
+      "x1": 0.5,
+      "y": 0.87,
+      "y1": 0.78,
+      "size": 400,
+      "size1": 360
+     },
+     {
+      "action": "point",
+      "word": "atrás",
+      "facing": -1
+     },
+     {
+      "action": "photo",
+      "word": "Handelskade",
+      "facing": -1
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
+   "pops": [
+    {
+     "icon": "sparkle",
+     "word": "colores",
+     "x": 0.33,
+     "y": 0.44,
+     "size": 200
+    }
+   ],
+   "ambience": [
+    "waves"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Al día siguiente, algo único: la sinagoga Mikvé Israel-Emanuel, con el piso cubierto de arena blanca.",
@@ -90,7 +151,21 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.88,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.25,
+      "x1": 0.5
+     },
+     {
+      "action": "point",
+      "word": "piso",
+      "mood": "wow"
+     }
+    ]
    },
    "pops": [],
    "ambience": [],
@@ -107,14 +182,35 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "action": "swim",
+    "x0": 0.15,
+    "x1": 0.5,
+    "y": 0.73,
+    "size": 340,
+    "facing": 1
    },
-   "pops": [],
-   "ambience": [],
+   "pops": [
+    {
+     "icon": "fish",
+     "word": "arrecife",
+     "x": 0.75,
+     "y": 0.6,
+     "size": 180
+    }
+   ],
+   "ambience": [
+    "waves",
+    "underwater"
+   ],
    "crowd": [],
-   "sfx": [],
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.05
+    }
+   ],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Hora del almuerzo: en Plasa Bieuw, el mercado viejo, guiso criollo en mesas largas compartidas.",
@@ -124,11 +220,43 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.95,
+    "size": 460,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.05,
+      "x1": 0.8
+     },
+     {
+      "action": "eat",
+      "word": "guiso"
+     },
+     {
+      "action": "laugh",
+      "word": "compartidas"
+     }
+    ]
    },
    "pops": [],
    "ambience": [],
-   "crowd": [],
+   "crowd": [
+    {
+     "action": "eat",
+     "x0": 0.27,
+     "y": 0.62,
+     "size": 200,
+     "facing": 1
+    },
+    {
+     "action": "laugh",
+     "x0": 0.43,
+     "y": 0.6,
+     "size": 180,
+     "facing": -1
+    }
+   ],
    "sfx": [],
    "steps": false,
    "action_sfx": true
@@ -141,14 +269,42 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.84,
+    "size": 320,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.7,
+      "x1": 0.56,
+      "y": 0.84,
+      "y1": 0.66,
+      "size": 320,
+      "size1": 260
+     },
+     {
+      "action": "celebrate",
+      "word": "blanquita"
+     },
+     {
+      "action": "wade",
+      "word": "agua",
+      "x0": 0.5,
+      "y": 0.61,
+      "size": 250,
+      "mood": "love"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
+   "ambience": [
+    "waves",
+    "steeldrum"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "El sábado aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cinco días libres!",

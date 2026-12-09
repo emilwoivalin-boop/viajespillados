@@ -74,5 +74,204 @@
   "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Inside an old open-sided market hall with a tin roof and wooden beams, long wooden tables with benches, big steaming pots of stew and plates of rice and fried plantain on a counter, colorful walls. An empty stretch of bench and table in the lower third. Calm roof area in the top third.",
   "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A stunning Caribbean beach seen from above: a small bay of very white sand surrounded by low rocky cliffs with green bushes, bright turquoise water, a big shady tree on the sand, wooden steps leading down the cliff. Empty white sand in the lower half. Calm blue sky in the top third.",
   "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colorful view: a row of tall narrow Dutch colonial houses in bright pastel colors (yellow, pink, blue, mint, orange) with gabled roofs along a harbour of turquoise water, bright daylight, a big calm open blue sky in the middle of the picture, and an empty waterfront promenade in the bottom fifth."
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.85,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "parachute",
+      "x0": 0.42,
+      "y": 0.85
+     },
+     {
+      "action": "suitcase",
+      "word": "aeropuerto",
+      "x0": 0.42,
+      "x1": 0.62
+     },
+     {
+      "action": "laugh",
+      "word": "despeina",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "sun",
+    "word": "calientico",
+    "x": 0.2,
+    "y": 0.42,
+    "size": 180
+   },
+   "ambience": null
+  },
+  "dia1": {
+   "stick": {
+    "y": 0.85,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.08,
+      "x1": 0.5,
+      "y": 0.87,
+      "y1": 0.78,
+      "size": 400,
+      "size1": 360
+     },
+     {
+      "action": "point",
+      "word": "atrás",
+      "facing": -1
+     },
+     {
+      "action": "photo",
+      "word": "Handelskade",
+      "facing": -1
+     }
+    ]
+   },
+   "pop": {
+    "icon": "sparkle",
+    "word": "colores",
+    "x": 0.33,
+    "y": 0.44,
+    "size": 200
+   },
+   "ambience": "waves"
+  },
+  "dia2": {
+   "stick": {
+    "y": 0.88,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.25,
+      "x1": 0.5
+     },
+     {
+      "action": "point",
+      "word": "piso",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": null
+  },
+  "dia3": {
+   "stick": {
+    "action": "swim",
+    "x0": 0.15,
+    "x1": 0.5,
+    "y": 0.73,
+    "size": 340,
+    "facing": 1
+   },
+   "pop": {
+    "icon": "fish",
+    "word": "arrecife",
+    "x": 0.75,
+    "y": 0.6,
+    "size": 180
+   },
+   "ambience": [
+    "waves",
+    "underwater"
+   ],
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.05
+    }
+   ]
+  },
+  "dia4": {
+   "stick": {
+    "y": 0.95,
+    "size": 460,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.05,
+      "x1": 0.8
+     },
+     {
+      "action": "eat",
+      "word": "guiso"
+     },
+     {
+      "action": "laugh",
+      "word": "compartidas"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "action": "eat",
+     "x0": 0.27,
+     "y": 0.62,
+     "size": 200,
+     "facing": 1
+    },
+    {
+     "action": "laugh",
+     "x0": 0.43,
+     "y": 0.6,
+     "size": 180,
+     "facing": -1
+    }
+   ],
+   "pop": null,
+   "ambience": null
+  },
+  "dia5": {
+   "stick": {
+    "y": 0.84,
+    "size": 320,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.7,
+      "x1": 0.56,
+      "y": 0.84,
+      "y1": 0.66,
+      "size": 320,
+      "size1": 260
+     },
+     {
+      "action": "celebrate",
+      "word": "blanquita"
+     },
+     {
+      "action": "wade",
+      "word": "agua",
+      "x0": 0.5,
+      "y": 0.61,
+      "size": 250,
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": [
+    "waves",
+    "steeldrum"
+   ]
+  }
  }
 }
