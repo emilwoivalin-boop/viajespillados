@@ -1,0 +1,78 @@
+{
+ "id": "curacao-2027-06-19",
+ "kind": "plan",
+ "offer": {
+  "destino": "Curaçao",
+  "pais": "Curaçao",
+  "region": "Caribe e islas",
+  "aerolinea": "Wingo",
+  "precio": 1023730,
+  "escalas": "directo",
+  "ida": "2027-06-19",
+  "vuelta": "2027-06-26",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20CUR%20from%20BOG%20on%202027-06-19%20through%202027-06-26&curr=COP&hl=es-419",
+  "sheet_row": 128,
+  "escala_larga": ""
+ },
+ "hora_salida": null,
+ "hook": "¿Has cruzado alguna vez un puente que flota y se abre pa' que pasen los barcos?",
+ "buddy": false,
+ "que_hacer": "Fotografía las casas de colores de Willemstad, cruza el puente flotante Reina Emma y nada en Playa Kenepa.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "Pista número uno: dos horitas de vuelo directo pa'l Caribe, y abajo una isla seca rodeada de mar turquesa.",
+  "llegada": "Tierra a la vista: ¡Curaçao! Sales del aeropuerto y te despeina un viento calientico que no para.",
+  "dia1": "Primero lo primero: cruzas el puente flotante Reina Emma y miras atrás las casitas de colores del Handelskade.",
+  "dia2": "Al día siguiente, algo único: la sinagoga Mikvé Israel-Emanuel, con el piso cubierto de arena blanca.",
+  "dia3": "Plan B, por si llueve: no hay plan B. Careta y snorkel en Playa Lagun, arrecife a pasitos.",
+  "dia4": "Hora del almuerzo: en Plasa Bieuw, el mercado viejo, guiso criollo en mesas largas compartidas.",
+  "dia5": "La joya, pa'l final: Playa Kenepa, arena blanquita y agua turquesa entre acantilados."
+ },
+ "caption_es": {
+  "hook": "¿Curaçao en 5 días, entre casitas de colores, arrecifes y playas turquesa? Pilla este plan, parce.",
+  "intro": "Casitas holandesas color pastel frente a un puerto que se cruza por un puente flotante.",
+  "pais": "Curaçao",
+  "dias": [
+   {
+    "titulo": "Handelskade y puente Reina Emma",
+    "texto": "cruza el puente flotante y mira atrás el malecón de colores."
+   },
+   {
+    "titulo": "Sinagoga Mikvé Israel-Emanuel",
+    "texto": "conoce su piso cubierto de arena y su pequeño museo."
+   },
+   {
+    "titulo": "Snorkel en Playa Lagun",
+    "texto": "métete al agua con careta: el arrecife está pegadito a la orilla."
+   },
+   {
+    "titulo": "Almuerzo en Plasa Bieuw",
+    "texto": "prueba un guiso local en las mesas compartidas del mercado viejo."
+   },
+   {
+    "titulo": "Playa Kenepa",
+    "texto": "cierra el viaje en su arena blanca y agua turquesa entre acantilados."
+   }
+  ],
+  "dato": "el puente Reina Emma descansa sobre pontones flotantes y se abre de lado pa' que pasen los barcos",
+  "epoca": "todo el año",
+  "para": "te gusta la arquitectura, el snorkel y la buena comida",
+  "no_para": "quieres playas largas y anchas pegadas a la ciudad",
+  "versus": "Cartagena",
+  "hashtags": [
+   "#curacao",
+   "#caribe",
+   "#quehacerencuracao"
+  ]
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white airplane flying, and far below a dry flat Caribbean island with brown-green scrubland, small bays and bright turquoise sea all around. Generic island, no buildings or landmarks. Calm open sky in the top third.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a small sunny Caribbean airport terminal with a light yellow building, tall cactus plants, bright blue sky and a few divi-divi trees bent by the wind. An empty wide sidewalk in the lower third. Calm sky in the top third.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A harbour waterfront of tall narrow Dutch colonial houses in bright pastel colors (yellow, pink, blue, mint) with gabled roofs, seen across a channel of blue water; a long low pontoon floating bridge with wooden planks and simple lamp posts crosses the water in the foreground. The bridge walkway in the lower third is clearly visible and empty. Calm blue sky in the top third.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Interior of an old 18th-century synagogue: white walls, tall arched windows with light coming in, dark mahogany wooden benches along the sides, big brass chandeliers hanging, and the whole floor covered with smooth white sand. A wide empty area of sand floor in the lower third in the middle. Calm white ceiling area in the top third.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A small sheltered Caribbean cove with crystal-clear turquoise water, a rocky shoreline, a few colorful fishing boats, and a shallow coral reef with bright fish visible under the water close to shore. An empty patch of sand at the water's edge in the lower third. Calm blue sky in the top third.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Inside an old open-sided market hall with a tin roof and wooden beams, long wooden tables with benches, big steaming pots of stew and plates of rice and fried plantain on a counter, colorful walls. An empty stretch of bench and table in the lower third. Calm roof area in the top third.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A stunning Caribbean beach seen from above: a small bay of very white sand surrounded by low rocky cliffs with green bushes, bright turquoise water, a big shady tree on the sand, wooden steps leading down the cliff. Empty white sand in the lower half. Calm blue sky in the top third.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colorful view: a row of tall narrow Dutch colonial houses in bright pastel colors (yellow, pink, blue, mint, orange) with gabled roofs along a harbour of turquoise water, bright daylight, a big calm open blue sky in the middle of the picture, and an empty waterfront promenade in the bottom fifth."
+ }
+}

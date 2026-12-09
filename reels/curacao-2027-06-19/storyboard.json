@@ -1,0 +1,190 @@
+{
+ "id": "curacao-2027-06-19",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Has cruzado alguna vez un puente que flota y se abre pa' que pasen los barcos? Sábado 19 de junio. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa'l Caribe!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  },
+  {
+   "text": "Pista número uno: dos horitas de vuelo directo pa'l Caribe, y abajo una isla seca rodeada de mar turquesa.",
+   "media": {
+    "type": "file",
+    "path": "reels/curacao-2027-06-19/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Tierra a la vista: ¡Curaçao! Sales del aeropuerto y te despeina un viento calientico que no para.",
+   "media": {
+    "type": "file",
+    "path": "reels/curacao-2027-06-19/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Primero lo primero: cruzas el puente flotante Reina Emma y miras atrás las casitas de colores del Handelskade.",
+   "media": {
+    "type": "file",
+    "path": "reels/curacao-2027-06-19/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Al día siguiente, algo único: la sinagoga Mikvé Israel-Emanuel, con el piso cubierto de arena blanca.",
+   "media": {
+    "type": "file",
+    "path": "reels/curacao-2027-06-19/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Plan B, por si llueve: no hay plan B. Careta y snorkel en Playa Lagun, arrecife a pasitos.",
+   "media": {
+    "type": "file",
+    "path": "reels/curacao-2027-06-19/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Hora del almuerzo: en Plasa Bieuw, el mercado viejo, guiso criollo en mesas largas compartidas.",
+   "media": {
+    "type": "file",
+    "path": "reels/curacao-2027-06-19/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "La joya, pa'l final: Playa Kenepa, arena blanquita y agua turquesa entre acantilados.",
+   "media": {
+    "type": "file",
+    "path": "reels/curacao-2027-06-19/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "El sábado aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cinco días libres!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  }
+ ],
+ "end": {
+  "text": "Y ahora el dato que importa: ida y vuelta con Wingo, por un millón 24 mil pesos. Pilla esta y más ofertas en viajespillados punto com.",
+  "title": "8 días en Curaçao",
+  "kicker": "",
+  "airline": "Wingo · vuelo directo",
+  "price": "$1.023.730",
+  "detail": "ida y vuelta · 19 jun – 26 jun",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/curacao-2027-06-19/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "8 días en Curaçao desde Bogotá ✈️ Fotografía las casas de colores de Willemstad, cruza el puente flotante Reina Emma y nada en Playa Kenepa. Ida y vuelta con Wingo desde $1.023.730 (19 jun – 26 jun). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #curacao #ofertasdevuelos"
+}
