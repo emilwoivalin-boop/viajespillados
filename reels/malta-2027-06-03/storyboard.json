@@ -1,0 +1,181 @@
+{
+  "id": "malta-2027-06-03",
+  "lang": "es",
+  "city": "Malta",
+  "map_label": "La Valeta",
+  "country": "MLT",
+  "place": "Valletta, Malta",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "+35%",
+  "cover_q": "¿Sabes dónde está el único cuadro que firmó Caravaggio?",
+  "facts": [
+    {
+      "text": "¿Sabías que Malta es el país más pequeño de la Unión Europea? Mide apenas 316 kilómetros cuadrados.",
+      "stickers": [
+        {
+          "emoji": "📍",
+          "x": 0.27,
+          "y": 0.38,
+          "size": 220,
+          "at": "Malta",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "316 km²",
+        "small": "mide Malta",
+        "at": "316",
+        "x": 0.62,
+        "y": 0.33,
+        "count": false,
+        "drumroll": false,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "teach_walk",
+            "x0": -0.15,
+            "x1": 0.17,
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.4
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Malta"
+    },
+    {
+      "text": "En la Concatedral de San Juan, en La Valeta, está «La decapitación de San Juan Bautista»: el único cuadro que Caravaggio firmó.",
+      "lat": 35.8977,
+      "lon": 14.5125,
+      "view": 1100,
+      "label": "Concatedral de San Juan",
+      "photo": "File:Concatedral de San Juan, La Valeta, isla de Malta, Malta, 2021-08-25, DD 196.jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "tap",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/The_Beheading_of_Saint_John_the_Baptist_(Caravaggio)"
+    },
+    {
+      "text": "El maltés es la única lengua semítica oficial de la Unión Europea, ¡y se escribe con letras latinas!",
+      "stickers": [
+        {
+          "emoji": "💬",
+          "x": 0.3,
+          "y": 0.45,
+          "size": 290,
+          "at": "maltés",
+          "sfx": "pop"
+        },
+        {
+          "emoji": "📜",
+          "x": 0.76,
+          "y": 0.32,
+          "size": 190,
+          "at": "letras",
+          "sfx": "sparkle"
+        }
+      ],
+      "stick": {
+        "beats": [
+          {
+            "action": "swing",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Maltese_language"
+    },
+    {
+      "text": "Desde la Batería de los Saludos disparan un cañón sobre el Gran Puerto todos los días, a las 12 y a las 4 de la tarde.",
+      "lat": 35.8946,
+      "lon": 14.5123,
+      "view": 1200,
+      "label": "Batería de los Saludos",
+      "photo": "File:Saluting Battery (Valletta).jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "knock",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.7
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Saluting_Battery"
+    },
+    {
+      "text": "Y La Valeta la construyeron los Caballeros de San Juan después del Gran Sitio de 1565: desde 1980 toda la ciudad es Patrimonio de la Humanidad.",
+      "stickers": [
+        {
+          "emoji": "🏰",
+          "x": 0.3,
+          "y": 0.47,
+          "size": 260,
+          "at": "Caballeros",
+          "sfx": "pop"
+        },
+        {
+          "emoji": "⚓",
+          "x": 0.75,
+          "y": 0.5,
+          "size": 210,
+          "at": "Sitio",
+          "sfx": "chime"
+        }
+      ],
+      "stat": {
+        "big": "1980",
+        "small": "Patrimonio de la Humanidad",
+        "at": "1980",
+        "y": 0.3,
+        "count": false,
+        "drumroll": true,
+        "sfx": "tada"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "celebrate",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.5
+          }
+        ]
+      },
+      "source": "https://whc.unesco.org/en/list/131"
+    }
+  ],
+  "end": {
+    "text": "",
+    "stick": {
+      "action": "wave",
+      "x0": 0.5,
+      "y": 0.86,
+      "size": 330
+    },
+    "title": "Datos de Malta"
+  },
+  "caption": "5 datos de Malta que seguro no sabías 📍\n\n1. Es el país más pequeño de la Unión Europea: 316 km²\n2. En La Valeta está el único cuadro que firmó Caravaggio\n3. El maltés es la única lengua semítica oficial de la UE\n4. Un cañón dispara sobre el Gran Puerto todos los días a las 12 y a las 4\n5. La Valeta entera es Patrimonio de la Humanidad desde 1980\n\n¿Cuál te sorprendió más? ✈️\n\n#malta #lavaleta #datoscuriosos #europa #viajespillados"
+}
