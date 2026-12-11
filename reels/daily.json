@@ -336,5 +336,12 @@
   "status": "published",
   "note": "Malta 3–9 jun, destino nuevo. Destinos nuevos con ida y vuelta: Malta 3–9 jun y Nueva York 13–20 jun; ninguno tiene fila coincidente en el Price log (precio >3 %), así que gana la salida más temprana: Malta. Lufthansa 1 escala, 7 días (4 días libres).",
   "permalink": "https://www.instagram.com/reel/DgwYfh8hcp2/"
+ },
+ "2026-12-11": {
+  "id": "nueva-york-2027-06-13",
+  "destino": "Nueva York",
+  "kind": "guess",
+  "status": "rendering",
+  "note": "Nueva York 13–20 jun, destino nuevo (el único destino nuevo entre los candidatos con ida y vuelta). Arajet 1 escala, $1.434.679. Foto: skyline de Manhattan desde la bahía."
  }
 }

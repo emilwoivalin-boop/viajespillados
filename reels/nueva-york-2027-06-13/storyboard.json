@@ -1,0 +1,69 @@
+{
+ "answer": "Nueva York",
+ "clues": [
+  {
+   "text": "aquí el desayuno típico es un bagel con queso crema, y la pizza se come doblada por la mitad.",
+   "stickers": [
+    {
+     "emoji": "🥯",
+     "at": "bagel",
+     "x": 0.3,
+     "y": 0.46,
+     "size": 240
+    },
+    {
+     "emoji": "🍕",
+     "at": "pizza",
+     "x": 0.7,
+     "y": 0.42,
+     "size": 230
+    }
+   ]
+  },
+  {
+   "text": "los taxis son amarillos, y en medio de los rascacielos hay un parque gigante con lago.",
+   "stickers": [
+    {
+     "emoji": "🚕",
+     "at": "taxis",
+     "x": 0.24,
+     "y": 0.45,
+     "size": 230
+    },
+    {
+     "emoji": "🏙",
+     "at": "rascacielos",
+     "x": 0.52,
+     "y": 0.53,
+     "size": 230
+    },
+    {
+     "emoji": "🌳",
+     "at": "parque",
+     "x": 0.78,
+     "y": 0.42,
+     "size": 210
+    }
+   ]
+  },
+  {
+   "text": "está en Estados Unidos, y en su bahía te recibe una estatua verde con una antorcha.",
+   "stickers": [
+    {
+     "emoji": "🇺🇸",
+     "at": "Estados",
+     "x": 0.3,
+     "y": 0.42,
+     "size": 210
+    },
+    {
+     "emoji": "🗽",
+     "at": "estatua",
+     "x": 0.7,
+     "y": 0.5,
+     "size": 250
+    }
+   ]
+  }
+ ]
+}
