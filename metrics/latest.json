@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11 07:01",
+ "generado": "2026-12-11 17:25",
  "errores": {},
  "filas": [
   {
@@ -36,7 +36,7 @@
    "titulo": "",
    "enlace": "",
    "metrica": "seguidores",
-   "valor": 526
+   "valor": 525
   },
   {
    "fecha": "2026-12-11",
@@ -48,7 +48,91 @@
    "titulo": "",
    "enlace": "",
    "metrica": "publicaciones",
-   "valor": 101
+   "valor": 103
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18041483372853551",
+   "publicado": "2026-12-11 12:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://www.instagram.com/p/DgzsBwBm1em/",
+   "metrica": "me_gusta",
+   "valor": 1
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18041483372853551",
+   "publicado": "2026-12-11 12:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://www.instagram.com/p/DgzsBwBm1em/",
+   "metrica": "comentarios",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18041483372853551",
+   "publicado": "2026-12-11 12:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://www.instagram.com/p/DgzsBwBm1em/",
+   "metrica": "alcance",
+   "valor": 6
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18041483372853551",
+   "publicado": "2026-12-11 12:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://www.instagram.com/p/DgzsBwBm1em/",
+   "metrica": "vistas",
+   "valor": 14
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18041483372853551",
+   "publicado": "2026-12-11 12:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://www.instagram.com/p/DgzsBwBm1em/",
+   "metrica": "guardados",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18041483372853551",
+   "publicado": "2026-12-11 12:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://www.instagram.com/p/DgzsBwBm1em/",
+   "metrica": "compartidos",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18041483372853551",
+   "publicado": "2026-12-11 12:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://www.instagram.com/p/DgzsBwBm1em/",
+   "metrica": "interacciones",
+   "valor": 1
   },
   {
    "fecha": "2026-12-11",
@@ -60,7 +144,7 @@
    "titulo": "Nueva York",
    "enlace": "https://www.instagram.com/reel/DgzGQCABl3v/",
    "metrica": "me_gusta",
-   "valor": 11
+   "valor": 18
   },
   {
    "fecha": "2026-12-11",
@@ -84,7 +168,7 @@
    "titulo": "Nueva York",
    "enlace": "https://www.instagram.com/reel/DgzGQCABl3v/",
    "metrica": "alcance",
-   "valor": 570
+   "valor": 942
   },
   {
    "fecha": "2026-12-11",
@@ -96,7 +180,7 @@
    "titulo": "Nueva York",
    "enlace": "https://www.instagram.com/reel/DgzGQCABl3v/",
    "metrica": "vistas",
-   "valor": 657
+   "valor": 1053
   },
   {
    "fecha": "2026-12-11",
@@ -132,7 +216,7 @@
    "titulo": "Nueva York",
    "enlace": "https://www.instagram.com/reel/DgzGQCABl3v/",
    "metrica": "interacciones",
-   "valor": 11
+   "valor": 18
   },
   {
    "fecha": "2026-12-11",
@@ -168,7 +252,7 @@
    "titulo": "Malta",
    "enlace": "https://www.instagram.com/reel/DgwYfh8hcp2/",
    "metrica": "alcance",
-   "valor": 488
+   "valor": 498
   },
   {
    "fecha": "2026-12-11",
@@ -180,7 +264,7 @@
    "titulo": "Malta",
    "enlace": "https://www.instagram.com/reel/DgwYfh8hcp2/",
    "metrica": "vistas",
-   "valor": 570
+   "valor": 581
   },
   {
    "fecha": "2026-12-11",
@@ -228,7 +312,7 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "me_gusta",
-   "valor": 52
+   "valor": 54
   },
   {
    "fecha": "2026-12-11",
@@ -252,7 +336,7 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "alcance",
-   "valor": 1668
+   "valor": 1695
   },
   {
    "fecha": "2026-12-11",
@@ -264,7 +348,7 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "vistas",
-   "valor": 1940
+   "valor": 1968
   },
   {
    "fecha": "2026-12-11",
@@ -276,7 +360,7 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "guardados",
-   "valor": 20
+   "valor": 21
   },
   {
    "fecha": "2026-12-11",
@@ -300,7 +384,7 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "interacciones",
-   "valor": 90
+   "valor": 93
   },
   {
    "fecha": "2026-12-11",
@@ -336,7 +420,7 @@
    "titulo": "Punta Cana",
    "enlace": "https://www.instagram.com/p/DgwHpQ2DVf3/",
    "metrica": "alcance",
-   "valor": 10
+   "valor": 11
   },
   {
    "fecha": "2026-12-11",
@@ -348,7 +432,7 @@
    "titulo": "Punta Cana",
    "enlace": "https://www.instagram.com/p/DgwHpQ2DVf3/",
    "metrica": "vistas",
-   "valor": 16
+   "valor": 19
   },
   {
    "fecha": "2026-12-11",
@@ -1176,7 +1260,7 @@
    "titulo": "Leticia",
    "enlace": "https://www.instagram.com/p/DgjZoj5FuH0/",
    "metrica": "alcance",
-   "valor": 14
+   "valor": 15
   },
   {
    "fecha": "2026-12-11",
@@ -1260,7 +1344,7 @@
    "titulo": "Hong Kong",
    "enlace": "https://www.instagram.com/reel/DgirB0IhbFz/",
    "metrica": "alcance",
-   "valor": 2350
+   "valor": 2357
   },
   {
    "fecha": "2026-12-11",
@@ -1272,7 +1356,7 @@
    "titulo": "Hong Kong",
    "enlace": "https://www.instagram.com/reel/DgirB0IhbFz/",
    "metrica": "vistas",
-   "valor": 2771
+   "valor": 2777
   },
   {
    "fecha": "2026-12-11",
@@ -3696,7 +3780,7 @@
    "titulo": "San Andrés",
    "enlace": "https://www.instagram.com/reel/DgGtBM8qMIJ/",
    "metrica": "alcance",
-   "valor": 1961
+   "valor": 1964
   },
   {
    "fecha": "2026-12-11",
@@ -3708,7 +3792,7 @@
    "titulo": "San Andrés",
    "enlace": "https://www.instagram.com/reel/DgGtBM8qMIJ/",
    "metrica": "vistas",
-   "valor": 2206
+   "valor": 2207
   },
   {
    "fecha": "2026-12-11",
@@ -4167,90 +4251,6 @@
    "valor": 76
   },
   {
-   "fecha": "2026-12-11",
-   "canal": "instagram",
-   "tipo": "carrusel",
-   "id": "18101521652537516",
-   "publicado": "2026-11-20 03:58",
-   "destinos": "Tijuana, Santo Domingo",
-   "titulo": "Tijuana, Santo Domingo",
-   "enlace": "https://www.instagram.com/p/Df8vp47Ea03/",
-   "metrica": "me_gusta",
-   "valor": 2
-  },
-  {
-   "fecha": "2026-12-11",
-   "canal": "instagram",
-   "tipo": "carrusel",
-   "id": "18101521652537516",
-   "publicado": "2026-11-20 03:58",
-   "destinos": "Tijuana, Santo Domingo",
-   "titulo": "Tijuana, Santo Domingo",
-   "enlace": "https://www.instagram.com/p/Df8vp47Ea03/",
-   "metrica": "comentarios",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "canal": "instagram",
-   "tipo": "carrusel",
-   "id": "18101521652537516",
-   "publicado": "2026-11-20 03:58",
-   "destinos": "Tijuana, Santo Domingo",
-   "titulo": "Tijuana, Santo Domingo",
-   "enlace": "https://www.instagram.com/p/Df8vp47Ea03/",
-   "metrica": "alcance",
-   "valor": 19
-  },
-  {
-   "fecha": "2026-12-11",
-   "canal": "instagram",
-   "tipo": "carrusel",
-   "id": "18101521652537516",
-   "publicado": "2026-11-20 03:58",
-   "destinos": "Tijuana, Santo Domingo",
-   "titulo": "Tijuana, Santo Domingo",
-   "enlace": "https://www.instagram.com/p/Df8vp47Ea03/",
-   "metrica": "vistas",
-   "valor": 55
-  },
-  {
-   "fecha": "2026-12-11",
-   "canal": "instagram",
-   "tipo": "carrusel",
-   "id": "18101521652537516",
-   "publicado": "2026-11-20 03:58",
-   "destinos": "Tijuana, Santo Domingo",
-   "titulo": "Tijuana, Santo Domingo",
-   "enlace": "https://www.instagram.com/p/Df8vp47Ea03/",
-   "metrica": "guardados",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "canal": "instagram",
-   "tipo": "carrusel",
-   "id": "18101521652537516",
-   "publicado": "2026-11-20 03:58",
-   "destinos": "Tijuana, Santo Domingo",
-   "titulo": "Tijuana, Santo Domingo",
-   "enlace": "https://www.instagram.com/p/Df8vp47Ea03/",
-   "metrica": "compartidos",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "canal": "instagram",
-   "tipo": "carrusel",
-   "id": "18101521652537516",
-   "publicado": "2026-11-20 03:58",
-   "destinos": "Tijuana, Santo Domingo",
-   "titulo": "Tijuana, Santo Domingo",
-   "enlace": "https://www.instagram.com/p/Df8vp47Ea03/",
-   "metrica": "interacciones",
-   "valor": 2
-  },
-  {
    "fecha": "2026-12-10",
    "canal": "instagram",
    "tipo": "cuenta",
@@ -4260,7 +4260,7 @@
    "titulo": "",
    "enlace": "",
    "metrica": "alcance_dia",
-   "valor": 1436
+   "valor": 1438
   },
   {
    "fecha": "2026-12-10",
@@ -4320,7 +4320,7 @@
    "titulo": "",
    "enlace": "",
    "metrica": "vistas_total",
-   "valor": 12792
+   "valor": 12992
   },
   {
    "fecha": "2026-12-11",
@@ -4344,7 +4344,7 @@
    "titulo": "Datos curiosos de Malta 📍",
    "enlace": "https://youtube.com/shorts/_DC8Lkrw_n0",
    "metrica": "vistas",
-   "valor": 865
+   "valor": 864
   },
   {
    "fecha": "2026-12-11",
@@ -4380,7 +4380,7 @@
    "titulo": "Qué hacer en Curaçao ✈️",
    "enlace": "https://youtube.com/shorts/eOl8-_hIB_I",
    "metrica": "vistas",
-   "valor": 13
+   "valor": 16
   },
   {
    "fecha": "2026-12-11",
@@ -4452,7 +4452,7 @@
    "titulo": "Datos curiosos de Roma 📍",
    "enlace": "https://youtube.com/shorts/vZCKGWItNrY",
    "metrica": "vistas",
-   "valor": 871
+   "valor": 876
   },
   {
    "fecha": "2026-12-11",
@@ -5172,7 +5172,7 @@
    "titulo": "Qué hacer en Caracas, Venezuela ✈️",
    "enlace": "https://youtube.com/shorts/XoFfu_QEVfg",
    "metrica": "vistas",
-   "valor": 339
+   "valor": 340
   },
   {
    "fecha": "2026-12-11",
@@ -5472,7 +5472,67 @@
    "titulo": "",
    "enlace": "",
    "metrica": "posts",
-   "valor": 104
+   "valor": 105
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2131359706686071232",
+   "publicado": "2026-12-11 07:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://x.com/viajespillados/status/2131359706686071232",
+   "metrica": "vistas",
+   "valor": 3
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2131359706686071232",
+   "publicado": "2026-12-11 07:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://x.com/viajespillados/status/2131359706686071232",
+   "metrica": "me_gusta",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2131359706686071232",
+   "publicado": "2026-12-11 07:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://x.com/viajespillados/status/2131359706686071232",
+   "metrica": "reposts",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2131359706686071232",
+   "publicado": "2026-12-11 07:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://x.com/viajespillados/status/2131359706686071232",
+   "metrica": "respuestas",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2131359706686071232",
+   "publicado": "2026-12-11 07:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://x.com/viajespillados/status/2131359706686071232",
+   "metrica": "guardados",
+   "valor": 0
   },
   {
    "fecha": "2026-12-11",
@@ -5544,7 +5604,7 @@
    "titulo": "Reel: Datos de Malta",
    "enlace": "https://x.com/viajespillados/status/2130894759564902580",
    "metrica": "vistas",
-   "valor": 1
+   "valor": 2
   },
   {
    "fecha": "2026-12-11",
@@ -5604,7 +5664,7 @@
    "titulo": "Reel: 8 días en Curaçao",
    "enlace": "https://x.com/viajespillados/status/2130876918794752435",
    "metrica": "vistas",
-   "valor": 11
+   "valor": 16
   },
   {
    "fecha": "2026-12-11",
@@ -5724,7 +5784,7 @@
    "titulo": "Ofertas: Caracas",
    "enlace": "https://x.com/viajespillados/status/2130444565366923552",
    "metrica": "vistas",
-   "valor": 3
+   "valor": 4
   },
   {
    "fecha": "2026-12-11",
@@ -5784,7 +5844,7 @@
    "titulo": "Ofertas: Aruba",
    "enlace": "https://x.com/viajespillados/status/2130213708324344190",
    "metrica": "vistas",
-   "valor": 4
+   "valor": 5
   },
   {
    "fecha": "2026-12-11",
@@ -5904,6 +5964,18 @@
    "titulo": "",
    "enlace": "",
    "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-11",
+   "canal": "facebook",
+   "tipo": "carrusel",
+   "id": "1480839581771583_122117941761529435",
+   "publicado": "2026-12-11 07:05",
+   "destinos": "San Andrés, San Andrés, Montego Bay",
+   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
+   "enlace": "https://www.facebook.com/1480839581771583_122117941761529435",
+   "metrica": "vistas",
    "valor": 0
   },
   {
@@ -6251,18 +6323,6 @@
    "destinos": "Río de Janeiro",
    "titulo": "Reel: 7 días en Río de Janeiro",
    "enlace": "https://www.facebook.com/1480839581771583/videos/966611386316409",
-   "metrica": "vistas",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-11",
-   "canal": "facebook",
-   "tipo": "carrusel",
-   "id": "1480839581771583_122114792739529435",
-   "publicado": "2026-11-28 14:54",
-   "destinos": "Santiago de Chile",
-   "titulo": "Ofertas: Santiago de Chile",
-   "enlace": "https://www.facebook.com/1480839581771583_122114792739529435",
    "metrica": "vistas",
    "valor": 0
   }
