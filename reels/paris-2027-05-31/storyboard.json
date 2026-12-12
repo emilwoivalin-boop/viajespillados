@@ -67,14 +67,62 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.9,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": 0.18,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "París",
+      "mood": "wow"
+     },
+     {
+      "action": "stand",
+      "word": "pan",
+      "mood": "love"
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
-   "crowd": [],
+   "pops": [
+    {
+     "icon": "pin",
+     "word": "París",
+     "x": 0.78,
+     "y": 0.42,
+     "size": 200
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.92,
+     "size": 410,
+     "facing": 1,
+     "beats": [
+      {
+       "action": "suitcase",
+       "x0": -0.08,
+       "x1": 0.17
+      },
+      {
+       "action": "wave",
+       "word": "festivo",
+       "mood": "laugh"
+      }
+     ]
+    }
+   ],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Arrancamos con el Louvre: la pirámide de vidrio brillando al sol y, adentro, la Mona Lisa.",
@@ -84,11 +132,46 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.9,
+    "size": 440,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.3
+     },
+     {
+      "action": "point",
+      "word": "pirámide"
+     },
+     {
+      "action": "selfie",
+      "word": "Mona",
+      "mood": "wow"
+     }
+    ]
    },
-   "pops": [],
+   "pops": [
+    {
+     "icon": "sparkle",
+     "word": "brillando",
+     "x": 0.66,
+     "y": 0.44,
+     "size": 190
+    }
+   ],
    "ambience": [],
-   "crowd": [],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "photo",
+     "x0": 0.72,
+     "y": 0.91,
+     "size": 430,
+     "facing": -1
+    }
+   ],
    "sfx": [],
    "steps": false,
    "action_sfx": true
@@ -101,14 +184,36 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.93,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.5,
+      "x1": 0.5,
+      "y1": 0.6,
+      "size1": 210
+     },
+     {
+      "action": "point",
+      "word": "blanquito",
+      "mood": "wow"
+     },
+     {
+      "action": "celebrate",
+      "word": "ciudad"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Mañanita de tren a Versalles: el Salón de los Espejos y unos jardines con fuentes que no se acaban.",
@@ -118,14 +223,53 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.8,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.15,
+      "x1": 0.38
+     },
+     {
+      "action": "point",
+      "word": "fuentes",
+      "mood": "wow"
+     },
+     {
+      "action": "laugh",
+      "word": "acaban"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
-   "crowd": [],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.8,
+     "size": 370,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "walk",
+       "x0": 1.1,
+       "x1": 0.66
+      },
+      {
+       "action": "photo",
+       "word": "jardines",
+       "mood": "wow"
+      }
+     ]
+    }
+   ],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Por la tarde, a un bistró de barrio: mesita en la acera, plato clásico francés y una copa de vino.",
@@ -135,12 +279,54 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.94,
+    "size": 440,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.28
+     },
+     {
+      "action": "eat",
+      "word": "plato",
+      "mood": "love"
+     },
+     {
+      "action": "sip",
+      "word": "vino",
+      "mood": "love"
+     }
+    ]
    },
    "pops": [],
    "ambience": [],
-   "crowd": [],
-   "sfx": [],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "sip",
+     "x0": 0.54,
+     "y": 0.95,
+     "size": 430,
+     "facing": -1,
+     "mood": "love"
+    },
+    {
+     "action": "walk",
+     "x0": 0.02,
+     "x1": 0.14,
+     "y": 0.68,
+     "size": 200,
+     "facing": 1
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.85
+    }
+   ],
    "steps": false,
    "action_sfx": true
   },
@@ -152,14 +338,66 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.9,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.1,
+      "x1": 0.3
+     },
+     {
+      "action": "point",
+      "word": "Eiffel",
+      "mood": "wow"
+     },
+     {
+      "action": "stand",
+      "word": "centellea",
+      "mood": "love"
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
-   "crowd": [],
-   "sfx": [],
+   "pops": [
+    {
+     "icon": "sparkle",
+     "word": "centellea",
+     "x": 0.8,
+     "y": 0.4,
+     "size": 200
+    }
+   ],
+   "ambience": [
+    "crickets"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.9,
+     "size": 370,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "stand",
+       "x0": 0.58
+      },
+      {
+       "action": "photo",
+       "word": "noche",
+       "mood": "wow"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "frac": 0.85
+    }
+   ],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "El lunes aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cuatro días libres!",

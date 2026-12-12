@@ -78,5 +78,285 @@
   "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A classic Parisian bistro on a street corner in the late afternoon: a red awning, a cream stone building with small iron balconies and flower boxes, small round café tables with wicker chairs on the sidewalk, one table at the far right with a plate of steak and fries and a glass of red wine, warm golden light. A wide, empty sidewalk across the lower third of the picture, the centre and left of it completely clear.",
   "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Night in Paris: the Eiffel Tower glowing golden and sparkling with little white star sparkles all over it, against a deep dark blue night sky with a few stars, the calm dark river in front reflecting the lights. A wide, empty riverside stone promenade across the lower third of the picture.",
   "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Paris: the Eiffel Tower standing tall on the left side, rows of cream stone buildings with grey roofs and the calm blue river with a small stone bridge, a few green trees, bright daylight. The middle of the picture is calm open blue sky. An empty paved riverside path in the bottom fifth."
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.9,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": 0.18,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "París",
+      "mood": "wow"
+     },
+     {
+      "action": "stand",
+      "word": "pan",
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.92,
+     "size": 410,
+     "facing": 1,
+     "beats": [
+      {
+       "action": "suitcase",
+       "x0": -0.08,
+       "x1": 0.17
+      },
+      {
+       "action": "wave",
+       "word": "festivo",
+       "mood": "laugh"
+      }
+     ]
+    }
+   ],
+   "pop": {
+    "icon": "pin",
+    "word": "París",
+    "x": 0.78,
+    "y": 0.42,
+    "size": 200
+   },
+   "ambience": "birds"
+  },
+  "dia1": {
+   "stick": {
+    "y": 0.9,
+    "size": 440,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.3
+     },
+     {
+      "action": "point",
+      "word": "pirámide"
+     },
+     {
+      "action": "selfie",
+      "word": "Mona",
+      "mood": "wow"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "photo",
+     "x0": 0.72,
+     "y": 0.91,
+     "size": 430,
+     "facing": -1
+    }
+   ],
+   "pop": {
+    "icon": "sparkle",
+    "word": "brillando",
+    "x": 0.66,
+    "y": 0.44,
+    "size": 190
+   },
+   "ambience": null
+  },
+  "dia2": {
+   "stick": {
+    "y": 0.93,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.5,
+      "x1": 0.5,
+      "y1": 0.6,
+      "size1": 210
+     },
+     {
+      "action": "point",
+      "word": "blanquito",
+      "mood": "wow"
+     },
+     {
+      "action": "celebrate",
+      "word": "ciudad"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "birds"
+  },
+  "dia3": {
+   "stick": {
+    "y": 0.8,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.15,
+      "x1": 0.38
+     },
+     {
+      "action": "point",
+      "word": "fuentes",
+      "mood": "wow"
+     },
+     {
+      "action": "laugh",
+      "word": "acaban"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.8,
+     "size": 370,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "walk",
+       "x0": 1.1,
+       "x1": 0.66
+      },
+      {
+       "action": "photo",
+       "word": "jardines",
+       "mood": "wow"
+      }
+     ]
+    }
+   ],
+   "pop": null,
+   "ambience": "birds"
+  },
+  "dia4": {
+   "stick": {
+    "y": 0.94,
+    "size": 440,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.28
+     },
+     {
+      "action": "eat",
+      "word": "plato",
+      "mood": "love"
+     },
+     {
+      "action": "sip",
+      "word": "vino",
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "sip",
+     "x0": 0.54,
+     "y": 0.95,
+     "size": 430,
+     "facing": -1,
+     "mood": "love"
+    },
+    {
+     "action": "walk",
+     "x0": 0.02,
+     "x1": 0.14,
+     "y": 0.68,
+     "size": 200,
+     "facing": 1
+    }
+   ],
+   "pop": null,
+   "ambience": null,
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.85
+    }
+   ]
+  },
+  "dia5": {
+   "stick": {
+    "y": 0.9,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.1,
+      "x1": 0.3
+     },
+     {
+      "action": "point",
+      "word": "Eiffel",
+      "mood": "wow"
+     },
+     {
+      "action": "stand",
+      "word": "centellea",
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.9,
+     "size": 370,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "stand",
+       "x0": 0.58
+      },
+      {
+       "action": "photo",
+       "word": "noche",
+       "mood": "wow"
+      }
+     ]
+    }
+   ],
+   "pop": {
+    "icon": "sparkle",
+    "word": "centellea",
+    "x": 0.8,
+    "y": 0.4,
+    "size": 200
+   },
+   "ambience": "crickets",
+   "sfx": [
+    {
+     "kind": "bell",
+     "frac": 0.85
+    }
+   ]
+  }
  }
 }
