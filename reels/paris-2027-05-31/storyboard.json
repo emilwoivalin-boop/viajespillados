@@ -1,0 +1,212 @@
+{
+ "id": "paris-2027-05-31",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Y si juntas los dos puentes festivos de junio y cruzas el Atlántico? Lunes 31 de mayo. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa' Europa!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "suitcase",
+     "x0": 0.05,
+     "x1": 0.36,
+     "y": 0.99,
+     "y1": 0.7,
+     "size": 480,
+     "size1": 245
+    }
+   ]
+  },
+  {
+   "text": "Abróchate el cinturón y adivina: escala en Montreal, una noche entera sobre el Atlántico y abajo un río que serpentea entre campos verdes.",
+   "media": {
+    "type": "file",
+    "path": "reels/paris-2027-05-31/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Señoras y señores… ¡París! Llegas en pleno puente festivo y la calle huele a pan recién horneado.",
+   "media": {
+    "type": "file",
+    "path": "reels/paris-2027-05-31/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Arrancamos con el Louvre: la pirámide de vidrio brillando al sol y, adentro, la Mona Lisa.",
+   "media": {
+    "type": "file",
+    "path": "reels/paris-2027-05-31/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Al otro día, a Montmartre: subes las escaleras hasta el Sacré-Cœur, blanquito, con toda la ciudad a tus pies.",
+   "media": {
+    "type": "file",
+    "path": "reels/paris-2027-05-31/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Mañanita de tren a Versalles: el Salón de los Espejos y unos jardines con fuentes que no se acaban.",
+   "media": {
+    "type": "file",
+    "path": "reels/paris-2027-05-31/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Por la tarde, a un bistró de barrio: mesita en la acera, plato clásico francés y una copa de vino.",
+   "media": {
+    "type": "file",
+    "path": "reels/paris-2027-05-31/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Pa' cerrar con broche de oro: la Torre Eiffel de noche, que centellea cada hora en punto.",
+   "media": {
+    "type": "file",
+    "path": "reels/paris-2027-05-31/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "El lunes aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cuatro días libres!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "suitcase",
+     "x0": 0.36,
+     "x1": 0.58,
+     "y": 0.7,
+     "y1": 0.99,
+     "size": 245,
+     "size1": 480
+    }
+   ]
+  }
+ ],
+ "end": {
+  "text": "Todo este plan arranca con un vuelo de 3 millones 191 mil pesos, ida y vuelta con Air Canada. Sí, leíste bien. ¡Mira esta oferta y muchas más en viajespillados punto com.",
+  "title": "8 días en París",
+  "kicker": "",
+  "airline": "Air Canada · 1 escala · escala larga en Montreal",
+  "price": "$3.190.758",
+  "detail": "ida y vuelta · 31 may – 7 jun",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/paris-2027-05-31/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "8 días en París desde Bogotá ✈️ Dos puentes festivos en París. Sube a la Torre Eiffel, recorre el Louvre y pasea por Montmartre. Ida y vuelta con Air Canada desde $3.190.758 (31 may – 7 jun). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #paris #ofertasdevuelos"
+}

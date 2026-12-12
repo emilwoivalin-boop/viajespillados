@@ -1,0 +1,82 @@
+{
+ "id": "paris-2027-05-31",
+ "kind": "plan",
+ "offer": {
+  "destino": "París",
+  "pais": "Francia",
+  "region": "Europa",
+  "aerolinea": "Air Canada",
+  "precio": 3190758,
+  "escalas": "1 escala",
+  "ida": "2027-05-31",
+  "vuelta": "2027-06-07",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20CDG%20from%20BOG%20on%202027-05-31%20through%202027-06-07&curr=COP&hl=es-419",
+  "sheet_row": 133,
+  "escala_larga": "Montreal"
+ },
+ "hora_salida": null,
+ "hook": "¿Y si juntas los dos puentes festivos de junio y cruzas el Atlántico?",
+ "buddy": true,
+ "ocasion": {
+  "nombre": "Puentes festivos de Corpus Christi (31 may) y Sagrado Corazón (7 jun)",
+  "fechas": "2027-05-31 y 2027-06-07",
+  "fuente": "fecha fija (pestaña Holidays del Price log)"
+ },
+ "que_hacer": "Dos puentes festivos en París. Sube a la Torre Eiffel, recorre el Louvre y pasea por Montmartre.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "Abróchate el cinturón y adivina: escala en Montreal, una noche entera sobre el Atlántico y abajo un río que serpentea entre campos verdes.",
+  "llegada": "Señoras y señores… ¡París! Llegas en pleno puente festivo y la calle huele a pan recién horneado.",
+  "dia1": "Arrancamos con el Louvre: la pirámide de vidrio brillando al sol y, adentro, la Mona Lisa.",
+  "dia2": "Al otro día, a Montmartre: subes las escaleras hasta el Sacré-Cœur, blanquito, con toda la ciudad a tus pies.",
+  "dia3": "Mañanita de tren a Versalles: el Salón de los Espejos y unos jardines con fuentes que no se acaban.",
+  "dia4": "Por la tarde, a un bistró de barrio: mesita en la acera, plato clásico francés y una copa de vino.",
+  "dia5": "Pa' cerrar con broche de oro: la Torre Eiffel de noche, que centellea cada hora en punto."
+ },
+ "caption_es": {
+  "hook": "¿París en 5 días aprovechando los dos puentes festivos de junio? Pilla este plan, parce.",
+  "intro": "La capital de Francia bordea el río Sena con museos, cafés y grandes bulevares.",
+  "pais": "Francia",
+  "dias": [
+   {
+    "titulo": "Museo del Louvre",
+    "texto": "entra por la pirámide de vidrio y ve las pinturas y esculturas más famosas del museo."
+   },
+   {
+    "titulo": "Montmartre",
+    "texto": "sube hasta el Sacré-Cœur y mira la ciudad desde arriba."
+   },
+   {
+    "titulo": "Versalles",
+    "texto": "toma el tren al palacio y recorre el Salón de los Espejos y sus jardines."
+   },
+   {
+    "titulo": "Bistró de barrio",
+    "texto": "pide un plato clásico francés con una copa de vino."
+   },
+   {
+    "titulo": "Torre Eiffel de noche",
+    "texto": "mírala centellear a cada hora en punto cuando oscurece."
+   }
+  ],
+  "epoca": "abril a junio y septiembre a octubre",
+  "para": "te gusta el arte, comer rico y caminar la ciudad",
+  "no_para": "odias las multitudes y las filas largas en los sitios famosos en verano; compra en línea las entradas a la Torre Eiffel y al Louvre",
+  "versus": "Londres",
+  "hashtags": [
+   "#paris",
+   "#francia",
+   "#quehacerenparis"
+  ]
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white airplane flying across a calm blue sky in the upper part. Far below, a generic western European countryside: a winding blue river between green and yellow patchwork fields, small forests and tiny villages with grey roofs, no recognisable landmarks, no towers. Calm open sky in the top third.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a modern airport terminal building with big curved glass windows and a concrete canopy, a few neatly trimmed green trees and flower beds, bright late-spring sunshine and clear blue sky. A wide, empty light grey sidewalk across the lower third of the picture.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The Louvre courtyard: a big shining glass pyramid in the centre in front of a long elegant cream-coloured stone palace with tall windows and grey roofs, a small fountain pool beside the pyramid, sunny blue sky. A wide, empty paved courtyard across the lower third of the picture.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Montmartre: the white Sacré-Cœur basilica with its rounded white domes on top of a green hill, long wide stone staircases climbing up the hill towards it, sunny blue sky with a few clouds. A wide, empty stone landing at the bottom of the staircase across the lower third of the picture.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The gardens of the Palace of Versailles: a long golden-cream palace with many windows in the background, neat green lawns and cone-shaped trimmed bushes, a big round fountain with water jets in the middle, sunny blue sky. A wide, empty light gravel path across the lower third of the picture.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A classic Parisian bistro on a street corner in the late afternoon: a red awning, a cream stone building with small iron balconies and flower boxes, small round café tables with wicker chairs on the sidewalk, one table at the far right with a plate of steak and fries and a glass of red wine, warm golden light. A wide, empty sidewalk across the lower third of the picture, the centre and left of it completely clear.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Night in Paris: the Eiffel Tower glowing golden and sparkling with little white star sparkles all over it, against a deep dark blue night sky with a few stars, the calm dark river in front reflecting the lights. A wide, empty riverside stone promenade across the lower third of the picture.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Paris: the Eiffel Tower standing tall on the left side, rows of cream stone buildings with grey roofs and the calm blue river with a small stone bridge, a few green trees, bright daylight. The middle of the picture is calm open blue sky. An empty paved riverside path in the bottom fifth."
+ }
+}
