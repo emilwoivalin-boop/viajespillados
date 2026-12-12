@@ -1358,6 +1358,18 @@
       "published_at": "2026-12-11 07:05",
       "carousel": true,
       "captura": false
+    },
+    {
+      "id": "la-habana-2026-12-12-659328",
+      "destino": "La Habana",
+      "precio": 659328,
+      "sheet_row": 149,
+      "media_id": "18120598964153267",
+      "permalink": "https://www.instagram.com/p/Dg2SrAHkdtd/",
+      "image": "https://viajespillados.com/instagram/img/la-habana-2026-12-12-659328.jpg",
+      "published_at": "2026-12-12 07:21",
+      "carousel": false,
+      "captura": false
     }
   ]
 }
