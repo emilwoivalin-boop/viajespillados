@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13 07:01",
+ "generado": "2026-12-13 15:22",
  "errores": {},
  "filas": [
   {
@@ -60,7 +60,7 @@
    "titulo": "Miami",
    "enlace": "https://www.instagram.com/reel/Dg4GXAWBrm1/",
    "metrica": "me_gusta",
-   "valor": 9
+   "valor": 11
   },
   {
    "fecha": "2026-12-13",
@@ -84,7 +84,7 @@
    "titulo": "Miami",
    "enlace": "https://www.instagram.com/reel/Dg4GXAWBrm1/",
    "metrica": "alcance",
-   "valor": 1024
+   "valor": 1402
   },
   {
    "fecha": "2026-12-13",
@@ -96,7 +96,7 @@
    "titulo": "Miami",
    "enlace": "https://www.instagram.com/reel/Dg4GXAWBrm1/",
    "metrica": "vistas",
-   "valor": 1177
+   "valor": 1542
   },
   {
    "fecha": "2026-12-13",
@@ -132,7 +132,7 @@
    "titulo": "Miami",
    "enlace": "https://www.instagram.com/reel/Dg4GXAWBrm1/",
    "metrica": "interacciones",
-   "valor": 13
+   "valor": 15
   },
   {
    "fecha": "2026-12-13",
@@ -228,7 +228,7 @@
    "titulo": "París",
    "enlace": "https://www.instagram.com/reel/Dg1qtvTP-cW/",
    "metrica": "me_gusta",
-   "valor": 14
+   "valor": 15
   },
   {
    "fecha": "2026-12-13",
@@ -252,7 +252,7 @@
    "titulo": "París",
    "enlace": "https://www.instagram.com/reel/Dg1qtvTP-cW/",
    "metrica": "alcance",
-   "valor": 461
+   "valor": 512
   },
   {
    "fecha": "2026-12-13",
@@ -264,7 +264,7 @@
    "titulo": "París",
    "enlace": "https://www.instagram.com/reel/Dg1qtvTP-cW/",
    "metrica": "vistas",
-   "valor": 527
+   "valor": 590
   },
   {
    "fecha": "2026-12-13",
@@ -276,7 +276,7 @@
    "titulo": "París",
    "enlace": "https://www.instagram.com/reel/Dg1qtvTP-cW/",
    "metrica": "guardados",
-   "valor": 6
+   "valor": 8
   },
   {
    "fecha": "2026-12-13",
@@ -300,7 +300,7 @@
    "titulo": "París",
    "enlace": "https://www.instagram.com/reel/Dg1qtvTP-cW/",
    "metrica": "interacciones",
-   "valor": 23
+   "valor": 26
   },
   {
    "fecha": "2026-12-13",
@@ -420,7 +420,7 @@
    "titulo": "Nueva York",
    "enlace": "https://www.instagram.com/reel/DgzGQCABl3v/",
    "metrica": "alcance",
-   "valor": 1034
+   "valor": 1036
   },
   {
    "fecha": "2026-12-13",
@@ -432,7 +432,7 @@
    "titulo": "Nueva York",
    "enlace": "https://www.instagram.com/reel/DgzGQCABl3v/",
    "metrica": "vistas",
-   "valor": 1164
+   "valor": 1165
   },
   {
    "fecha": "2026-12-13",
@@ -588,7 +588,7 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "alcance",
-   "valor": 1704
+   "valor": 1711
   },
   {
    "fecha": "2026-12-13",
@@ -600,7 +600,7 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "vistas",
-   "valor": 1981
+   "valor": 1988
   },
   {
    "fecha": "2026-12-13",
@@ -1608,7 +1608,7 @@
    "titulo": "Hong Kong",
    "enlace": "https://www.instagram.com/reel/DgirB0IhbFz/",
    "metrica": "vistas",
-   "valor": 2793
+   "valor": 2796
   },
   {
    "fecha": "2026-12-13",
@@ -2604,7 +2604,7 @@
    "titulo": "Lisboa",
    "enlace": "https://www.instagram.com/p/DgVrMSfGWVk/",
    "metrica": "alcance",
-   "valor": 11
+   "valor": 12
   },
   {
    "fecha": "2026-12-13",
@@ -2616,7 +2616,7 @@
    "titulo": "Lisboa",
    "enlace": "https://www.instagram.com/p/DgVrMSfGWVk/",
    "metrica": "vistas",
-   "valor": 20
+   "valor": 21
   },
   {
    "fecha": "2026-12-13",
@@ -3528,7 +3528,7 @@
    "titulo": "Cancún",
    "enlace": "https://www.instagram.com/reel/DgLmsjNJqyG/",
    "metrica": "alcance",
-   "valor": 1865
+   "valor": 1867
   },
   {
    "fecha": "2026-12-13",
@@ -3540,7 +3540,7 @@
    "titulo": "Cancún",
    "enlace": "https://www.instagram.com/reel/DgLmsjNJqyG/",
    "metrica": "vistas",
-   "valor": 2144
+   "valor": 2146
   },
   {
    "fecha": "2026-12-13",
@@ -4260,7 +4260,7 @@
    "titulo": "",
    "enlace": "",
    "metrica": "alcance_dia",
-   "valor": 903
+   "valor": 904
   },
   {
    "fecha": "2026-12-12",
@@ -4344,7 +4344,7 @@
    "titulo": "Datos curiosos de Malta 📍",
    "enlace": "https://youtube.com/shorts/_DC8Lkrw_n0",
    "metrica": "vistas",
-   "valor": 1030
+   "valor": 1035
   },
   {
    "fecha": "2026-12-13",
@@ -4776,7 +4776,7 @@
    "titulo": "Datos curiosos de Guayaquil 📍",
    "enlace": "https://youtube.com/shorts/5HDXlfagAMk",
    "metrica": "vistas",
-   "valor": 1147
+   "valor": 1148
   },
   {
    "fecha": "2026-12-13",
@@ -5484,7 +5484,7 @@
    "titulo": "Reel: Datos de Miami",
    "enlace": "https://x.com/viajespillados/status/2131980701931352486",
    "metrica": "vistas",
-   "valor": 3
+   "valor": 6
   },
   {
    "fecha": "2026-12-13",
@@ -5604,7 +5604,7 @@
    "titulo": "Reel: 8 días en París",
    "enlace": "https://x.com/viajespillados/status/2131638504199168006",
    "metrica": "vistas",
-   "valor": 2
+   "valor": 3
   },
   {
    "fecha": "2026-12-13",
@@ -5664,7 +5664,7 @@
    "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
    "enlace": "https://x.com/viajespillados/status/2131359706686071232",
    "metrica": "vistas",
-   "valor": 5
+   "valor": 6
   },
   {
    "fecha": "2026-12-13",
