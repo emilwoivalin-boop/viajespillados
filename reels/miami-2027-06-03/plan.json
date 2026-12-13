@@ -1,0 +1,18 @@
+{
+ "id": "miami-2027-06-03",
+ "kind": "facts",
+ "offer": {
+  "destino": "Miami",
+  "pais": "Estados Unidos",
+  "region": "Norteamérica",
+  "aerolinea": "Avianca",
+  "precio": 1353820,
+  "escalas": "directo",
+  "ida": "2027-06-03",
+  "vuelta": "2027-06-10",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20FLL%20from%20BOG%20on%202027-06-03%20through%202027-06-10&curr=COP&hl=es-419",
+  "sheet_row": 129,
+  "escala_larga": ""
+ },
+ "note": "ningún destino nuevo disponible; último Reel de Miami hace 38 días (5 nov), el más antiguo de los que pasan 30 días; sin fila en Price log (sin score)"
+}

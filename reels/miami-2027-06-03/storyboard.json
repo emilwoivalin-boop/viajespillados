@@ -1,0 +1,188 @@
+{
+  "id": "miami-2027-06-03",
+  "lang": "es",
+  "city": "Miami",
+  "country": "USA",
+  "place": "Miami, Florida, USA",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "+35%",
+  "cover_q": "¿Esta ciudad gringa la fundó una mujer?",
+  "facts": [
+    {
+      "text": "¿Sabías que Miami es la única gran ciudad de Estados Unidos fundada por una mujer? Se llamaba Julia Tuttle, y la ciudad nació en 1896.",
+      "stickers": [
+        {
+          "emoji": "📜",
+          "x": 0.27,
+          "y": 0.38,
+          "size": 220,
+          "at": "fundada",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "1896",
+        "small": "año de fundación",
+        "at": "1896",
+        "x": 0.62,
+        "y": 0.33,
+        "count": false,
+        "drumroll": false,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "teach_walk",
+            "x0": -0.15,
+            "x1": 0.17,
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.4
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Julia_Tuttle"
+    },
+    {
+      "text": "En Ocean Drive y sus alrededores hay más de 800 edificios art déco de los años 20 a 40, pintados en colores pastel.",
+      "lat": 25.7838,
+      "lon": -80.1305,
+      "view": 1200,
+      "label": "Ocean Drive",
+      "photo": "File:Ocean Drive - Art Deco buildings in Miami (5410502514).jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "tap",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District"
+    },
+    {
+      "text": "Más de la mitad de la gente de Miami nació en otro país, y la mayoría habla español en la casa. ¡Uno se siente como en casa!",
+      "stickers": [
+        {
+          "emoji": "💬",
+          "x": 0.3,
+          "y": 0.46,
+          "size": 280,
+          "at": "español",
+          "sfx": "pop"
+        },
+        {
+          "emoji": "🌴",
+          "x": 0.76,
+          "y": 0.5,
+          "size": 200,
+          "at": "casa",
+          "sfx": "sparkle"
+        }
+      ],
+      "stat": {
+        "big": "+50 %",
+        "small": "nació en otro país",
+        "at": "mitad",
+        "y": 0.3,
+        "count": false,
+        "drumroll": true,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "swing",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Miami"
+    },
+    {
+      "text": "En South Beach las casetas de los salvavidas son de colores vivos y cada una tiene un diseño distinto: son el ícono de la playa.",
+      "lat": 25.7795,
+      "lon": -80.1301,
+      "view": 1300,
+      "label": "South Beach",
+      "photo": "File:Lifeguard stand, Miami Beach.jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "knock",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.7
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/South_Beach"
+    },
+    {
+      "text": "Y Miami es la única ciudad de Estados Unidos entre dos parques nacionales: los Everglades y Biscayne, casi todo agua y manglar.",
+      "stickers": [
+        {
+          "emoji": "🐢",
+          "x": 0.3,
+          "y": 0.48,
+          "size": 240,
+          "at": "Everglades",
+          "sfx": "bubbles"
+        },
+        {
+          "emoji": "🌳",
+          "x": 0.74,
+          "y": 0.5,
+          "size": 230,
+          "at": "manglar",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "2",
+        "small": "parques nacionales",
+        "at": "dos",
+        "y": 0.3,
+        "count": false,
+        "drumroll": true,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "celebrate",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.8
+          }
+        ]
+      },
+      "source": "https://www.nps.gov/bisc/index.htm"
+    }
+  ],
+  "end": {
+    "text": "",
+    "stick": {
+      "action": "wave",
+      "x0": 0.5,
+      "y": 0.86,
+      "size": 330
+    }
+  },
+  "caption": "5 datos de Miami que seguro no sabías 📍\n\n1. Es la única gran ciudad de EE. UU. fundada por una mujer, Julia Tuttle (1896)\n2. Más de 800 edificios art déco en Ocean Drive y alrededores\n3. Más de la mitad nació en otro país y la mayoría habla español en casa\n4. Las casetas de salvavidas de South Beach, cada una con su diseño\n5. Queda entre dos parques nacionales: Everglades y Biscayne\n\n¿Cuál te sorprendió más? ✈️\n\n#datoscuriosos #viajespillados #miami #florida #estadosunidos"
+}
