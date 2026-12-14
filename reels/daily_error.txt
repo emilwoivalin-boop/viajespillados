@@ -1,6 +1,27 @@
 Traceback (most recent call last):
+  File "/home/runner/work/viajespillados/viajespillados/scripts/reel.py", line 954, in publish
+    c = container(**extra)
+        ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/viajespillados/viajespillados/scripts/reel.py", line 943, in container
+    c = ig.api("POST", f"{uid}/media", media_type="REELS", video_url=url, caption=sb.get("caption", ""),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/viajespillados/viajespillados/scripts/instagram.py", line 665, in api
+    raise RuntimeError(f"Instagram API error {r.status_code}: {json.dumps(data, ensure_ascii=False)}")
+RuntimeError: Instagram API error 500: {"error": {"message": "An unknown error has occurred.", "type": "OAuthException", "code": 1, "fbtrace_id": "Ahvlt_U_EcP5cBliyX3V887"}}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
   File "/home/runner/work/viajespillados/viajespillados/scripts/reel.py", line 1080, in <module>
     daily_post()
-  File "/home/runner/work/viajespillados/viajespillados/scripts/reel.py", line 875, in daily_post
-    raise RuntimeError(f"No hay Reel para hoy ({today}) en reels/daily.json: el paso A no corrió.")
-RuntimeError: No hay Reel para hoy (2026-12-02) en reels/daily.json: el paso A no corrió.
+  File "/home/runner/work/viajespillados/viajespillados/scripts/reel.py", line 881, in daily_post
+    publish(e["id"])
+  File "/home/runner/work/viajespillados/viajespillados/scripts/reel.py", line 959, in publish
+    c = container()
+        ^^^^^^^^^^^
+  File "/home/runner/work/viajespillados/viajespillados/scripts/reel.py", line 943, in container
+    c = ig.api("POST", f"{uid}/media", media_type="REELS", video_url=url, caption=sb.get("caption", ""),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/viajespillados/viajespillados/scripts/instagram.py", line 665, in api
+    raise RuntimeError(f"Instagram API error {r.status_code}: {json.dumps(data, ensure_ascii=False)}")
+RuntimeError: Instagram API error 500: {"error": {"message": "An unknown error has occurred.", "type": "OAuthException", "code": 1, "fbtrace_id": "AnJbPjVd_llprx4eL3zi6Mc"}}
