@@ -1,0 +1,62 @@
+{
+ "answer": "Santiago de Chile",
+ "clues": [
+  {
+   "text": "aquí todo el mundo pregunta «¿cachai?» para saber si entendiste, y la empanada de pino es la reina.",
+   "stickers": [
+    {
+     "emoji": "💬",
+     "at": "«¿cachai?»",
+     "x": 0.3,
+     "y": 0.44,
+     "size": 220
+    },
+    {
+     "emoji": "🥟",
+     "at": "empanada",
+     "x": 0.7,
+     "y": 0.5,
+     "size": 240
+    }
+   ]
+  },
+  {
+   "text": "un funicular de 1925 te sube a un cerro, y desde arriba ves una cordillera nevada.",
+   "stickers": [
+    {
+     "emoji": "🚠",
+     "at": "funicular",
+     "x": 0.28,
+     "y": 0.46,
+     "size": 230
+    },
+    {
+     "emoji": "🏔",
+     "at": "cordillera",
+     "x": 0.72,
+     "y": 0.42,
+     "size": 250
+    }
+   ]
+  },
+  {
+   "text": "es la capital de Chile, y en la foto brilla el rascacielos más alto de Sudamérica.",
+   "stickers": [
+    {
+     "emoji": "🇨🇱",
+     "at": "Chile,",
+     "x": 0.3,
+     "y": 0.42,
+     "size": 210
+    },
+    {
+     "emoji": "🏙",
+     "at": "rascacielos",
+     "x": 0.7,
+     "y": 0.5,
+     "size": 250
+    }
+   ]
+  }
+ ]
+}
