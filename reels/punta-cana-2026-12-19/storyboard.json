@@ -1,0 +1,367 @@
+{
+ "id": "punta-cana-2026-12-19",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Te imaginas una Navidad con los pies en la arena blanca y el mar al frente? Sábado 19 de diciembre. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa'l Caribe!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  },
+  {
+   "text": "Mira pa' abajo, parce: tres horitas de vuelo directo pa'l Caribe y el mar se pone turquesa.",
+   "media": {
+    "type": "file",
+    "path": "reels/punta-cana-2026-12-19/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Redoble de tambores… ¡Punta Cana, en plena Navidad! Sales y te recibe una brisa tibia con olor a mar.",
+   "media": {
+    "type": "file",
+    "path": "reels/punta-cana-2026-12-19/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.88,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.45
+     },
+     {
+      "action": "celebrate",
+      "word": "Navidad",
+      "mood": "laugh"
+     },
+     {
+      "action": "wave",
+      "word": "brisa",
+      "mood": "love"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "steeldrum"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Primer plan: caminata tempranito por playa Bávaro, arena blanquita y cocoteros inclinados sobre el agua.",
+   "media": {
+    "type": "file",
+    "path": "reels/punta-cana-2026-12-19/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.88,
+    "size": 420,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.12,
+      "x1": 0.6
+     },
+     {
+      "action": "point",
+      "word": "cocoteros",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "sun",
+     "word": "tempranito",
+     "x": 0.72,
+     "y": 0.12,
+     "size": 190
+    }
+   ],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Día dos arranca así: catamarán a Isla Saona y una piscina natural bajita, llena de estrellas de mar.",
+   "media": {
+    "type": "file",
+    "path": "reels/punta-cana-2026-12-19/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.68,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "wade",
+      "x0": 0.12,
+      "x1": 0.38
+     },
+     {
+      "action": "point",
+      "word": "estrellas",
+      "mood": "love",
+      "facing": -1
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.15
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Pa' recargar pilas: sendero por el bosque de Ojos Indígenas hasta lagunas de agua dulce transparentes.",
+   "media": {
+    "type": "file",
+    "path": "reels/punta-cana-2026-12-19/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.83,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.35
+     },
+     {
+      "action": "point",
+      "word": "lagunas",
+      "mood": "wow"
+     },
+     {
+      "action": "photo",
+      "word": "transparentes"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "sparkle",
+     "word": "transparentes",
+     "x": 0.42,
+     "y": 0.56,
+     "size": 180
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "En Nochebuena: cena dominicana con cerdo asado, moro de guandules y lucecitas de Navidad entre las palmeras.",
+   "media": {
+    "type": "file",
+    "path": "reels/punta-cana-2026-12-19/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 450,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.45
+     },
+     {
+      "action": "eat",
+      "word": "cerdo",
+      "mood": "love"
+     },
+     {
+      "action": "laugh",
+      "word": "lucecitas",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "crickets",
+    "steeldrum"
+   ],
+   "crowd": [
+    {
+     "action": "dance",
+     "x0": 0.12,
+     "y": 0.74,
+     "size": 260,
+     "facing": 1,
+     "speed": 0.9
+    },
+    {
+     "action": "dance",
+     "x0": 0.66,
+     "y": 0.76,
+     "size": 250,
+     "facing": -1,
+     "speed": 1.15
+    },
+    {
+     "action": "sip",
+     "x0": 0.28,
+     "y": 0.7,
+     "size": 220,
+     "facing": 1
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.35
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Antes de volver… un chapuzón en el Hoyo Azul, un cenote turquesa al pie de un acantilado gigante.",
+   "media": {
+    "type": "file",
+    "path": "reels/punta-cana-2026-12-19/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.84,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.15,
+      "x1": 0.4
+     },
+     {
+      "action": "dive",
+      "word": "chapuzón",
+      "x0": 0.4,
+      "y": 0.84,
+      "x1": 0.5,
+      "y1": 0.7
+     },
+     {
+      "action": "float",
+      "word": "acantilado",
+      "x0": 0.5,
+      "y": 0.7,
+      "size": 320
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "El domingo aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cuatro días libres!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  }
+ ],
+ "end": {
+  "text": "Redoble de tambores… ida y vuelta con Arajet por un millón 28 mil pesos. ¡Qué chimba! Esta y más ofertas en viajespillados punto com.",
+  "title": "9 días en Punta Cana",
+  "kicker": "",
+  "airline": "Arajet · vuelo directo",
+  "price": "$1.027.978",
+  "detail": "ida y vuelta · 19 dic – 27 dic",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/punta-cana-2026-12-19/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "9 días en Punta Cana desde Bogotá ✈️ Navidad en Punta Cana. Descansa en la playa de Bávaro, haz la excursión a Isla Saona y nada en el cenote Hoyo Azul. Ida y vuelta con Arajet desde $1.027.978 (19 dic – 27 dic). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #puntacana #ofertasdevuelos"
+}

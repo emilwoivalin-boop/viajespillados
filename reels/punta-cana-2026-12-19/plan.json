@@ -80,5 +80,221 @@
   "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Christmas Eve night at a Caribbean beach restaurant: strings of warm yellow Christmas lights hanging between coconut palms, a decorated palm with red and gold baubles, a long wooden table at the far right with a roast pork platter and a bowl of rice with pigeon peas, dark blue night sky with stars and the calm sea in the background. A wide, empty wooden deck floor across the lower third of the picture, the centre and left of it completely clear.",
   "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A cenote at the foot of a giant grey limestone cliff: a round pool of bright turquoise water, green tropical plants and hanging vines on the cliff, sunlight shining down from above. A wide, empty flat rock ledge at the water's edge across the lower third of the picture.",
   "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Punta Cana: a long white sand beach with tall coconut palms leaning over bright turquoise Caribbean water, a few thatched palm-leaf beach umbrellas on the left, bright daylight. The middle of the picture is calm open blue sky and sea. An empty white sand beach in the bottom fifth."
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null,
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ]
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.88,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.45
+     },
+     {
+      "action": "celebrate",
+      "word": "Navidad",
+      "mood": "laugh"
+     },
+     {
+      "action": "wave",
+      "word": "brisa",
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "steeldrum"
+  },
+  "dia1": {
+   "stick": {
+    "y": 0.88,
+    "size": 420,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.12,
+      "x1": 0.6
+     },
+     {
+      "action": "point",
+      "word": "cocoteros",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "sun",
+    "word": "tempranito",
+    "x": 0.72,
+    "y": 0.12,
+    "size": 190
+   },
+   "ambience": "waves"
+  },
+  "dia2": {
+   "stick": {
+    "y": 0.68,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "wade",
+      "x0": 0.12,
+      "x1": 0.38
+     },
+     {
+      "action": "point",
+      "word": "estrellas",
+      "mood": "love",
+      "facing": -1
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "waves",
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.15
+    }
+   ]
+  },
+  "dia3": {
+   "stick": {
+    "y": 0.83,
+    "size": 380,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.35
+     },
+     {
+      "action": "point",
+      "word": "lagunas",
+      "mood": "wow"
+     },
+     {
+      "action": "photo",
+      "word": "transparentes"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "sparkle",
+    "word": "transparentes",
+    "x": 0.42,
+    "y": 0.56,
+    "size": 180
+   },
+   "ambience": "birds"
+  },
+  "dia4": {
+   "stick": {
+    "y": 0.9,
+    "size": 450,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.45
+     },
+     {
+      "action": "eat",
+      "word": "cerdo",
+      "mood": "love"
+     },
+     {
+      "action": "laugh",
+      "word": "lucecitas",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "action": "dance",
+     "x0": 0.12,
+     "y": 0.74,
+     "size": 260,
+     "facing": 1,
+     "speed": 0.9
+    },
+    {
+     "action": "dance",
+     "x0": 0.66,
+     "y": 0.76,
+     "size": 250,
+     "facing": -1,
+     "speed": 1.15
+    },
+    {
+     "action": "sip",
+     "x0": 0.28,
+     "y": 0.7,
+     "size": 220,
+     "facing": 1
+    }
+   ],
+   "pop": null,
+   "ambience": [
+    "crickets",
+    "steeldrum"
+   ],
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.35
+    }
+   ]
+  },
+  "dia5": {
+   "stick": {
+    "y": 0.84,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.15,
+      "x1": 0.4
+     },
+     {
+      "action": "dive",
+      "word": "chapuzón",
+      "x0": 0.4,
+      "y": 0.84,
+      "x1": 0.5,
+      "y1": 0.7
+     },
+     {
+      "action": "float",
+      "word": "acantilado",
+      "x0": 0.5,
+      "y": 0.7,
+      "size": 320
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "birds"
+  }
  }
 }
