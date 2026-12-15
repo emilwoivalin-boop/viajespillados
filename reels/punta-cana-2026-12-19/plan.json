@@ -1,0 +1,84 @@
+{
+ "id": "punta-cana-2026-12-19",
+ "kind": "plan",
+ "offer": {
+  "destino": "Punta Cana",
+  "pais": "República Dominicana",
+  "region": "Caribe e islas",
+  "aerolinea": "Arajet",
+  "precio": 1027978,
+  "escalas": "directo",
+  "ida": "2026-12-19",
+  "vuelta": "2026-12-27",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20PUJ%20from%20BOG%20on%202026-12-19%20through%202026-12-27&curr=COP&hl=es-419",
+  "sheet_row": 109,
+  "escala_larga": ""
+ },
+ "hora_salida": null,
+ "hook": "¿Te imaginas una Navidad con los pies en la arena blanca y el mar al frente?",
+ "buddy": false,
+ "ocasion": {
+  "nombre": "Nochebuena y Navidad (24–25 dic)",
+  "fechas": "2026-12-24 y 2026-12-25",
+  "fuente": "fecha fija"
+ },
+ "que_hacer": "Navidad en Punta Cana. Descansa en la playa de Bávaro, haz la excursión a Isla Saona y nada en el cenote Hoyo Azul.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "Mira pa' abajo, parce: tres horitas de vuelo directo pa'l Caribe y el mar se pone turquesa.",
+  "llegada": "Redoble de tambores… ¡Punta Cana, en plena Navidad! Sales y te recibe una brisa tibia con olor a mar.",
+  "dia1": "Primer plan: caminata tempranito por playa Bávaro, arena blanquita y cocoteros inclinados sobre el agua.",
+  "dia2": "Día dos arranca así: catamarán a Isla Saona y una piscina natural bajita, llena de estrellas de mar.",
+  "dia3": "Pa' recargar pilas: sendero por el bosque de Ojos Indígenas hasta lagunas de agua dulce transparentes.",
+  "dia4": "En Nochebuena: cena dominicana con cerdo asado, moro de guandules y lucecitas de Navidad entre las palmeras.",
+  "dia5": "Antes de volver… un chapuzón en el Hoyo Azul, un cenote turquesa al pie de un acantilado gigante."
+ },
+ "caption_es": {
+  "hook": "¿Navidad en Punta Cana con 5 planes y los pies en la arena? Pilla este plan, parce.",
+  "intro": "Un día de playa en la costa y, al otro, un sendero por el bosque hasta lagunas de agua dulce.",
+  "pais": "República Dominicana",
+  "dias": [
+   {
+    "titulo": "Playa Bávaro",
+    "texto": "camínala temprano, antes de que se llene, entre arena blanca y cocoteros."
+   },
+   {
+    "titulo": "Isla Saona",
+    "texto": "ve en catamarán y para en la piscina natural de agua bajita con estrellas de mar."
+   },
+   {
+    "titulo": "Ojos Indígenas",
+    "texto": "sigue los senderos del bosque de la reserva hasta sus lagunas de agua dulce."
+   },
+   {
+    "titulo": "Nochebuena dominicana",
+    "texto": "cena cerdo asado con moro de guandules bajo las luces de Navidad."
+   },
+   {
+    "titulo": "Hoyo Azul",
+    "texto": "báñate en este cenote turquesa al pie de un acantilado."
+   }
+  ],
+  "bonus": "Haz snorkel en el arrecife con un tour guiado y pregunta antes cómo está la visibilidad del agua.",
+  "dato": "la reserva Ojos Indígenas tiene 12 lagunas de agua dulce dentro de su bosque costero.",
+  "epoca": "enero a abril",
+  "para": "te gustan los planes de resort, las caminatas largas por la playa y las salidas cortas a la naturaleza",
+  "no_para": "quieres un centro histórico pa' recorrer a pie o prefieres evitar los resorts grandes",
+  "versus": "Cancún",
+  "hashtags": [
+   "#puntacana",
+   "#republicadominicana",
+   "#quehacerenpuntacana"
+  ]
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white airplane flying across a calm blue sky in the upper part. Far below, a generic tropical Caribbean sea: bright turquoise and deep blue water, a few small green islands with white sand edges and coral reefs, no buildings, no recognisable landmarks. Calm open sky in the top third.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a small tropical airport terminal with big steep thatched palm-leaf roofs on wooden posts, tall coconut palms, red and pink hibiscus bushes and a small Christmas wreath with a red bow hanging on a wooden post, bright sunshine and clear blue sky. A wide, empty light sandy-coloured sidewalk across the lower third of the picture.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A long white sand beach in the early morning: tall coconut palms leaning over calm turquoise Caribbean water, soft pastel sunrise sky with a few clouds, gentle small waves. A wide, empty stretch of white sand across the lower third of the picture.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A natural sea pool in the Caribbean: very shallow, crystal-clear light turquoise water over white sand with several big orange starfish on the sandy bottom, a white catamaran with a sail anchored in the background, a small island with coconut palms on the horizon, sunny blue sky. Shallow empty water over a white sandbar across the lower third of the picture.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A tropical forest reserve: a calm, perfectly clear freshwater lagoon of light turquoise water surrounded by green tropical trees, ferns and grey limestone rocks, a small wooden platform at the edge, sunlight through the leaves. The forest dirt trail is clearly visible and empty across the lower third of the picture.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Christmas Eve night at a Caribbean beach restaurant: strings of warm yellow Christmas lights hanging between coconut palms, a decorated palm with red and gold baubles, a long wooden table at the far right with a roast pork platter and a bowl of rice with pigeon peas, dark blue night sky with stars and the calm sea in the background. A wide, empty wooden deck floor across the lower third of the picture, the centre and left of it completely clear.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A cenote at the foot of a giant grey limestone cliff: a round pool of bright turquoise water, green tropical plants and hanging vines on the cliff, sunlight shining down from above. A wide, empty flat rock ledge at the water's edge across the lower third of the picture.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Punta Cana: a long white sand beach with tall coconut palms leaning over bright turquoise Caribbean water, a few thatched palm-leaf beach umbrellas on the left, bright daylight. The middle of the picture is calm open blue sky and sea. An empty white sand beach in the bottom fifth."
+ }
+}
