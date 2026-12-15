@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-14 18:25",
+ "generado": "2026-12-15 07:02",
  "errores": {},
  "filas": [
   {
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-14",
    "canal": "web",
    "tipo": "web",
    "id": "total",
@@ -12,10 +12,10 @@
    "titulo": "",
    "enlace": "",
    "metrica": "visitas",
-   "valor": 2
+   "valor": 0
   },
   {
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-14",
    "canal": "web",
    "tipo": "web",
    "id": "total",
@@ -24,46 +24,10 @@
    "titulo": "",
    "enlace": "",
    "metrica": "eventos",
-   "valor": 1
+   "valor": 0
   },
   {
-   "fecha": "2026-12-13",
-   "canal": "web",
-   "tipo": "clic_oferta",
-   "id": "oferta/aruba",
-   "publicado": "",
-   "destinos": "Aruba",
-   "titulo": "Clic oferta: Aruba",
-   "enlace": "",
-   "metrica": "clics",
-   "valor": 1
-  },
-  {
-   "fecha": "2026-12-13",
-   "canal": "web",
-   "tipo": "pagina",
-   "id": "/",
-   "publicado": "",
-   "destinos": "",
-   "titulo": "Viajes Pillados",
-   "enlace": "",
-   "metrica": "visitas",
-   "valor": 1
-  },
-  {
-   "fecha": "2026-12-13",
-   "canal": "web",
-   "tipo": "origen",
-   "id": "Google",
-   "publicado": "",
-   "destinos": "",
-   "titulo": "Google",
-   "enlace": "",
-   "metrica": "visitas",
-   "valor": 2
-  },
-  {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "cuenta",
    "id": "17841432973721368",
@@ -75,7 +39,7 @@
    "valor": 531
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "cuenta",
    "id": "17841432973721368",
@@ -84,10 +48,178 @@
    "titulo": "",
    "enlace": "",
    "metrica": "publicaciones",
-   "valor": 107
+   "valor": 109
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18111315704634935",
+   "publicado": "2026-12-15 10:49",
+   "destinos": "Punta Cana",
+   "titulo": "Punta Cana",
+   "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
+   "metrica": "me_gusta",
+   "valor": 2
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18111315704634935",
+   "publicado": "2026-12-15 10:49",
+   "destinos": "Punta Cana",
+   "titulo": "Punta Cana",
+   "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
+   "metrica": "comentarios",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18111315704634935",
+   "publicado": "2026-12-15 10:49",
+   "destinos": "Punta Cana",
+   "titulo": "Punta Cana",
+   "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
+   "metrica": "alcance",
+   "valor": 84
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18111315704634935",
+   "publicado": "2026-12-15 10:49",
+   "destinos": "Punta Cana",
+   "titulo": "Punta Cana",
+   "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
+   "metrica": "vistas",
+   "valor": 124
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18111315704634935",
+   "publicado": "2026-12-15 10:49",
+   "destinos": "Punta Cana",
+   "titulo": "Punta Cana",
+   "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
+   "metrica": "guardados",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18111315704634935",
+   "publicado": "2026-12-15 10:49",
+   "destinos": "Punta Cana",
+   "titulo": "Punta Cana",
+   "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
+   "metrica": "compartidos",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18111315704634935",
+   "publicado": "2026-12-15 10:49",
+   "destinos": "Punta Cana",
+   "titulo": "Punta Cana",
+   "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
+   "metrica": "interacciones",
+   "valor": 2
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18056181377818049",
+   "publicado": "2026-12-15 10:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
+   "metrica": "me_gusta",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18056181377818049",
+   "publicado": "2026-12-15 10:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
+   "metrica": "comentarios",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18056181377818049",
+   "publicado": "2026-12-15 10:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
+   "metrica": "alcance",
+   "valor": 2
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18056181377818049",
+   "publicado": "2026-12-15 10:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
+   "metrica": "vistas",
+   "valor": 2
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18056181377818049",
+   "publicado": "2026-12-15 10:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
+   "metrica": "guardados",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18056181377818049",
+   "publicado": "2026-12-15 10:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
+   "metrica": "compartidos",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18056181377818049",
+   "publicado": "2026-12-15 10:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
+   "metrica": "interacciones",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18112169804252765",
@@ -99,7 +231,7 @@
    "valor": 4
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18112169804252765",
@@ -111,7 +243,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18112169804252765",
@@ -120,10 +252,10 @@
    "titulo": "Santiago de Chile",
    "enlace": "https://www.instagram.com/reel/Dg6zoqcATjj/",
    "metrica": "alcance",
-   "valor": 149
+   "valor": 153
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18112169804252765",
@@ -132,10 +264,10 @@
    "titulo": "Santiago de Chile",
    "enlace": "https://www.instagram.com/reel/Dg6zoqcATjj/",
    "metrica": "vistas",
-   "valor": 175
+   "valor": 179
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18112169804252765",
@@ -147,7 +279,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18112169804252765",
@@ -159,7 +291,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18112169804252765",
@@ -171,7 +303,7 @@
    "valor": 4
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18144903373552086",
@@ -183,7 +315,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18144903373552086",
@@ -195,7 +327,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18144903373552086",
@@ -207,7 +339,7 @@
    "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18144903373552086",
@@ -219,7 +351,7 @@
    "valor": 23
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18144903373552086",
@@ -231,7 +363,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18144903373552086",
@@ -243,7 +375,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18144903373552086",
@@ -255,7 +387,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18134454793870245",
@@ -267,7 +399,7 @@
    "valor": 13
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18134454793870245",
@@ -279,7 +411,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18134454793870245",
@@ -288,10 +420,10 @@
    "titulo": "Miami",
    "enlace": "https://www.instagram.com/reel/Dg4GXAWBrm1/",
    "metrica": "alcance",
-   "valor": 1560
+   "valor": 1562
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18134454793870245",
@@ -300,10 +432,10 @@
    "titulo": "Miami",
    "enlace": "https://www.instagram.com/reel/Dg4GXAWBrm1/",
    "metrica": "vistas",
-   "valor": 1721
+   "valor": 1722
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18134454793870245",
@@ -315,7 +447,7 @@
    "valor": 3
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18134454793870245",
@@ -327,7 +459,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18134454793870245",
@@ -339,7 +471,7 @@
    "valor": 17
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18120598964153267",
@@ -351,7 +483,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18120598964153267",
@@ -363,7 +495,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18120598964153267",
@@ -375,7 +507,7 @@
    "valor": 9
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18120598964153267",
@@ -387,7 +519,7 @@
    "valor": 15
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18120598964153267",
@@ -399,7 +531,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18120598964153267",
@@ -411,7 +543,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18120598964153267",
@@ -423,7 +555,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17875604370642978",
@@ -435,7 +567,7 @@
    "valor": 15
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17875604370642978",
@@ -447,7 +579,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17875604370642978",
@@ -459,7 +591,7 @@
    "valor": 517
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17875604370642978",
@@ -468,10 +600,10 @@
    "titulo": "París",
    "enlace": "https://www.instagram.com/reel/Dg1qtvTP-cW/",
    "metrica": "vistas",
-   "valor": 595
+   "valor": 596
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17875604370642978",
@@ -483,7 +615,7 @@
    "valor": 8
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17875604370642978",
@@ -495,7 +627,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17875604370642978",
@@ -507,7 +639,7 @@
    "valor": 26
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18041483372853551",
@@ -519,7 +651,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18041483372853551",
@@ -531,7 +663,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18041483372853551",
@@ -543,7 +675,7 @@
    "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18041483372853551",
@@ -555,7 +687,7 @@
    "valor": 32
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18041483372853551",
@@ -567,7 +699,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18041483372853551",
@@ -579,7 +711,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18041483372853551",
@@ -591,7 +723,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18064059662551097",
@@ -603,7 +735,7 @@
    "valor": 20
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18064059662551097",
@@ -615,7 +747,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18064059662551097",
@@ -627,7 +759,7 @@
    "valor": 1038
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18064059662551097",
@@ -639,7 +771,7 @@
    "valor": 1167
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18064059662551097",
@@ -651,7 +783,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18064059662551097",
@@ -663,7 +795,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18064059662551097",
@@ -675,7 +807,7 @@
    "valor": 20
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18431413264157864",
@@ -687,7 +819,7 @@
    "valor": 16
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18431413264157864",
@@ -699,7 +831,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18431413264157864",
@@ -708,10 +840,10 @@
    "titulo": "Malta",
    "enlace": "https://www.instagram.com/reel/DgwYfh8hcp2/",
    "metrica": "alcance",
-   "valor": 504
+   "valor": 505
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18431413264157864",
@@ -720,10 +852,10 @@
    "titulo": "Malta",
    "enlace": "https://www.instagram.com/reel/DgwYfh8hcp2/",
    "metrica": "vistas",
-   "valor": 587
+   "valor": 588
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18431413264157864",
@@ -735,7 +867,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18431413264157864",
@@ -747,7 +879,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18431413264157864",
@@ -759,7 +891,7 @@
    "valor": 17
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18132476860853476",
@@ -771,7 +903,7 @@
    "valor": 54
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18132476860853476",
@@ -783,7 +915,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18132476860853476",
@@ -792,10 +924,10 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "alcance",
-   "valor": 1723
+   "valor": 1730
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18132476860853476",
@@ -804,10 +936,10 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "vistas",
-   "valor": 1997
+   "valor": 2003
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18132476860853476",
@@ -819,7 +951,7 @@
    "valor": 21
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18132476860853476",
@@ -831,7 +963,7 @@
    "valor": 16
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18132476860853476",
@@ -843,7 +975,7 @@
    "valor": 93
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18510728869103059",
@@ -855,7 +987,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18510728869103059",
@@ -867,7 +999,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18510728869103059",
@@ -879,7 +1011,7 @@
    "valor": 13
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18510728869103059",
@@ -891,7 +1023,7 @@
    "valor": 21
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18510728869103059",
@@ -903,7 +1035,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18510728869103059",
@@ -915,7 +1047,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18510728869103059",
@@ -927,7 +1059,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18119062562168240",
@@ -939,7 +1071,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18119062562168240",
@@ -951,7 +1083,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18119062562168240",
@@ -960,10 +1092,10 @@
    "titulo": "Caracas",
    "enlace": "https://www.instagram.com/p/DgtL3f1o3d3/",
    "metrica": "alcance",
-   "valor": 10
+   "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18119062562168240",
@@ -972,10 +1104,10 @@
    "titulo": "Caracas",
    "enlace": "https://www.instagram.com/p/DgtL3f1o3d3/",
    "metrica": "vistas",
-   "valor": 16
+   "valor": 17
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18119062562168240",
@@ -987,7 +1119,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18119062562168240",
@@ -999,7 +1131,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18119062562168240",
@@ -1011,7 +1143,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17914210848593347",
@@ -1023,7 +1155,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17914210848593347",
@@ -1035,7 +1167,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17914210848593347",
@@ -1047,7 +1179,7 @@
    "valor": 13
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17914210848593347",
@@ -1059,7 +1191,7 @@
    "valor": 23
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17914210848593347",
@@ -1071,7 +1203,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17914210848593347",
@@ -1083,7 +1215,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17914210848593347",
@@ -1095,7 +1227,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17919304497589993",
@@ -1107,7 +1239,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17919304497589993",
@@ -1119,7 +1251,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17919304497589993",
@@ -1131,7 +1263,7 @@
    "valor": 174
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17919304497589993",
@@ -1143,7 +1275,7 @@
    "valor": 201
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17919304497589993",
@@ -1155,7 +1287,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17919304497589993",
@@ -1167,7 +1299,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17919304497589993",
@@ -1179,7 +1311,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18128984041927979",
@@ -1191,7 +1323,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18128984041927979",
@@ -1203,7 +1335,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18128984041927979",
@@ -1215,7 +1347,7 @@
    "valor": 278
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18128984041927979",
@@ -1227,7 +1359,7 @@
    "valor": 314
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18128984041927979",
@@ -1239,7 +1371,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18128984041927979",
@@ -1251,7 +1383,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18128984041927979",
@@ -1263,7 +1395,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18017697911763168",
@@ -1275,7 +1407,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18017697911763168",
@@ -1287,7 +1419,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18017697911763168",
@@ -1299,7 +1431,7 @@
    "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18017697911763168",
@@ -1311,7 +1443,7 @@
    "valor": 16
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18017697911763168",
@@ -1323,7 +1455,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18017697911763168",
@@ -1335,7 +1467,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18017697911763168",
@@ -1347,7 +1479,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18138248548740509",
@@ -1359,7 +1491,7 @@
    "valor": 6
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18138248548740509",
@@ -1371,7 +1503,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18138248548740509",
@@ -1383,7 +1515,7 @@
    "valor": 302
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18138248548740509",
@@ -1395,7 +1527,7 @@
    "valor": 339
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18138248548740509",
@@ -1407,7 +1539,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18138248548740509",
@@ -1419,7 +1551,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18138248548740509",
@@ -1431,7 +1563,7 @@
    "valor": 6
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18088620719330665",
@@ -1443,7 +1575,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18088620719330665",
@@ -1455,7 +1587,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18088620719330665",
@@ -1467,7 +1599,7 @@
    "valor": 9
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18088620719330665",
@@ -1479,7 +1611,7 @@
    "valor": 33
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18088620719330665",
@@ -1491,7 +1623,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18088620719330665",
@@ -1503,7 +1635,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18088620719330665",
@@ -1515,7 +1647,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17968608036250515",
@@ -1527,7 +1659,7 @@
    "valor": 9
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17968608036250515",
@@ -1539,7 +1671,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17968608036250515",
@@ -1551,7 +1683,7 @@
    "valor": 387
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17968608036250515",
@@ -1563,7 +1695,7 @@
    "valor": 442
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17968608036250515",
@@ -1575,7 +1707,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17968608036250515",
@@ -1587,7 +1719,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17968608036250515",
@@ -1599,7 +1731,7 @@
    "valor": 9
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18137062435878837",
@@ -1611,7 +1743,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18137062435878837",
@@ -1623,7 +1755,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18137062435878837",
@@ -1635,7 +1767,7 @@
    "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18137062435878837",
@@ -1647,7 +1779,7 @@
    "valor": 33
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18137062435878837",
@@ -1659,7 +1791,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18137062435878837",
@@ -1671,7 +1803,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18137062435878837",
@@ -1683,7 +1815,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18130666021975068",
@@ -1695,7 +1827,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18130666021975068",
@@ -1707,7 +1839,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18130666021975068",
@@ -1716,10 +1848,10 @@
    "titulo": "Leticia",
    "enlace": "https://www.instagram.com/p/DgjZoj5FuH0/",
    "metrica": "alcance",
-   "valor": 15
+   "valor": 16
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18130666021975068",
@@ -1731,7 +1863,7 @@
    "valor": 27
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18130666021975068",
@@ -1743,7 +1875,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18130666021975068",
@@ -1755,7 +1887,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18130666021975068",
@@ -1767,7 +1899,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18380866978240036",
@@ -1779,7 +1911,7 @@
    "valor": 115
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18380866978240036",
@@ -1791,7 +1923,7 @@
    "valor": 8
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18380866978240036",
@@ -1803,7 +1935,7 @@
    "valor": 2379
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18380866978240036",
@@ -1812,10 +1944,10 @@
    "titulo": "Hong Kong",
    "enlace": "https://www.instagram.com/reel/DgirB0IhbFz/",
    "metrica": "vistas",
-   "valor": 2797
+   "valor": 2799
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18380866978240036",
@@ -1827,7 +1959,7 @@
    "valor": 38
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18380866978240036",
@@ -1839,7 +1971,7 @@
    "valor": 50
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18380866978240036",
@@ -1851,7 +1983,7 @@
    "valor": 218
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18075584882784512",
@@ -1863,7 +1995,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18075584882784512",
@@ -1875,7 +2007,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18075584882784512",
@@ -1887,7 +2019,7 @@
    "valor": 16
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18075584882784512",
@@ -1899,7 +2031,7 @@
    "valor": 51
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18075584882784512",
@@ -1911,7 +2043,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18075584882784512",
@@ -1923,7 +2055,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18075584882784512",
@@ -1935,7 +2067,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18139462612636815",
@@ -1947,7 +2079,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18139462612636815",
@@ -1959,7 +2091,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18139462612636815",
@@ -1971,7 +2103,7 @@
    "valor": 13
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18139462612636815",
@@ -1983,7 +2115,7 @@
    "valor": 29
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18139462612636815",
@@ -1995,7 +2127,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18139462612636815",
@@ -2007,7 +2139,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18139462612636815",
@@ -2019,7 +2151,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18656466727059481",
@@ -2031,7 +2163,7 @@
    "valor": 13
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18656466727059481",
@@ -2043,7 +2175,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18656466727059481",
@@ -2055,7 +2187,7 @@
    "valor": 323
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18656466727059481",
@@ -2067,7 +2199,7 @@
    "valor": 371
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18656466727059481",
@@ -2079,7 +2211,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18656466727059481",
@@ -2091,7 +2223,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18656466727059481",
@@ -2103,7 +2235,7 @@
    "valor": 15
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18171074338488686",
@@ -2115,7 +2247,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18171074338488686",
@@ -2127,7 +2259,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18171074338488686",
@@ -2139,7 +2271,7 @@
    "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18171074338488686",
@@ -2151,7 +2283,7 @@
    "valor": 33
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18171074338488686",
@@ -2163,7 +2295,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18171074338488686",
@@ -2175,7 +2307,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18171074338488686",
@@ -2187,7 +2319,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18112244003245929",
@@ -2199,7 +2331,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18112244003245929",
@@ -2211,7 +2343,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18112244003245929",
@@ -2223,7 +2355,7 @@
    "valor": 12
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18112244003245929",
@@ -2235,7 +2367,7 @@
    "valor": 31
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18112244003245929",
@@ -2247,7 +2379,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18112244003245929",
@@ -2259,7 +2391,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18112244003245929",
@@ -2271,7 +2403,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17957919651299034",
@@ -2283,7 +2415,7 @@
    "valor": 12
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17957919651299034",
@@ -2295,7 +2427,7 @@
    "valor": 3
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17957919651299034",
@@ -2307,7 +2439,7 @@
    "valor": 430
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17957919651299034",
@@ -2319,7 +2451,7 @@
    "valor": 472
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17957919651299034",
@@ -2331,7 +2463,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17957919651299034",
@@ -2343,7 +2475,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17957919651299034",
@@ -2355,7 +2487,7 @@
    "valor": 15
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "17923078443544814",
@@ -2367,7 +2499,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "17923078443544814",
@@ -2379,7 +2511,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "17923078443544814",
@@ -2391,7 +2523,7 @@
    "valor": 12
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "17923078443544814",
@@ -2403,7 +2535,7 @@
    "valor": 29
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "17923078443544814",
@@ -2415,7 +2547,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "17923078443544814",
@@ -2427,7 +2559,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "17923078443544814",
@@ -2439,7 +2571,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18102343502450357",
@@ -2451,7 +2583,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18102343502450357",
@@ -2463,7 +2595,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18102343502450357",
@@ -2475,7 +2607,7 @@
    "valor": 12
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18102343502450357",
@@ -2487,7 +2619,7 @@
    "valor": 24
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18102343502450357",
@@ -2499,7 +2631,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18102343502450357",
@@ -2511,7 +2643,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18102343502450357",
@@ -2523,7 +2655,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18392774326232000",
@@ -2535,7 +2667,7 @@
    "valor": 19
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18392774326232000",
@@ -2547,7 +2679,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18392774326232000",
@@ -2559,7 +2691,7 @@
    "valor": 1286
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18392774326232000",
@@ -2571,7 +2703,7 @@
    "valor": 1456
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18392774326232000",
@@ -2583,7 +2715,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18392774326232000",
@@ -2595,7 +2727,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18392774326232000",
@@ -2607,7 +2739,7 @@
    "valor": 21
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18098189612693589",
@@ -2619,7 +2751,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18098189612693589",
@@ -2631,7 +2763,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18098189612693589",
@@ -2643,7 +2775,7 @@
    "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18098189612693589",
@@ -2655,7 +2787,7 @@
    "valor": 18
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18098189612693589",
@@ -2667,7 +2799,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18098189612693589",
@@ -2679,7 +2811,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18098189612693589",
@@ -2691,7 +2823,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18000552264021426",
@@ -2703,7 +2835,7 @@
    "valor": 6
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18000552264021426",
@@ -2715,7 +2847,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18000552264021426",
@@ -2727,7 +2859,7 @@
    "valor": 214
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18000552264021426",
@@ -2739,7 +2871,7 @@
    "valor": 243
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18000552264021426",
@@ -2751,7 +2883,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18000552264021426",
@@ -2763,7 +2895,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18000552264021426",
@@ -2775,7 +2907,7 @@
    "valor": 8
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17880845328635120",
@@ -2787,7 +2919,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17880845328635120",
@@ -2799,7 +2931,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17880845328635120",
@@ -2811,7 +2943,7 @@
    "valor": 12
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17880845328635120",
@@ -2823,7 +2955,7 @@
    "valor": 21
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17880845328635120",
@@ -2835,7 +2967,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17880845328635120",
@@ -2847,7 +2979,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17880845328635120",
@@ -2859,7 +2991,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18142560613652952",
@@ -2871,7 +3003,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18142560613652952",
@@ -2883,7 +3015,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18142560613652952",
@@ -2895,7 +3027,7 @@
    "valor": 9
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18142560613652952",
@@ -2907,7 +3039,7 @@
    "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18142560613652952",
@@ -2919,7 +3051,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18142560613652952",
@@ -2931,7 +3063,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18142560613652952",
@@ -2943,7 +3075,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18117906053239610",
@@ -2955,7 +3087,7 @@
    "valor": 42
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18117906053239610",
@@ -2967,7 +3099,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18117906053239610",
@@ -2979,7 +3111,7 @@
    "valor": 1495
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18117906053239610",
@@ -2991,7 +3123,7 @@
    "valor": 1695
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18117906053239610",
@@ -3003,7 +3135,7 @@
    "valor": 14
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18117906053239610",
@@ -3015,7 +3147,7 @@
    "valor": 19
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18117906053239610",
@@ -3027,7 +3159,7 @@
    "valor": 75
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18456467140122213",
@@ -3039,7 +3171,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18456467140122213",
@@ -3051,7 +3183,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18456467140122213",
@@ -3063,7 +3195,7 @@
    "valor": 12
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18456467140122213",
@@ -3075,7 +3207,7 @@
    "valor": 17
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18456467140122213",
@@ -3087,7 +3219,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18456467140122213",
@@ -3099,7 +3231,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18456467140122213",
@@ -3111,7 +3243,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17921305668466506",
@@ -3123,7 +3255,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17921305668466506",
@@ -3135,7 +3267,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17921305668466506",
@@ -3147,7 +3279,7 @@
    "valor": 16
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17921305668466506",
@@ -3159,7 +3291,7 @@
    "valor": 24
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17921305668466506",
@@ -3171,7 +3303,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17921305668466506",
@@ -3183,7 +3315,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "17921305668466506",
@@ -3195,7 +3327,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18180077428454080",
@@ -3207,7 +3339,7 @@
    "valor": 6
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18180077428454080",
@@ -3219,7 +3351,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18180077428454080",
@@ -3231,7 +3363,7 @@
    "valor": 280
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18180077428454080",
@@ -3243,7 +3375,7 @@
    "valor": 318
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18180077428454080",
@@ -3255,7 +3387,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18180077428454080",
@@ -3267,7 +3399,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18180077428454080",
@@ -3279,7 +3411,7 @@
    "valor": 7
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18152889364483788",
@@ -3291,7 +3423,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18152889364483788",
@@ -3303,7 +3435,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18152889364483788",
@@ -3315,7 +3447,7 @@
    "valor": 15
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18152889364483788",
@@ -3327,7 +3459,7 @@
    "valor": 26
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18152889364483788",
@@ -3339,7 +3471,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18152889364483788",
@@ -3351,7 +3483,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18152889364483788",
@@ -3363,7 +3495,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18123950026963093",
@@ -3375,7 +3507,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18123950026963093",
@@ -3387,7 +3519,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18123950026963093",
@@ -3399,7 +3531,7 @@
    "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18123950026963093",
@@ -3411,7 +3543,7 @@
    "valor": 22
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18123950026963093",
@@ -3423,7 +3555,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18123950026963093",
@@ -3435,7 +3567,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18123950026963093",
@@ -3447,7 +3579,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17917391430555171",
@@ -3459,7 +3591,7 @@
    "valor": 7
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17917391430555171",
@@ -3471,7 +3603,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17917391430555171",
@@ -3483,7 +3615,7 @@
    "valor": 310
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17917391430555171",
@@ -3495,7 +3627,7 @@
    "valor": 356
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17917391430555171",
@@ -3507,7 +3639,7 @@
    "valor": 5
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17917391430555171",
@@ -3519,7 +3651,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "17917391430555171",
@@ -3531,7 +3663,7 @@
    "valor": 14
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18157088056543577",
@@ -3543,7 +3675,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18157088056543577",
@@ -3555,7 +3687,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18157088056543577",
@@ -3567,7 +3699,7 @@
    "valor": 24
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18157088056543577",
@@ -3579,7 +3711,7 @@
    "valor": 76
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18157088056543577",
@@ -3591,7 +3723,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18157088056543577",
@@ -3603,7 +3735,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18157088056543577",
@@ -3615,7 +3747,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18127107451897382",
@@ -3627,7 +3759,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18127107451897382",
@@ -3639,7 +3771,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18127107451897382",
@@ -3651,7 +3783,7 @@
    "valor": 19
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18127107451897382",
@@ -3663,7 +3795,7 @@
    "valor": 34
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18127107451897382",
@@ -3675,7 +3807,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18127107451897382",
@@ -3687,7 +3819,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18127107451897382",
@@ -3699,7 +3831,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18473626423189060",
@@ -3711,7 +3843,7 @@
    "valor": 23
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18473626423189060",
@@ -3723,7 +3855,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18473626423189060",
@@ -3735,7 +3867,7 @@
    "valor": 1867
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18473626423189060",
@@ -3747,7 +3879,7 @@
    "valor": 2146
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18473626423189060",
@@ -3759,7 +3891,7 @@
    "valor": 5
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18473626423189060",
@@ -3771,7 +3903,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18473626423189060",
@@ -3783,7 +3915,7 @@
    "valor": 30
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18376366381242123",
@@ -3795,7 +3927,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18376366381242123",
@@ -3807,7 +3939,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18376366381242123",
@@ -3819,7 +3951,7 @@
    "valor": 15
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18376366381242123",
@@ -3831,7 +3963,7 @@
    "valor": 35
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18376366381242123",
@@ -3843,7 +3975,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18376366381242123",
@@ -3855,7 +3987,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "carrusel",
    "id": "18376366381242123",
@@ -3867,7 +3999,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18092704829269775",
@@ -3879,7 +4011,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18092704829269775",
@@ -3891,7 +4023,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18092704829269775",
@@ -3903,7 +4035,7 @@
    "valor": 19
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18092704829269775",
@@ -3915,7 +4047,7 @@
    "valor": 28
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18092704829269775",
@@ -3927,7 +4059,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18092704829269775",
@@ -3939,7 +4071,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18092704829269775",
@@ -3951,7 +4083,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18094668767236234",
@@ -3963,7 +4095,7 @@
    "valor": 4
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18094668767236234",
@@ -3975,7 +4107,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18094668767236234",
@@ -3987,7 +4119,7 @@
    "valor": 226
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18094668767236234",
@@ -3999,7 +4131,7 @@
    "valor": 251
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18094668767236234",
@@ -4011,7 +4143,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18094668767236234",
@@ -4023,7 +4155,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "reel",
    "id": "18094668767236234",
@@ -4035,7 +4167,7 @@
    "valor": 4
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18103615619416206",
@@ -4047,7 +4179,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18103615619416206",
@@ -4059,7 +4191,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18103615619416206",
@@ -4071,7 +4203,7 @@
    "valor": 16
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18103615619416206",
@@ -4083,7 +4215,7 @@
    "valor": 21
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18103615619416206",
@@ -4095,7 +4227,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18103615619416206",
@@ -4107,7 +4239,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "instagram",
    "tipo": "post",
    "id": "18103615619416206",
@@ -4120,174 +4252,6 @@
   },
   {
    "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18033531368915597",
-   "publicado": "2026-11-24 06:58",
-   "destinos": "Aruba",
-   "titulo": "Aruba",
-   "enlace": "https://www.instagram.com/p/DgHXbNzHGwo/",
-   "metrica": "me_gusta",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18033531368915597",
-   "publicado": "2026-11-24 06:58",
-   "destinos": "Aruba",
-   "titulo": "Aruba",
-   "enlace": "https://www.instagram.com/p/DgHXbNzHGwo/",
-   "metrica": "comentarios",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18033531368915597",
-   "publicado": "2026-11-24 06:58",
-   "destinos": "Aruba",
-   "titulo": "Aruba",
-   "enlace": "https://www.instagram.com/p/DgHXbNzHGwo/",
-   "metrica": "alcance",
-   "valor": 20
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18033531368915597",
-   "publicado": "2026-11-24 06:58",
-   "destinos": "Aruba",
-   "titulo": "Aruba",
-   "enlace": "https://www.instagram.com/p/DgHXbNzHGwo/",
-   "metrica": "vistas",
-   "valor": 35
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18033531368915597",
-   "publicado": "2026-11-24 06:58",
-   "destinos": "Aruba",
-   "titulo": "Aruba",
-   "enlace": "https://www.instagram.com/p/DgHXbNzHGwo/",
-   "metrica": "guardados",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18033531368915597",
-   "publicado": "2026-11-24 06:58",
-   "destinos": "Aruba",
-   "titulo": "Aruba",
-   "enlace": "https://www.instagram.com/p/DgHXbNzHGwo/",
-   "metrica": "compartidos",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18033531368915597",
-   "publicado": "2026-11-24 06:58",
-   "destinos": "Aruba",
-   "titulo": "Aruba",
-   "enlace": "https://www.instagram.com/p/DgHXbNzHGwo/",
-   "metrica": "interacciones",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18038807099909410",
-   "publicado": "2026-11-24 00:48",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/DgGtBM8qMIJ/",
-   "metrica": "me_gusta",
-   "valor": 41
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18038807099909410",
-   "publicado": "2026-11-24 00:48",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/DgGtBM8qMIJ/",
-   "metrica": "comentarios",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18038807099909410",
-   "publicado": "2026-11-24 00:48",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/DgGtBM8qMIJ/",
-   "metrica": "alcance",
-   "valor": 1964
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18038807099909410",
-   "publicado": "2026-11-24 00:48",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/DgGtBM8qMIJ/",
-   "metrica": "vistas",
-   "valor": 2209
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18038807099909410",
-   "publicado": "2026-11-24 00:48",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/DgGtBM8qMIJ/",
-   "metrica": "guardados",
-   "valor": 8
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18038807099909410",
-   "publicado": "2026-11-24 00:48",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/DgGtBM8qMIJ/",
-   "metrica": "compartidos",
-   "valor": 4
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18038807099909410",
-   "publicado": "2026-11-24 00:48",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/DgGtBM8qMIJ/",
-   "metrica": "interacciones",
-   "valor": 54
-  },
-  {
-   "fecha": "2026-12-13",
    "canal": "instagram",
    "tipo": "cuenta",
    "id": "17841432973721368",
@@ -4296,10 +4260,10 @@
    "titulo": "",
    "enlace": "",
    "metrica": "alcance_dia",
-   "valor": 1193
+   "valor": 296
   },
   {
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-14",
    "canal": "instagram",
    "tipo": "cuenta",
    "id": "17841432973721368",
@@ -4308,10 +4272,10 @@
    "titulo": "",
    "enlace": "",
    "metrica": "visitas_perfil",
-   "valor": 1
+   "valor": 2
   },
   {
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-14",
    "canal": "instagram",
    "tipo": "cuenta",
    "id": "17841432973721368",
@@ -4323,7 +4287,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-14",
    "canal": "instagram",
    "tipo": "cuenta",
    "id": "17841432973721368",
@@ -4332,10 +4296,10 @@
    "titulo": "",
    "enlace": "",
    "metrica": "cuentas_interactuaron",
-   "valor": 17
+   "valor": 10
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "cuenta",
    "id": "UCUaIRv98Akt5tvHvsmPd1kQ",
@@ -4347,7 +4311,7 @@
    "valor": 16
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "cuenta",
    "id": "UCUaIRv98Akt5tvHvsmPd1kQ",
@@ -4356,10 +4320,10 @@
    "titulo": "",
    "enlace": "",
    "metrica": "vistas_total",
-   "valor": 13186
+   "valor": 13306
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "cuenta",
    "id": "UCUaIRv98Akt5tvHvsmPd1kQ",
@@ -4371,7 +4335,7 @@
    "valor": 34
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "1qCuWhtXn7w",
@@ -4380,10 +4344,10 @@
    "titulo": "¿Adivinas el destino? 🤔 3 pistas",
    "enlace": "https://youtube.com/shorts/1qCuWhtXn7w",
    "metrica": "vistas",
-   "valor": 46
+   "valor": 55
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "1qCuWhtXn7w",
@@ -4395,7 +4359,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "1qCuWhtXn7w",
@@ -4407,7 +4371,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "5eJq7SRMNrQ",
@@ -4416,10 +4380,10 @@
    "titulo": "Datos curiosos de Miami 📍",
    "enlace": "https://youtube.com/shorts/5eJq7SRMNrQ",
    "metrica": "vistas",
-   "valor": 63
+   "valor": 128
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "5eJq7SRMNrQ",
@@ -4431,7 +4395,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "5eJq7SRMNrQ",
@@ -4443,7 +4407,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "5b9xTOBqsf4",
@@ -4455,7 +4419,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "5b9xTOBqsf4",
@@ -4467,7 +4431,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "5b9xTOBqsf4",
@@ -4479,7 +4443,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "_DC8Lkrw_n0",
@@ -4491,7 +4455,7 @@
    "valor": 1036
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "_DC8Lkrw_n0",
@@ -4503,7 +4467,7 @@
    "valor": 9
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "_DC8Lkrw_n0",
@@ -4515,7 +4479,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "eOl8-_hIB_I",
@@ -4527,7 +4491,7 @@
    "valor": 18
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "eOl8-_hIB_I",
@@ -4539,7 +4503,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "eOl8-_hIB_I",
@@ -4551,7 +4515,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "DyHIeNXnGHE",
@@ -4563,7 +4527,7 @@
    "valor": 266
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "DyHIeNXnGHE",
@@ -4575,7 +4539,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "DyHIeNXnGHE",
@@ -4587,7 +4551,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "vZCKGWItNrY",
@@ -4599,7 +4563,7 @@
    "valor": 876
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "vZCKGWItNrY",
@@ -4611,7 +4575,7 @@
    "valor": 10
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "vZCKGWItNrY",
@@ -4623,7 +4587,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "OyWT8vRaLXA",
@@ -4635,7 +4599,7 @@
    "valor": 10
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "OyWT8vRaLXA",
@@ -4647,7 +4611,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "OyWT8vRaLXA",
@@ -4659,7 +4623,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "roVyzejJDs4",
@@ -4671,7 +4635,7 @@
    "valor": 403
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "roVyzejJDs4",
@@ -4683,7 +4647,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "roVyzejJDs4",
@@ -4695,7 +4659,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "a1buXWCnT0A",
@@ -4707,7 +4671,7 @@
    "valor": 1187
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "a1buXWCnT0A",
@@ -4719,7 +4683,7 @@
    "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "a1buXWCnT0A",
@@ -4731,7 +4695,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "0ME_OiuFuUw",
@@ -4743,7 +4707,7 @@
    "valor": 62
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "0ME_OiuFuUw",
@@ -4755,7 +4719,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "0ME_OiuFuUw",
@@ -4767,7 +4731,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "iL8EH1kcVQc",
@@ -4779,7 +4743,7 @@
    "valor": 501
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "iL8EH1kcVQc",
@@ -4791,7 +4755,7 @@
    "valor": 6
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "iL8EH1kcVQc",
@@ -4803,7 +4767,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "kZ2OAXLRfes",
@@ -4815,7 +4779,7 @@
    "valor": 75
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "kZ2OAXLRfes",
@@ -4827,7 +4791,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "kZ2OAXLRfes",
@@ -4839,7 +4803,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "R-1cB_t4uhY",
@@ -4851,7 +4815,7 @@
    "valor": 31
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "R-1cB_t4uhY",
@@ -4863,7 +4827,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "R-1cB_t4uhY",
@@ -4875,7 +4839,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "GH0UWGDoX_4",
@@ -4887,7 +4851,7 @@
    "valor": 102
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "GH0UWGDoX_4",
@@ -4899,7 +4863,7 @@
    "valor": 3
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "GH0UWGDoX_4",
@@ -4911,7 +4875,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "5HDXlfagAMk",
@@ -4920,10 +4884,10 @@
    "titulo": "Datos curiosos de Guayaquil 📍",
    "enlace": "https://youtube.com/shorts/5HDXlfagAMk",
    "metrica": "vistas",
-   "valor": 1148
+   "valor": 1149
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "5HDXlfagAMk",
@@ -4935,7 +4899,7 @@
    "valor": 16
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "5HDXlfagAMk",
@@ -4947,7 +4911,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "ZWjMu9NrBtk",
@@ -4959,7 +4923,7 @@
    "valor": 13
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "ZWjMu9NrBtk",
@@ -4971,7 +4935,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "ZWjMu9NrBtk",
@@ -4983,7 +4947,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "2wHRtu4-jq4",
@@ -4995,7 +4959,7 @@
    "valor": 19
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "2wHRtu4-jq4",
@@ -5007,7 +4971,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "2wHRtu4-jq4",
@@ -5019,7 +4983,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "9fvfjxyy67c",
@@ -5031,7 +4995,7 @@
    "valor": 97
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "9fvfjxyy67c",
@@ -5043,7 +5007,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "9fvfjxyy67c",
@@ -5055,7 +5019,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "18eR38QuoIA",
@@ -5067,7 +5031,7 @@
    "valor": 785
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "18eR38QuoIA",
@@ -5079,7 +5043,7 @@
    "valor": 11
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "18eR38QuoIA",
@@ -5091,7 +5055,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "WIXmzNbXiAQ",
@@ -5103,7 +5067,7 @@
    "valor": 1252
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "WIXmzNbXiAQ",
@@ -5115,7 +5079,7 @@
    "valor": 9
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "WIXmzNbXiAQ",
@@ -5127,7 +5091,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "pWzrckN_zfg",
@@ -5139,7 +5103,7 @@
    "valor": 173
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "pWzrckN_zfg",
@@ -5151,7 +5115,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "pWzrckN_zfg",
@@ -5163,7 +5127,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "bPijZLHmRaE",
@@ -5175,7 +5139,7 @@
    "valor": 883
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "bPijZLHmRaE",
@@ -5187,7 +5151,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "bPijZLHmRaE",
@@ -5199,7 +5163,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "XERv8UOrvMI",
@@ -5211,7 +5175,7 @@
    "valor": 714
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "XERv8UOrvMI",
@@ -5223,7 +5187,7 @@
    "valor": 8
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "XERv8UOrvMI",
@@ -5235,7 +5199,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "Ywk3F_gLIX0",
@@ -5247,7 +5211,7 @@
    "valor": 257
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "Ywk3F_gLIX0",
@@ -5259,7 +5223,7 @@
    "valor": 3
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "Ywk3F_gLIX0",
@@ -5271,7 +5235,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "h5Uo9KolwPg",
@@ -5283,7 +5247,7 @@
    "valor": 52
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "h5Uo9KolwPg",
@@ -5295,7 +5259,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "h5Uo9KolwPg",
@@ -5307,7 +5271,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "XoFfu_QEVfg",
@@ -5319,7 +5283,7 @@
    "valor": 340
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "XoFfu_QEVfg",
@@ -5331,7 +5295,7 @@
    "valor": 3
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "XoFfu_QEVfg",
@@ -5343,7 +5307,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "8XPibnlfRRQ",
@@ -5355,7 +5319,7 @@
    "valor": 253
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "8XPibnlfRRQ",
@@ -5367,7 +5331,7 @@
    "valor": 4
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "8XPibnlfRRQ",
@@ -5379,7 +5343,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "1QuyT4Agjok",
@@ -5391,7 +5355,7 @@
    "valor": 173
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "1QuyT4Agjok",
@@ -5403,7 +5367,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "1QuyT4Agjok",
@@ -5415,7 +5379,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "Y5kyHpjkS3A",
@@ -5427,7 +5391,7 @@
    "valor": 267
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "Y5kyHpjkS3A",
@@ -5439,7 +5403,7 @@
    "valor": 2
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "Y5kyHpjkS3A",
@@ -5451,7 +5415,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "M0Uh-QdE8rU",
@@ -5463,7 +5427,7 @@
    "valor": 118
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "M0Uh-QdE8rU",
@@ -5475,7 +5439,7 @@
    "valor": 3
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "M0Uh-QdE8rU",
@@ -5487,7 +5451,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "X5I6CktS3ZE",
@@ -5499,7 +5463,7 @@
    "valor": 1003
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "X5I6CktS3ZE",
@@ -5511,7 +5475,7 @@
    "valor": 13
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "X5I6CktS3ZE",
@@ -5523,7 +5487,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "phxH2z4O7aA",
@@ -5535,7 +5499,7 @@
    "valor": 589
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "phxH2z4O7aA",
@@ -5547,7 +5511,7 @@
    "valor": 8
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "phxH2z4O7aA",
@@ -5559,7 +5523,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "GBVrnwM7A4E",
@@ -5571,7 +5535,7 @@
    "valor": 484
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "GBVrnwM7A4E",
@@ -5583,7 +5547,7 @@
    "valor": 3
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "youtube",
    "tipo": "short",
    "id": "GBVrnwM7A4E",
@@ -5595,7 +5559,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "cuenta",
    "id": "2116232271464218624",
@@ -5607,7 +5571,7 @@
    "valor": 1
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "cuenta",
    "id": "2116232271464218624",
@@ -5616,10 +5580,130 @@
    "titulo": "",
    "enlace": "",
    "metrica": "posts",
-   "valor": 110
+   "valor": 112
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "reel",
+   "id": "2132790262120521820",
+   "publicado": "2026-12-15 05:49",
+   "destinos": "Punta Cana",
+   "titulo": "Reel: 9 días en Punta Cana",
+   "enlace": "https://x.com/viajespillados/status/2132790262120521820",
+   "metrica": "vistas",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "reel",
+   "id": "2132790262120521820",
+   "publicado": "2026-12-15 05:49",
+   "destinos": "Punta Cana",
+   "titulo": "Reel: 9 días en Punta Cana",
+   "enlace": "https://x.com/viajespillados/status/2132790262120521820",
+   "metrica": "me_gusta",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "reel",
+   "id": "2132790262120521820",
+   "publicado": "2026-12-15 05:49",
+   "destinos": "Punta Cana",
+   "titulo": "Reel: 9 días en Punta Cana",
+   "enlace": "https://x.com/viajespillados/status/2132790262120521820",
+   "metrica": "reposts",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "reel",
+   "id": "2132790262120521820",
+   "publicado": "2026-12-15 05:49",
+   "destinos": "Punta Cana",
+   "titulo": "Reel: 9 días en Punta Cana",
+   "enlace": "https://x.com/viajespillados/status/2132790262120521820",
+   "metrica": "respuestas",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "reel",
+   "id": "2132790262120521820",
+   "publicado": "2026-12-15 05:49",
+   "destinos": "Punta Cana",
+   "titulo": "Reel: 9 días en Punta Cana",
+   "enlace": "https://x.com/viajespillados/status/2132790262120521820",
+   "metrica": "guardados",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2132777840886128670",
+   "publicado": "2026-12-15 05:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "Ofertas: La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://x.com/viajespillados/status/2132777840886128670",
+   "metrica": "vistas",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2132777840886128670",
+   "publicado": "2026-12-15 05:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "Ofertas: La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://x.com/viajespillados/status/2132777840886128670",
+   "metrica": "me_gusta",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2132777840886128670",
+   "publicado": "2026-12-15 05:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "Ofertas: La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://x.com/viajespillados/status/2132777840886128670",
+   "metrica": "reposts",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2132777840886128670",
+   "publicado": "2026-12-15 05:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "Ofertas: La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://x.com/viajespillados/status/2132777840886128670",
+   "metrica": "respuestas",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2132777840886128670",
+   "publicado": "2026-12-15 05:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "Ofertas: La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://x.com/viajespillados/status/2132777840886128670",
+   "metrica": "guardados",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2132361758056579386",
@@ -5628,10 +5712,10 @@
    "titulo": "Reel: santiago-de-chile-2027-01-28",
    "enlace": "https://x.com/viajespillados/status/2132361758056579386",
    "metrica": "vistas",
-   "valor": 6
+   "valor": 9
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2132361758056579386",
@@ -5643,7 +5727,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2132361758056579386",
@@ -5655,7 +5739,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2132361758056579386",
@@ -5667,7 +5751,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2132361758056579386",
@@ -5679,7 +5763,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "carrusel",
    "id": "2132320210426409269",
@@ -5691,7 +5775,7 @@
    "valor": 3
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "carrusel",
    "id": "2132320210426409269",
@@ -5703,7 +5787,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "carrusel",
    "id": "2132320210426409269",
@@ -5715,7 +5799,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "carrusel",
    "id": "2132320210426409269",
@@ -5727,7 +5811,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "carrusel",
    "id": "2132320210426409269",
@@ -5739,7 +5823,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2131980701931352486",
@@ -5751,7 +5835,7 @@
    "valor": 14
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2131980701931352486",
@@ -5763,7 +5847,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2131980701931352486",
@@ -5775,7 +5859,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2131980701931352486",
@@ -5787,7 +5871,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2131980701931352486",
@@ -5799,7 +5883,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "carrusel",
    "id": "2131726161063608823",
@@ -5811,7 +5895,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "carrusel",
    "id": "2131726161063608823",
@@ -5823,7 +5907,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "carrusel",
    "id": "2131726161063608823",
@@ -5835,7 +5919,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "carrusel",
    "id": "2131726161063608823",
@@ -5847,7 +5931,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "carrusel",
    "id": "2131726161063608823",
@@ -5859,7 +5943,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
    "id": "2131638504199168006",
@@ -5867,179 +5951,59 @@
    "destinos": "París",
    "titulo": "Reel: 8 días en París",
    "enlace": "https://x.com/viajespillados/status/2131638504199168006",
-   "metrica": "vistas",
-   "valor": 6
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "x",
-   "tipo": "reel",
-   "id": "2131638504199168006",
-   "publicado": "2026-12-12 01:33",
-   "destinos": "París",
-   "titulo": "Reel: 8 días en París",
-   "enlace": "https://x.com/viajespillados/status/2131638504199168006",
-   "metrica": "me_gusta",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "x",
-   "tipo": "reel",
-   "id": "2131638504199168006",
-   "publicado": "2026-12-12 01:33",
-   "destinos": "París",
-   "titulo": "Reel: 8 días en París",
-   "enlace": "https://x.com/viajespillados/status/2131638504199168006",
-   "metrica": "reposts",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "x",
-   "tipo": "reel",
-   "id": "2131638504199168006",
-   "publicado": "2026-12-12 01:33",
-   "destinos": "París",
-   "titulo": "Reel: 8 días en París",
-   "enlace": "https://x.com/viajespillados/status/2131638504199168006",
-   "metrica": "respuestas",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "x",
-   "tipo": "reel",
-   "id": "2131638504199168006",
-   "publicado": "2026-12-12 01:33",
-   "destinos": "París",
-   "titulo": "Reel: 8 días en París",
-   "enlace": "https://x.com/viajespillados/status/2131638504199168006",
-   "metrica": "guardados",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "x",
-   "tipo": "carrusel",
-   "id": "2131359706686071232",
-   "publicado": "2026-12-11 07:05",
-   "destinos": "San Andrés, San Andrés, Montego Bay",
-   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
-   "enlace": "https://x.com/viajespillados/status/2131359706686071232",
-   "metrica": "vistas",
-   "valor": 7
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "x",
-   "tipo": "carrusel",
-   "id": "2131359706686071232",
-   "publicado": "2026-12-11 07:05",
-   "destinos": "San Andrés, San Andrés, Montego Bay",
-   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
-   "enlace": "https://x.com/viajespillados/status/2131359706686071232",
-   "metrica": "me_gusta",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "x",
-   "tipo": "carrusel",
-   "id": "2131359706686071232",
-   "publicado": "2026-12-11 07:05",
-   "destinos": "San Andrés, San Andrés, Montego Bay",
-   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
-   "enlace": "https://x.com/viajespillados/status/2131359706686071232",
-   "metrica": "reposts",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "x",
-   "tipo": "carrusel",
-   "id": "2131359706686071232",
-   "publicado": "2026-12-11 07:05",
-   "destinos": "San Andrés, San Andrés, Montego Bay",
-   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
-   "enlace": "https://x.com/viajespillados/status/2131359706686071232",
-   "metrica": "respuestas",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "x",
-   "tipo": "carrusel",
-   "id": "2131359706686071232",
-   "publicado": "2026-12-11 07:05",
-   "destinos": "San Andrés, San Andrés, Montego Bay",
-   "titulo": "Ofertas: San Andrés, San Andrés, Montego Bay",
-   "enlace": "https://x.com/viajespillados/status/2131359706686071232",
-   "metrica": "guardados",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "x",
-   "tipo": "reel",
-   "id": "2131276753410699321",
-   "publicado": "2026-12-11 01:35",
-   "destinos": "Reel: nueva-york-2027-06-13",
-   "titulo": "Reel: nueva-york-2027-06-13",
-   "enlace": "https://x.com/viajespillados/status/2131276753410699321",
    "metrica": "vistas",
    "valor": 6
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
-   "id": "2131276753410699321",
-   "publicado": "2026-12-11 01:35",
-   "destinos": "Reel: nueva-york-2027-06-13",
-   "titulo": "Reel: nueva-york-2027-06-13",
-   "enlace": "https://x.com/viajespillados/status/2131276753410699321",
+   "id": "2131638504199168006",
+   "publicado": "2026-12-12 01:33",
+   "destinos": "París",
+   "titulo": "Reel: 8 días en París",
+   "enlace": "https://x.com/viajespillados/status/2131638504199168006",
    "metrica": "me_gusta",
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
-   "id": "2131276753410699321",
-   "publicado": "2026-12-11 01:35",
-   "destinos": "Reel: nueva-york-2027-06-13",
-   "titulo": "Reel: nueva-york-2027-06-13",
-   "enlace": "https://x.com/viajespillados/status/2131276753410699321",
+   "id": "2131638504199168006",
+   "publicado": "2026-12-12 01:33",
+   "destinos": "París",
+   "titulo": "Reel: 8 días en París",
+   "enlace": "https://x.com/viajespillados/status/2131638504199168006",
    "metrica": "reposts",
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
-   "id": "2131276753410699321",
-   "publicado": "2026-12-11 01:35",
-   "destinos": "Reel: nueva-york-2027-06-13",
-   "titulo": "Reel: nueva-york-2027-06-13",
-   "enlace": "https://x.com/viajespillados/status/2131276753410699321",
+   "id": "2131638504199168006",
+   "publicado": "2026-12-12 01:33",
+   "destinos": "París",
+   "titulo": "Reel: 8 días en París",
+   "enlace": "https://x.com/viajespillados/status/2131638504199168006",
    "metrica": "respuestas",
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "x",
    "tipo": "reel",
-   "id": "2131276753410699321",
-   "publicado": "2026-12-11 01:35",
-   "destinos": "Reel: nueva-york-2027-06-13",
-   "titulo": "Reel: nueva-york-2027-06-13",
-   "enlace": "https://x.com/viajespillados/status/2131276753410699321",
+   "id": "2131638504199168006",
+   "publicado": "2026-12-12 01:33",
+   "destinos": "París",
+   "titulo": "Reel: 8 días en París",
+   "enlace": "https://x.com/viajespillados/status/2131638504199168006",
    "metrica": "guardados",
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "cuenta",
    "id": "1480839581771583",
@@ -6051,7 +6015,31 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
+   "canal": "facebook",
+   "tipo": "reel",
+   "id": "1463949632610144",
+   "publicado": "2026-12-15 05:50",
+   "destinos": "Punta Cana",
+   "titulo": "Reel: 9 días en Punta Cana",
+   "enlace": "https://www.facebook.com/1480839581771583/videos/1463949632610144",
+   "metrica": "vistas",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "facebook",
+   "tipo": "carrusel",
+   "id": "1480839581771583_122118749319529435",
+   "publicado": "2026-12-15 05:00",
+   "destinos": "La Habana, San Andrés, Bucaramanga",
+   "titulo": "Ofertas: La Habana, San Andrés, Bucaramanga",
+   "enlace": "https://www.facebook.com/1480839581771583_122118749319529435",
+   "metrica": "vistas",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1891941698629614",
@@ -6063,7 +6051,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122118451467529435",
@@ -6075,7 +6063,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "2365236030898735",
@@ -6087,7 +6075,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122118160473529435",
@@ -6099,7 +6087,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1537373951787173",
@@ -6111,7 +6099,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122117941761529435",
@@ -6123,7 +6111,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1081087128321692",
@@ -6135,7 +6123,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1897684348040129",
@@ -6147,7 +6135,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1182870784421733",
@@ -6159,7 +6147,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122117615541529435",
@@ -6171,7 +6159,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122117373297529435",
@@ -6183,7 +6171,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122117180169529435",
@@ -6195,7 +6183,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1196227039407931",
@@ -6207,7 +6195,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1885303259322593",
@@ -6219,7 +6207,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122117132577529435",
@@ -6231,7 +6219,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1236997925952440",
@@ -6243,7 +6231,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122116618587529435",
@@ -6255,7 +6243,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1089035020816866",
@@ -6267,7 +6255,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122116570923529435",
@@ -6279,7 +6267,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122116408983529435",
@@ -6291,7 +6279,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "2053260572006196",
@@ -6303,7 +6291,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122116346631529435",
@@ -6315,7 +6303,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122116110147529435",
@@ -6327,7 +6315,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1159944116432821",
@@ -6339,7 +6327,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122116043289529435",
@@ -6351,7 +6339,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122115830361529435",
@@ -6363,7 +6351,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "reel",
    "id": "1143903284951218",
@@ -6375,7 +6363,7 @@
    "valor": 0
   },
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-15",
    "canal": "facebook",
    "tipo": "carrusel",
    "id": "1480839581771583_122115738669529435",
@@ -6383,30 +6371,6 @@
    "destinos": "Puerto Plata, Brisbane",
    "titulo": "Ofertas: Puerto Plata, Brisbane",
    "enlace": "https://www.facebook.com/1480839581771583_122115738669529435",
-   "metrica": "vistas",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "facebook",
-   "tipo": "carrusel",
-   "id": "1480839581771583_122115500079529435",
-   "publicado": "2026-12-01 06:46",
-   "destinos": "Hong Kong",
-   "titulo": "Ofertas: Hong Kong",
-   "enlace": "https://www.facebook.com/1480839581771583_122115500079529435",
-   "metrica": "vistas",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-14",
-   "canal": "facebook",
-   "tipo": "reel",
-   "id": "971115089202059",
-   "publicado": "2026-12-01 00:07",
-   "destinos": "Reel: Datos de El Cairo",
-   "titulo": "Reel: Datos de El Cairo",
-   "enlace": "https://www.facebook.com/1480839581771583/videos/971115089202059",
    "metrica": "vistas",
    "valor": 0
   }
