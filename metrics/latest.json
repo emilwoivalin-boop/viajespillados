@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15 07:02",
+ "generado": "2026-12-15 20:34",
  "errores": {},
  "filas": [
   {
@@ -36,7 +36,7 @@
    "titulo": "",
    "enlace": "",
    "metrica": "seguidores",
-   "valor": 531
+   "valor": 534
   },
   {
    "fecha": "2026-12-15",
@@ -48,7 +48,91 @@
    "titulo": "",
    "enlace": "",
    "metrica": "publicaciones",
-   "valor": 109
+   "valor": 111
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18082515755423937",
+   "publicado": "2026-12-15 16:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Tokio, Seúl",
+   "enlace": "https://www.instagram.com/p/Dg-fZEZlqan/",
+   "metrica": "me_gusta",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18082515755423937",
+   "publicado": "2026-12-15 16:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Tokio, Seúl",
+   "enlace": "https://www.instagram.com/p/Dg-fZEZlqan/",
+   "metrica": "comentarios",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18082515755423937",
+   "publicado": "2026-12-15 16:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Tokio, Seúl",
+   "enlace": "https://www.instagram.com/p/Dg-fZEZlqan/",
+   "metrica": "alcance",
+   "valor": 6
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18082515755423937",
+   "publicado": "2026-12-15 16:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Tokio, Seúl",
+   "enlace": "https://www.instagram.com/p/Dg-fZEZlqan/",
+   "metrica": "vistas",
+   "valor": 25
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18082515755423937",
+   "publicado": "2026-12-15 16:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Tokio, Seúl",
+   "enlace": "https://www.instagram.com/p/Dg-fZEZlqan/",
+   "metrica": "guardados",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18082515755423937",
+   "publicado": "2026-12-15 16:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Tokio, Seúl",
+   "enlace": "https://www.instagram.com/p/Dg-fZEZlqan/",
+   "metrica": "compartidos",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "instagram",
+   "tipo": "carrusel",
+   "id": "18082515755423937",
+   "publicado": "2026-12-15 16:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Tokio, Seúl",
+   "enlace": "https://www.instagram.com/p/Dg-fZEZlqan/",
+   "metrica": "interacciones",
+   "valor": 0
   },
   {
    "fecha": "2026-12-15",
@@ -60,7 +144,7 @@
    "titulo": "Punta Cana",
    "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
    "metrica": "me_gusta",
-   "valor": 2
+   "valor": 5
   },
   {
    "fecha": "2026-12-15",
@@ -84,7 +168,7 @@
    "titulo": "Punta Cana",
    "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
    "metrica": "alcance",
-   "valor": 84
+   "valor": 283
   },
   {
    "fecha": "2026-12-15",
@@ -96,7 +180,7 @@
    "titulo": "Punta Cana",
    "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
    "metrica": "vistas",
-   "valor": 124
+   "valor": 328
   },
   {
    "fecha": "2026-12-15",
@@ -132,7 +216,7 @@
    "titulo": "Punta Cana",
    "enlace": "https://www.instagram.com/reel/Dg92cZnAbrY/",
    "metrica": "interacciones",
-   "valor": 2
+   "valor": 5
   },
   {
    "fecha": "2026-12-15",
@@ -144,7 +228,7 @@
    "titulo": "La Habana, San Andrés, Bucaramanga",
    "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
    "metrica": "me_gusta",
-   "valor": 0
+   "valor": 1
   },
   {
    "fecha": "2026-12-15",
@@ -168,7 +252,7 @@
    "titulo": "La Habana, San Andrés, Bucaramanga",
    "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
    "metrica": "alcance",
-   "valor": 2
+   "valor": 7
   },
   {
    "fecha": "2026-12-15",
@@ -180,7 +264,7 @@
    "titulo": "La Habana, San Andrés, Bucaramanga",
    "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
    "metrica": "vistas",
-   "valor": 2
+   "valor": 20
   },
   {
    "fecha": "2026-12-15",
@@ -216,7 +300,7 @@
    "titulo": "La Habana, San Andrés, Bucaramanga",
    "enlace": "https://www.instagram.com/p/Dg9w7AWFvhh/",
    "metrica": "interacciones",
-   "valor": 0
+   "valor": 1
   },
   {
    "fecha": "2026-12-15",
@@ -336,7 +420,7 @@
    "titulo": "Lisboa",
    "enlace": "https://www.instagram.com/p/Dg6g0NIlt7y/",
    "metrica": "alcance",
-   "valor": 11
+   "valor": 12
   },
   {
    "fecha": "2026-12-15",
@@ -348,7 +432,7 @@
    "titulo": "Lisboa",
    "enlace": "https://www.instagram.com/p/Dg6g0NIlt7y/",
    "metrica": "vistas",
-   "valor": 23
+   "valor": 29
   },
   {
    "fecha": "2026-12-15",
@@ -420,7 +504,7 @@
    "titulo": "Miami",
    "enlace": "https://www.instagram.com/reel/Dg4GXAWBrm1/",
    "metrica": "alcance",
-   "valor": 1562
+   "valor": 1565
   },
   {
    "fecha": "2026-12-15",
@@ -432,7 +516,7 @@
    "titulo": "Miami",
    "enlace": "https://www.instagram.com/reel/Dg4GXAWBrm1/",
    "metrica": "vistas",
-   "valor": 1722
+   "valor": 1724
   },
   {
    "fecha": "2026-12-15",
@@ -504,7 +588,7 @@
    "titulo": "La Habana",
    "enlace": "https://www.instagram.com/p/Dg2SrAHkdtd/",
    "metrica": "alcance",
-   "valor": 9
+   "valor": 10
   },
   {
    "fecha": "2026-12-15",
@@ -516,7 +600,7 @@
    "titulo": "La Habana",
    "enlace": "https://www.instagram.com/p/Dg2SrAHkdtd/",
    "metrica": "vistas",
-   "valor": 15
+   "valor": 17
   },
   {
    "fecha": "2026-12-15",
@@ -588,7 +672,7 @@
    "titulo": "París",
    "enlace": "https://www.instagram.com/reel/Dg1qtvTP-cW/",
    "metrica": "alcance",
-   "valor": 517
+   "valor": 520
   },
   {
    "fecha": "2026-12-15",
@@ -600,7 +684,7 @@
    "titulo": "París",
    "enlace": "https://www.instagram.com/reel/Dg1qtvTP-cW/",
    "metrica": "vistas",
-   "valor": 596
+   "valor": 597
   },
   {
    "fecha": "2026-12-15",
@@ -672,7 +756,7 @@
    "titulo": "San Andrés, San Andrés, Montego Bay",
    "enlace": "https://www.instagram.com/p/DgzsBwBm1em/",
    "metrica": "alcance",
-   "valor": 11
+   "valor": 12
   },
   {
    "fecha": "2026-12-15",
@@ -684,7 +768,7 @@
    "titulo": "San Andrés, San Andrés, Montego Bay",
    "enlace": "https://www.instagram.com/p/DgzsBwBm1em/",
    "metrica": "vistas",
-   "valor": 32
+   "valor": 42
   },
   {
    "fecha": "2026-12-15",
@@ -924,7 +1008,7 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "alcance",
-   "valor": 1730
+   "valor": 1735
   },
   {
    "fecha": "2026-12-15",
@@ -936,7 +1020,7 @@
    "titulo": "Curaçao",
    "enlace": "https://www.instagram.com/reel/DgwQbRVi8kM/",
    "metrica": "vistas",
-   "valor": 2003
+   "valor": 2010
   },
   {
    "fecha": "2026-12-15",
@@ -1008,7 +1092,7 @@
    "titulo": "Punta Cana",
    "enlace": "https://www.instagram.com/p/DgwHpQ2DVf3/",
    "metrica": "alcance",
-   "valor": 13
+   "valor": 14
   },
   {
    "fecha": "2026-12-15",
@@ -1020,7 +1104,7 @@
    "titulo": "Punta Cana",
    "enlace": "https://www.instagram.com/p/DgwHpQ2DVf3/",
    "metrica": "vistas",
-   "valor": 21
+   "valor": 23
   },
   {
    "fecha": "2026-12-15",
@@ -1092,7 +1176,7 @@
    "titulo": "Caracas",
    "enlace": "https://www.instagram.com/p/DgtL3f1o3d3/",
    "metrica": "alcance",
-   "valor": 11
+   "valor": 12
   },
   {
    "fecha": "2026-12-15",
@@ -1104,7 +1188,7 @@
    "titulo": "Caracas",
    "enlace": "https://www.instagram.com/p/DgtL3f1o3d3/",
    "metrica": "vistas",
-   "valor": 17
+   "valor": 22
   },
   {
    "fecha": "2026-12-15",
@@ -1176,7 +1260,7 @@
    "titulo": "Aruba",
    "enlace": "https://www.instagram.com/p/Dgri4feltdt/",
    "metrica": "alcance",
-   "valor": 13
+   "valor": 14
   },
   {
    "fecha": "2026-12-15",
@@ -1188,7 +1272,7 @@
    "titulo": "Aruba",
    "enlace": "https://www.instagram.com/p/Dgri4feltdt/",
    "metrica": "vistas",
-   "valor": 23
+   "valor": 25
   },
   {
    "fecha": "2026-12-15",
@@ -1428,7 +1512,7 @@
    "titulo": "San Andrés",
    "enlace": "https://www.instagram.com/p/Dgq27yfie23/",
    "metrica": "alcance",
-   "valor": 11
+   "valor": 12
   },
   {
    "fecha": "2026-12-15",
@@ -1440,7 +1524,7 @@
    "titulo": "San Andrés",
    "enlace": "https://www.instagram.com/p/Dgq27yfie23/",
    "metrica": "vistas",
-   "valor": 16
+   "valor": 18
   },
   {
    "fecha": "2026-12-15",
@@ -1596,7 +1680,7 @@
    "titulo": "La Paz, Roma",
    "enlace": "https://www.instagram.com/p/Dgl8CSckYiX/",
    "metrica": "alcance",
-   "valor": 9
+   "valor": 10
   },
   {
    "fecha": "2026-12-15",
@@ -1608,7 +1692,7 @@
    "titulo": "La Paz, Roma",
    "enlace": "https://www.instagram.com/p/Dgl8CSckYiX/",
    "metrica": "vistas",
-   "valor": 33
+   "valor": 36
   },
   {
    "fecha": "2026-12-15",
@@ -1764,7 +1848,7 @@
    "titulo": "San Andrés, La Habana",
    "enlace": "https://www.instagram.com/p/DglHoN2o3-Q/",
    "metrica": "alcance",
-   "valor": 11
+   "valor": 12
   },
   {
    "fecha": "2026-12-15",
@@ -1776,7 +1860,7 @@
    "titulo": "San Andrés, La Habana",
    "enlace": "https://www.instagram.com/p/DglHoN2o3-Q/",
    "metrica": "vistas",
-   "valor": 33
+   "valor": 36
   },
   {
    "fecha": "2026-12-15",
@@ -1848,7 +1932,7 @@
    "titulo": "Leticia",
    "enlace": "https://www.instagram.com/p/DgjZoj5FuH0/",
    "metrica": "alcance",
-   "valor": 16
+   "valor": 17
   },
   {
    "fecha": "2026-12-15",
@@ -1860,7 +1944,7 @@
    "titulo": "Leticia",
    "enlace": "https://www.instagram.com/p/DgjZoj5FuH0/",
    "metrica": "vistas",
-   "valor": 27
+   "valor": 28
   },
   {
    "fecha": "2026-12-15",
@@ -1932,7 +2016,7 @@
    "titulo": "Hong Kong",
    "enlace": "https://www.instagram.com/reel/DgirB0IhbFz/",
    "metrica": "alcance",
-   "valor": 2379
+   "valor": 2382
   },
   {
    "fecha": "2026-12-15",
@@ -1944,7 +2028,7 @@
    "titulo": "Hong Kong",
    "enlace": "https://www.instagram.com/reel/DgirB0IhbFz/",
    "metrica": "vistas",
-   "valor": 2799
+   "valor": 2802
   },
   {
    "fecha": "2026-12-15",
@@ -2016,7 +2100,7 @@
    "titulo": "Montego Bay, Malta",
    "enlace": "https://www.instagram.com/p/DgiljDnD69W/",
    "metrica": "alcance",
-   "valor": 16
+   "valor": 17
   },
   {
    "fecha": "2026-12-15",
@@ -2028,7 +2112,7 @@
    "titulo": "Montego Bay, Malta",
    "enlace": "https://www.instagram.com/p/DgiljDnD69W/",
    "metrica": "vistas",
-   "valor": 51
+   "valor": 53
   },
   {
    "fecha": "2026-12-15",
@@ -2100,7 +2184,7 @@
    "titulo": "París",
    "enlace": "https://www.instagram.com/p/DggKw1bj6Bc/",
    "metrica": "alcance",
-   "valor": 13
+   "valor": 14
   },
   {
    "fecha": "2026-12-15",
@@ -2112,7 +2196,7 @@
    "titulo": "París",
    "enlace": "https://www.instagram.com/p/DggKw1bj6Bc/",
    "metrica": "vistas",
-   "valor": 29
+   "valor": 30
   },
   {
    "fecha": "2026-12-15",
@@ -2268,7 +2352,7 @@
    "titulo": "Montego Bay, Tijuana",
    "enlace": "https://www.instagram.com/p/DgfZfjHG7hC/",
    "metrica": "alcance",
-   "valor": 11
+   "valor": 12
   },
   {
    "fecha": "2026-12-15",
@@ -2280,7 +2364,7 @@
    "titulo": "Montego Bay, Tijuana",
    "enlace": "https://www.instagram.com/p/DgfZfjHG7hC/",
    "metrica": "vistas",
-   "valor": 33
+   "valor": 41
   },
   {
    "fecha": "2026-12-15",
@@ -2352,7 +2436,7 @@
    "titulo": "Barcelona, Ámsterdam, Tijuana, Nueva York, Curaçao, Miami",
    "enlace": "https://www.instagram.com/p/DgdLJDeGu7p/",
    "metrica": "alcance",
-   "valor": 12
+   "valor": 13
   },
   {
    "fecha": "2026-12-15",
@@ -2364,7 +2448,7 @@
    "titulo": "Barcelona, Ámsterdam, Tijuana, Nueva York, Curaçao, Miami",
    "enlace": "https://www.instagram.com/p/DgdLJDeGu7p/",
    "metrica": "vistas",
-   "valor": 31
+   "valor": 36
   },
   {
    "fecha": "2026-12-15",
@@ -2436,7 +2520,7 @@
    "titulo": "Barcelona",
    "enlace": "https://www.instagram.com/reel/DgctGnyB_k9/",
    "metrica": "alcance",
-   "valor": 430
+   "valor": 431
   },
   {
    "fecha": "2026-12-15",
@@ -2448,7 +2532,7 @@
    "titulo": "Barcelona",
    "enlace": "https://www.instagram.com/reel/DgctGnyB_k9/",
    "metrica": "vistas",
-   "valor": 472
+   "valor": 473
   },
   {
    "fecha": "2026-12-15",
@@ -2520,7 +2604,7 @@
    "titulo": "Puerto Plata, Brisbane",
    "enlace": "https://www.instagram.com/p/DgcXF5cG9RZ/",
    "metrica": "alcance",
-   "valor": 12
+   "valor": 13
   },
   {
    "fecha": "2026-12-15",
@@ -2532,7 +2616,7 @@
    "titulo": "Puerto Plata, Brisbane",
    "enlace": "https://www.instagram.com/p/DgcXF5cG9RZ/",
    "metrica": "vistas",
-   "valor": 29
+   "valor": 31
   },
   {
    "fecha": "2026-12-15",
@@ -2604,7 +2688,7 @@
    "titulo": "Hong Kong",
    "enlace": "https://www.instagram.com/p/DgZ54BcG8-x/",
    "metrica": "alcance",
-   "valor": 12
+   "valor": 13
   },
   {
    "fecha": "2026-12-15",
@@ -2616,7 +2700,7 @@
    "titulo": "Hong Kong",
    "enlace": "https://www.instagram.com/p/DgZ54BcG8-x/",
    "metrica": "vistas",
-   "valor": 24
+   "valor": 26
   },
   {
    "fecha": "2026-12-15",
@@ -4167,90 +4251,6 @@
    "valor": 4
   },
   {
-   "fecha": "2026-12-15",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18103615619416206",
-   "publicado": "2026-11-24 22:17",
-   "destinos": "Montego Bay",
-   "titulo": "Montego Bay",
-   "enlace": "https://www.instagram.com/p/DgJAh1RI03L/",
-   "metrica": "me_gusta",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-15",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18103615619416206",
-   "publicado": "2026-11-24 22:17",
-   "destinos": "Montego Bay",
-   "titulo": "Montego Bay",
-   "enlace": "https://www.instagram.com/p/DgJAh1RI03L/",
-   "metrica": "comentarios",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-15",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18103615619416206",
-   "publicado": "2026-11-24 22:17",
-   "destinos": "Montego Bay",
-   "titulo": "Montego Bay",
-   "enlace": "https://www.instagram.com/p/DgJAh1RI03L/",
-   "metrica": "alcance",
-   "valor": 16
-  },
-  {
-   "fecha": "2026-12-15",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18103615619416206",
-   "publicado": "2026-11-24 22:17",
-   "destinos": "Montego Bay",
-   "titulo": "Montego Bay",
-   "enlace": "https://www.instagram.com/p/DgJAh1RI03L/",
-   "metrica": "vistas",
-   "valor": 21
-  },
-  {
-   "fecha": "2026-12-15",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18103615619416206",
-   "publicado": "2026-11-24 22:17",
-   "destinos": "Montego Bay",
-   "titulo": "Montego Bay",
-   "enlace": "https://www.instagram.com/p/DgJAh1RI03L/",
-   "metrica": "guardados",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-15",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18103615619416206",
-   "publicado": "2026-11-24 22:17",
-   "destinos": "Montego Bay",
-   "titulo": "Montego Bay",
-   "enlace": "https://www.instagram.com/p/DgJAh1RI03L/",
-   "metrica": "compartidos",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-15",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18103615619416206",
-   "publicado": "2026-11-24 22:17",
-   "destinos": "Montego Bay",
-   "titulo": "Montego Bay",
-   "enlace": "https://www.instagram.com/p/DgJAh1RI03L/",
-   "metrica": "interacciones",
-   "valor": 0
-  },
-  {
    "fecha": "2026-12-14",
    "canal": "instagram",
    "tipo": "cuenta",
@@ -4320,7 +4320,7 @@
    "titulo": "",
    "enlace": "",
    "metrica": "vistas_total",
-   "valor": 13306
+   "valor": 13372
   },
   {
    "fecha": "2026-12-15",
@@ -4332,7 +4332,43 @@
    "titulo": "",
    "enlace": "",
    "metrica": "videos",
-   "valor": 34
+   "valor": 35
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "youtube",
+   "tipo": "short",
+   "id": "VN-JEUHrcoA",
+   "publicado": "2026-12-15 12:37",
+   "destinos": "Punta Cana",
+   "titulo": "Qué hacer en Punta Cana ✈️",
+   "enlace": "https://youtube.com/shorts/VN-JEUHrcoA",
+   "metrica": "vistas",
+   "valor": 60
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "youtube",
+   "tipo": "short",
+   "id": "VN-JEUHrcoA",
+   "publicado": "2026-12-15 12:37",
+   "destinos": "Punta Cana",
+   "titulo": "Qué hacer en Punta Cana ✈️",
+   "enlace": "https://youtube.com/shorts/VN-JEUHrcoA",
+   "metrica": "me_gusta",
+   "valor": 1
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "youtube",
+   "tipo": "short",
+   "id": "VN-JEUHrcoA",
+   "publicado": "2026-12-15 12:37",
+   "destinos": "Punta Cana",
+   "titulo": "Qué hacer en Punta Cana ✈️",
+   "enlace": "https://youtube.com/shorts/VN-JEUHrcoA",
+   "metrica": "comentarios",
+   "valor": 0
   },
   {
    "fecha": "2026-12-15",
@@ -4344,7 +4380,7 @@
    "titulo": "¿Adivinas el destino? 🤔 3 pistas",
    "enlace": "https://youtube.com/shorts/1qCuWhtXn7w",
    "metrica": "vistas",
-   "valor": 55
+   "valor": 54
   },
   {
    "fecha": "2026-12-15",
@@ -4380,7 +4416,7 @@
    "titulo": "Datos curiosos de Miami 📍",
    "enlace": "https://youtube.com/shorts/5eJq7SRMNrQ",
    "metrica": "vistas",
-   "valor": 128
+   "valor": 134
   },
   {
    "fecha": "2026-12-15",
@@ -4452,7 +4488,7 @@
    "titulo": "Datos curiosos de Malta 📍",
    "enlace": "https://youtube.com/shorts/_DC8Lkrw_n0",
    "metrica": "vistas",
-   "valor": 1036
+   "valor": 1040
   },
   {
    "fecha": "2026-12-15",
@@ -4884,7 +4920,7 @@
    "titulo": "Datos curiosos de Guayaquil 📍",
    "enlace": "https://youtube.com/shorts/5HDXlfagAMk",
    "metrica": "vistas",
-   "valor": 1149
+   "valor": 1151
   },
   {
    "fecha": "2026-12-15",
@@ -5280,7 +5316,7 @@
    "titulo": "Qué hacer en Caracas, Venezuela ✈️",
    "enlace": "https://youtube.com/shorts/XoFfu_QEVfg",
    "metrica": "vistas",
-   "valor": 340
+   "valor": 342
   },
   {
    "fecha": "2026-12-15",
@@ -5496,7 +5532,7 @@
    "titulo": "Qué hacer en La Habana, Cuba ✈️",
    "enlace": "https://youtube.com/shorts/phxH2z4O7aA",
    "metrica": "vistas",
-   "valor": 589
+   "valor": 590
   },
   {
    "fecha": "2026-12-15",
@@ -5580,7 +5616,67 @@
    "titulo": "",
    "enlace": "",
    "metrica": "posts",
-   "valor": 112
+   "valor": 113
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2132880050399727736",
+   "publicado": "2026-12-15 11:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Ofertas: Tokio, Seúl",
+   "enlace": "https://x.com/viajespillados/status/2132880050399727736",
+   "metrica": "vistas",
+   "valor": 1
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2132880050399727736",
+   "publicado": "2026-12-15 11:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Ofertas: Tokio, Seúl",
+   "enlace": "https://x.com/viajespillados/status/2132880050399727736",
+   "metrica": "me_gusta",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2132880050399727736",
+   "publicado": "2026-12-15 11:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Ofertas: Tokio, Seúl",
+   "enlace": "https://x.com/viajespillados/status/2132880050399727736",
+   "metrica": "reposts",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2132880050399727736",
+   "publicado": "2026-12-15 11:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Ofertas: Tokio, Seúl",
+   "enlace": "https://x.com/viajespillados/status/2132880050399727736",
+   "metrica": "respuestas",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "x",
+   "tipo": "carrusel",
+   "id": "2132880050399727736",
+   "publicado": "2026-12-15 11:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Ofertas: Tokio, Seúl",
+   "enlace": "https://x.com/viajespillados/status/2132880050399727736",
+   "metrica": "guardados",
+   "valor": 0
   },
   {
    "fecha": "2026-12-15",
@@ -5592,7 +5688,7 @@
    "titulo": "Reel: 9 días en Punta Cana",
    "enlace": "https://x.com/viajespillados/status/2132790262120521820",
    "metrica": "vistas",
-   "valor": 0
+   "valor": 13
   },
   {
    "fecha": "2026-12-15",
@@ -5652,7 +5748,7 @@
    "titulo": "Ofertas: La Habana, San Andrés, Bucaramanga",
    "enlace": "https://x.com/viajespillados/status/2132777840886128670",
    "metrica": "vistas",
-   "valor": 0
+   "valor": 1
   },
   {
    "fecha": "2026-12-15",
@@ -5712,7 +5808,7 @@
    "titulo": "Reel: santiago-de-chile-2027-01-28",
    "enlace": "https://x.com/viajespillados/status/2132361758056579386",
    "metrica": "vistas",
-   "valor": 9
+   "valor": 10
   },
   {
    "fecha": "2026-12-15",
@@ -5832,7 +5928,7 @@
    "titulo": "Reel: Datos de Miami",
    "enlace": "https://x.com/viajespillados/status/2131980701931352486",
    "metrica": "vistas",
-   "valor": 14
+   "valor": 15
   },
   {
    "fecha": "2026-12-15",
@@ -6012,6 +6108,18 @@
    "titulo": "",
    "enlace": "",
    "metrica": "seguidores",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-15",
+   "canal": "facebook",
+   "tipo": "carrusel",
+   "id": "1480839581771583_122118835221529435",
+   "publicado": "2026-12-15 11:46",
+   "destinos": "Tokio, Seúl",
+   "titulo": "Ofertas: Tokio, Seúl",
+   "enlace": "https://www.facebook.com/1480839581771583_122118835221529435",
+   "metrica": "vistas",
    "valor": 0
   },
   {
@@ -6359,18 +6467,6 @@
    "destinos": "Reel: barcelona-2026-12-24",
    "titulo": "Reel: barcelona-2026-12-24",
    "enlace": "https://www.facebook.com/1480839581771583/videos/1143903284951218",
-   "metrica": "vistas",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-15",
-   "canal": "facebook",
-   "tipo": "carrusel",
-   "id": "1480839581771583_122115738669529435",
-   "publicado": "2026-12-02 05:40",
-   "destinos": "Puerto Plata, Brisbane",
-   "titulo": "Ofertas: Puerto Plata, Brisbane",
-   "enlace": "https://www.facebook.com/1480839581771583_122115738669529435",
    "metrica": "vistas",
    "valor": 0
   }
