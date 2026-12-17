@@ -84,8 +84,6 @@
   .meta .row{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--muted)}
   .meta .tag{font-weight:800;color:var(--coral);white-space:nowrap}
   .meta .btn{width:100%}
-  .meta .btn2{margin-top:8px;background:#fff;color:var(--coral);box-shadow:inset 0 0 0 2px var(--coral)}
-  .meta .btn2:hover{background:#fff4f2}
   .empty{color:var(--muted);padding:30px 0 60px}
 
   footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:13px}
@@ -254,10 +252,12 @@ function render(){
   if(!list.length && current===TODAY){grid.innerHTML='<p class="empty">Hoy todavía no hay ofertas nuevas. Mira las de las últimas semanas por región, o suscríbete y te avisamos.</p>';return;}
   if(!list.length){grid.innerHTML='<p class="empty">No hay ofertas en esta región ahora mismo. Suscríbete y te avisamos.</p>';return;}
   grid.innerHTML=list.map(o=>{
-    const link=safeUrl(o.link), foto=photo(o.foto), cl=safeUrl(o.credito_link);
+    // owner's rule: when the offer has an Aviasales affiliate link (column S, price within 5%), "Ver vuelos" opens it
+    const avia=/^https:\/\/(www\.)?aviasales\.com\//.test(o.aviasales||"")?o.aviasales:"";
+    const link=safeUrl(avia||o.link), foto=photo(o.foto), cl=safeUrl(o.credito_link), rel=avia?"noopener sponsored":"noopener";
     const sub=[o.tipo,o.escala_larga?`${o.escalas} (con tiempo para conocer ${o.escala_larga})`:o.escalas,o.mes].filter(Boolean).join(" · ");
     return `<article class="card">
-      <a class="post" href="${esc(link)||"#"}" target="_blank" rel="noopener" data-dest="${esc(o.destino)}" ${foto?`style="background-image:url('${esc(foto)}')"`:""} aria-label="Ver vuelos a ${esc(o.destino)}">
+      <a class="post" href="${esc(link)||"#"}" target="_blank" rel="${rel}" data-dest="${esc(o.destino)}" ${foto?`style="background-image:url('${esc(foto)}')"`:""} aria-label="Ver vuelos a ${esc(o.destino)}">
         <div class="t">
           <div class="l1">Vuelos de ${esc(o.aerolinea)}</div>
           <div class="city">a ${esc(o.destino)}</div>
@@ -267,8 +267,7 @@ function render(){
       </a>
       <div class="meta">
         <div class="row"><span class="tag">${esc(o.categoria||"")}</span><span>desde Bogotá</span></div>
-        <a class="btn" href="${esc(link)||"#"}" target="_blank" rel="noopener" data-dest="${esc(o.destino)}">Ver vuelos →</a>
-        ${/^https:\/\/(www\.)?aviasales\.com\//.test(o.aviasales)?`<a class="btn btn2" href="${esc(o.aviasales)}" target="_blank" rel="noopener sponsored" data-dest="${esc(o.destino)} (Aviasales)">Reservar en Aviasales</a>`:""}
+        <a class="btn" href="${esc(link)||"#"}" target="_blank" rel="${rel}" data-dest="${esc(o.destino)}">Ver vuelos →</a>
         ${o.credito?`<span class="credit">📷 ${cl?`<a href="${esc(cl)}" target="_blank" rel="noopener">${esc(o.credito)}</a>`:esc(o.credito)}</span>`:""}
       </div>
     </article>`;}).join("");
