@@ -155,6 +155,20 @@
     <div class="grid" id="grid"></div>
   </section>
 
+  <section class="wrap" id="tips">
+    <div class="sub">
+      <h2>¿Viste un vuelo barato?</h2>
+      <p>Pásanos el link y lo revisamos. Si es una ganga de verdad, la publicamos y te damos crédito.</p>
+      <form id="tipForm" novalidate>
+        <input type="url" id="tipLink" placeholder="Link del vuelo (Google Flights, aerolínea…)" required aria-label="Link del vuelo" style="flex-basis:100%">
+        <input type="text" id="tipPrice" placeholder="Precio que viste (COP)" inputmode="numeric" aria-label="Precio que viste">
+        <input type="text" id="tipIg" placeholder="Tu Instagram (opcional)" aria-label="Tu Instagram">
+        <input type="text" id="tipNote" placeholder="Comentario: fechas, aerolínea… (opcional)" aria-label="Comentario" style="flex-basis:100%">
+        <button class="btn" type="submit">Enviar tip</button>
+      </form>
+      <div class="msg" id="tipMsg" role="status"></div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -311,6 +325,23 @@ document.getElementById("subForm").addEventListener("submit", async e=>{
       headers:{"Content-Type":"application/x-www-form-urlencoded"},
       body:new URLSearchParams({email,origen:"web"})});
     msg.className="msg ok";msg.textContent="¡Listo! Te avisaremos de las próximas ofertas.";track("boletin/suscripcion","Suscripción al boletín");
+    e.target.reset();
+  }catch(err){msg.className="msg err";msg.textContent="No se pudo enviar. Inténtalo de nuevo.";}
+});
+
+// Follower tips → Google Form "Viajes Pillados – Tips de vuelos baratos" (responses go to the owner's private sheet)
+const TIP_FORM="https://docs.google.com/forms/d/e/1FAIpQLSdj8jipzVsKnz7DdN4km5k6wFSBJtsZge9hF6mqtu0A6rCBxw/formResponse";
+document.getElementById("tipForm").addEventListener("submit", async e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const link=v("tipLink"), msg=document.getElementById("tipMsg");
+  if(!/^https?:\/\/\S+\.\S+/i.test(link)){msg.className="msg err";msg.textContent="Pega el link completo del vuelo (empieza con https://).";return;}
+  msg.className="msg";msg.textContent="Enviando…";
+  try{
+    await fetch(TIP_FORM,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/x-www-form-urlencoded"},
+      body:new URLSearchParams({"entry.1557603761":link.slice(0,1500),"entry.1300324332":v("tipPrice").slice(0,40)||"no indicado",
+        "entry.372372394":v("tipIg").replace(/^@/,"").slice(0,60),"entry.1317579135":v("tipNote").slice(0,500)})});
+    msg.className="msg ok";msg.textContent="¡Gracias! Lo revisamos y, si es una ganga, la publicamos.";track("tips/enviado","Tip de vuelo enviado");
     e.target.reset();
   }catch(err){msg.className="msg err";msg.textContent="No se pudo enviar. Inténtalo de nuevo.";}
 });
