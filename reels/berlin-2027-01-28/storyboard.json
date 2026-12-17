@@ -4,23 +4,60 @@
   {
    "text": "aquí el antojo callejero estrella es una salchicha con salsa de tomate y curry, inventada en 1949.",
    "stickers": [
-    {"emoji": "🌭", "at": "salchicha", "x": 0.3, "y": 0.46, "size": 240},
-    {"emoji": "🌶", "at": "curry,", "x": 0.7, "y": 0.42, "size": 210}
+    {
+     "emoji": "🌭",
+     "at": "salchicha",
+     "x": 0.3,
+     "y": 0.46,
+     "size": 240
+    },
+    {
+     "emoji": "🌶",
+     "at": "curry,",
+     "x": 0.7,
+     "y": 0.42,
+     "size": 210
+    }
    ]
   },
   {
    "text": "un muro partió esta ciudad en dos durante 28 años, y hoy sus restos son una galería de murales.",
    "stickers": [
-    {"emoji": "🧱", "at": "muro", "x": 0.28, "y": 0.44, "size": 240},
-    {"emoji": "🎨", "at": "murales.", "x": 0.72, "y": 0.5, "size": 230}
+    {
+     "emoji": "🧱",
+     "at": "muro",
+     "x": 0.28,
+     "y": 0.44,
+     "size": 240
+    },
+    {
+     "emoji": "🎨",
+     "at": "murales.",
+     "x": 0.72,
+     "y": 0.5,
+     "size": 230
+    }
    ]
   },
   {
    "text": "es la capital de Alemania, y en la foto está su puerta más famosa, coronada por una cuadriga.",
    "stickers": [
-    {"emoji": "🇩🇪", "at": "Alemania,", "x": 0.3, "y": 0.42, "size": 210},
-    {"emoji": "🏛", "at": "puerta", "x": 0.7, "y": 0.5, "size": 250}
+    {
+     "emoji": "🇩🇪",
+     "at": "Alemania,",
+     "x": 0.3,
+     "y": 0.42,
+     "size": 210
+    },
+    {
+     "emoji": "🏛",
+     "at": "puerta",
+     "x": 0.7,
+     "y": 0.5,
+     "size": 250
+    }
    ]
   }
- ]
+ ],
+ "caption": "¿Adivinas el destino? 🤔 Tres pistas, y la respuesta está al final del video.\n\n¿Le atinaste? Cuéntanos en los comentarios 👇\n\nVuelos baratos desde Bogotá en viajespillados.com (link en la bio).\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #adivinaeldestino #viajarbarato"
 }
