@@ -84,6 +84,11 @@
   .meta .row{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--muted)}
   .meta .tag{font-weight:800;color:var(--coral);white-space:nowrap}
   .meta .btn{width:100%}
+  .shots{margin:0}
+  .shots-t{display:block;font:700 12px Inter,sans-serif;color:#6b7280;margin-bottom:6px}
+  .shots-row{display:flex;gap:8px}
+  .shots-row a{flex:1;min-width:0;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.18);background:#f3f4f6}
+  .shots-row img{display:block;width:100%;max-height:220px;object-fit:cover;object-position:top}
   .empty{color:var(--muted);padding:30px 0 60px}
 
   footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:13px}
@@ -187,6 +192,9 @@ const photo = u => EMBEDDED[u] || safeUrl(u);
 const fmt = n => "$" + Math.round(n).toLocaleString("es-CO");
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
+// Owner's flight screenshots (Ofertas column R, 1–2 Google Drive links) → image URLs the browser can show
+const shots = t => String(t||"").split(/\s+/).map(u=>{const m=u.match(/(?:\/d\/|[?&]id=)([\w-]{20,})/);return m?m[1]:null;})
+  .filter(Boolean).slice(0,2).map(id=>({img:`https://drive.google.com/thumbnail?id=${id}&sz=w1000`,full:`https://drive.google.com/file/d/${id}/view`}));
 
 function parseCSV(text){
   const rows=[]; let row=[], cell="", q=false;
@@ -213,7 +221,7 @@ async function loadOffers(){
     const list=rows.slice(1).filter(r=>r[2]).map(r=>({
       publicar:r[0], publicado:r[1], destino:r[2], aerolinea:r[3],
       precio:Number(String(r[4]).replace(/[^\d]/g,"")), tipo:r[5], escalas:r[6], mes:r[7],
-      categoria:r[8], link:r[9], foto:r[10], credito:r[11], credito_link:r[12], escala_larga:(r[16]||"").trim(), aviasales:(r[18]||"").trim()
+      categoria:r[8], link:r[9], foto:r[10], credito:r[11], credito_link:r[12], escala_larga:(r[16]||"").trim(), captura:(r[17]||"").trim(), aviasales:(r[18]||"").trim()
     }));
     if(list.length) await addLibraryPhotos(list);
     return list.length ? list : FALLBACK;
@@ -267,6 +275,7 @@ function render(){
       </a>
       <div class="meta">
         <div class="row"><span class="tag">${esc(o.categoria||"")}</span><span>desde Bogotá</span></div>
+        ${shots(o.captura).length?`<div class="shots"><span class="shots-t">Así lo pillamos en Google Flights</span><div class="shots-row">${shots(o.captura).map((x,k)=>`<a href="${esc(x.full)}" target="_blank" rel="noopener" aria-label="Captura del vuelo ${k+1}"><img src="${esc(x.img)}" alt="Captura del vuelo a ${esc(o.destino)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()"></a>`).join("")}</div></div>`:""}
         <a class="btn" href="${esc(link)||"#"}" target="_blank" rel="${rel}" data-dest="${esc(o.destino)}">Ver vuelos →</a>
         ${o.credito?`<span class="credit">📷 ${cl?`<a href="${esc(cl)}" target="_blank" rel="noopener">${esc(o.credito)}</a>`:esc(o.credito)}</span>`:""}
       </div>
