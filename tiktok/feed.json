@@ -1,5 +1,21 @@
 [
  {
+  "kind": "video",
+  "title": "Reel: berlin-2027-01-28",
+  "files": [
+   "reels/berlin-2027-01-28/reel.mp4",
+   "reels/berlin-2027-01-28/cover_ig.jpg"
+  ],
+  "caption": "¿Adivinas el destino? 🤔 Tres pistas, y la respuesta está al final del video.\n\n¿Le atinaste? Cuéntanos en los comentarios 👇\n\nVuelos baratos desde Bogotá en viajespillados.com (link en la bio).\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #adivinaeldestino #viajarbarato",
+  "yt_title": "¿Adivinas el destino? 🤔 3 pistas",
+  "instagram": "https://www.instagram.com/reel/DhD0Jr_BsIu/",
+  "at": "2026-12-17 13:24",
+  "id": "video-2026-12-17 13:24",
+  "destinos": [
+   "Berlín"
+  ]
+ },
+ {
   "kind": "photos",
   "title": "Ofertas: Montego Bay",
   "files": [
@@ -949,21 +965,6 @@
   "id": "video-2026-11-21 15:05",
   "destinos": [
    "São Paulo"
-  ]
- },
- {
-  "kind": "photos",
-  "title": "Ofertas: La Habana",
-  "files": [
-   "instagram/img/la-habana-2026-11-21-651199.jpg"
-  ],
-  "caption": "📍 La Habana, Cuba\n\nRecorre La Habana Vieja, pasea por el Malecón en un carro clásico y escápate al valle de Viñales.\n\n💡 Dato: Necesitas tarjeta de turista para entrar a Cuba; lleva efectivo, porque muchas tarjetas no funcionan.\n\n¿Con quién irías? 👇\nVuelos baratos desde Bogotá en viajespillados.com ✈️\n\n#lahabana #cuba #viajes #quehacer #viajespillados",
-  "yt_title": "Qué hacer en La Habana, Cuba ✈️",
-  "instagram": "https://www.instagram.com/p/DgA7xi_IIEw/",
-  "at": "2026-11-21 14:01",
-  "id": "photos-2026-11-21 14:01",
-  "destinos": [
-   "La Habana"
   ]
  }
 ]
