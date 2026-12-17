@@ -396,3 +396,10 @@ Needs the owner (one minute on the phone). Run `picsart.yml` with mode `login`, 
 the `direct:` link and the `code:` ("Abre este link, entra con tu cuenta Picsart Pro y aprueba"). The run waits up to ~15 min for
 the approval and then shows `status: ok` (with the account and credits) or `failed`. The sign-in is kept encrypted in the Actions
 cache and refreshes itself on every run; it is lost only if nothing uses Picsart for 7 days (cache eviction) or the owner revokes it.
+
+## Trial Reels (owner, 17 Dec 2026)
+Followers only want the offer posts; the Reels are for reaching new people. `reels/trial.json` decides how daily Reels
+are posted: `"alternate"` (2-week test from 18 Dec 2026: every other day a trial Reel shown only to non-followers,
+graduation "MANUAL" so it never reaches followers unless the owner shares it in the app), `"all"` or `"off"`.
+published.json records `"trial": true|false` so the performance report can compare reach and new followers.
+If Instagram refuses the trial setting, the Reel is posted normally.

@@ -26,6 +26,7 @@ Usage: python scripts/reel.py render <id>      (render only)
        python scripts/reel.py publish <id>     (render if needed + publish as Reel)
 """
 import asyncio, json, os, re, subprocess, sys, time
+from datetime import datetime
 
 import requests
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
@@ -939,7 +940,21 @@ def publish(rid):
     extra = {}
     if os.path.exists(os.path.join(base, "cover_ig.jpg")):       # designed cover (destination + price)
         extra["cover_url"] = ig.public_image_url(f"reels/{rid}/cover_ig.jpg")
+    # Owner's rule (17 Dec 2026): Reels are for reaching NEW people; followers only want the offer posts.
+    # Test: some Reels go out as trial Reels (shown to non-followers only, never auto-shared to followers).
+    # reels/trial.json: {"mode": "alternate" | "all" | "off", "graduation": "MANUAL"}; "alternate" = every other day.
+    trial_cfg = {"mode": "off"}
+    try:
+        trial_cfg = json.load(open(os.path.join(ROOT, "reels", "trial.json")))
+    except Exception:
+        pass
+    day = datetime.now(ig.BOGOTA).date()
+    trial = trial_cfg.get("mode") == "all" or (trial_cfg.get("mode") == "alternate" and day.toordinal() % 2 == 0)
+    trial_params = json.dumps({"graduation_strategy": trial_cfg.get("graduation", "MANUAL")}) if trial else None
+
     def container(**cover):
+        if trial_params:
+            cover = {**cover, "trial_params": trial_params}
         c = ig.api("POST", f"{uid}/media", media_type="REELS", video_url=url, caption=sb.get("caption", ""),
                    share_to_feed="false", **cover)["id"]   # owner: Reels stay off the profile grid (Reels tab only)
         for _ in range(60):
@@ -950,8 +965,15 @@ def publish(rid):
                 raise RuntimeError(f"Instagram no pudo procesar el video: {st}")
             time.sleep(10)
         raise RuntimeError("Instagram tardó demasiado en procesar el video")
+    if trial_params:
+        try:
+            c0 = container(**extra)
+            extra = None
+        except Exception as e:                 # e.g. the account can't post trial Reels yet: post it normally
+            print("Trial Reel falló, se publica como Reel normal:", e)
+            trial_params, trial = None, False
     try:
-        c = container(**extra)
+        c = c0 if extra is None else container(**extra)
     except RuntimeError as e:
         if not extra:
             raise
@@ -959,7 +981,7 @@ def publish(rid):
         c = container()
     media_id, permalink = ig.finish(c)
     with open(os.path.join(base, "published.json"), "w") as f:
-        json.dump({"media_id": media_id, "permalink": permalink}, f)
+        json.dump({"media_id": media_id, "permalink": permalink, "trial": bool(trial)}, f)
     import tiktok_feed   # same Reel, ready to repost on TikTok by hand
     try:
         destino = [json.load(open(os.path.join(base, "plan.json")))["offer"]["destino"]]
@@ -973,7 +995,7 @@ def publish(rid):
     import fb_post       # and on the Facebook Page (skipped if not connected)
     xp += fb_post.share_latest()
     ig.commit_push([f"reels/{rid}/published.json", feed] + xp, f"Reel publicado: {rid}")
-    ig.summary(f"✅ Reel publicado: {permalink}")
+    ig.summary(f"✅ Reel publicado{' (trial: solo para no seguidores)' if trial else ''}: {permalink}")
 
 
 def publish_trip(tid, lang="es"):
