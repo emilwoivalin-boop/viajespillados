@@ -78,17 +78,19 @@
   .post .city{font-weight:900;font-size:29px;line-height:1.05;letter-spacing:-.02em}
   .post .price{font-weight:900;font-size:31px;line-height:1.15;letter-spacing:-.02em;color:var(--yellow)}
   .post .s{font-weight:600;font-size:13px;opacity:.95}
+  /* owner's flight screenshots on the picture (same idea as the Instagram posts) */
+  .pshots{position:absolute;left:0;right:0;top:47%;bottom:44px;display:flex;justify-content:center;align-items:stretch;padding:0 14px;pointer-events:none}
+  .pshots img{height:100%;width:52%;object-fit:cover;object-position:top;border:3px solid #fff;border-radius:9px;box-shadow:0 8px 22px rgba(0,0,0,.45);background:#fff}
+  .pshots.n1 img{width:66%;transform:rotate(-2deg)}
+  .pshots.n2 img:first-child{transform:rotate(-4deg) translateX(8%)}
+  .pshots.n2 img:last-child{transform:rotate(3.5deg) translate(-8%,-6px)}
+  .ptag{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);white-space:nowrap;background:#ff5a4e;color:#fff;font:800 12px Inter,sans-serif;padding:5px 11px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.3)}
   .meta .credit{font-size:11px;line-height:1.35;color:var(--muted)}
   .meta .credit a{color:inherit}
   .meta{padding:14px 14px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
   .meta .row{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--muted)}
   .meta .tag{font-weight:800;color:var(--coral);white-space:nowrap}
   .meta .btn{width:100%}
-  .shots{margin:0}
-  .shots-t{display:block;font:700 12px Inter,sans-serif;color:#6b7280;margin-bottom:6px}
-  .shots-row{display:flex;gap:8px}
-  .shots-row a{flex:1;min-width:0;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.18);background:#f3f4f6}
-  .shots-row img{display:block;width:100%;max-height:220px;object-fit:cover;object-position:top}
   .empty{color:var(--muted);padding:30px 0 60px}
 
   footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:13px}
@@ -286,10 +288,10 @@ function render(){
           <div class="price">${fmt(o.precio)}</div>
           <div class="s">${esc(sub)}</div>
         </div>
+        ${(sh=>sh.length?`<div class="pshots n${sh.length}">${sh.map((x,k)=>`<img src="${esc(x.img)}" alt="Captura del vuelo a ${esc(o.destino)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`).join("")}</div><div class="ptag">Así lo pillamos en Google Flights</div>`:"")(shots(o.captura))}
       </a>
       <div class="meta">
         <div class="row"><span class="tag">${esc(o.categoria||"")}</span><span>desde Bogotá</span></div>
-        ${shots(o.captura).length?`<div class="shots"><span class="shots-t">Así lo pillamos en Google Flights</span><div class="shots-row">${shots(o.captura).map((x,k)=>`<a href="${esc(x.full)}" target="_blank" rel="noopener" aria-label="Captura del vuelo ${k+1}"><img src="${esc(x.img)}" alt="Captura del vuelo a ${esc(o.destino)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('a').remove()"></a>`).join("")}</div></div>`:""}
         <a class="btn" href="${esc(link)||"#"}" target="_blank" rel="${rel}" data-dest="${esc(o.destino)}">Ver vuelos →</a>
         ${o.credito?`<span class="credit">📷 ${cl?`<a href="${esc(cl)}" target="_blank" rel="noopener">${esc(o.credito)}</a>`:esc(o.credito)}</span>`:""}
       </div>
