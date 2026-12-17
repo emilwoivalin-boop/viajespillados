@@ -9,6 +9,9 @@ on:
       max_calls:
         description: "Máximo de búsquedas (cada una cuesta ~0,0006 USD)"
         default: "40"
+      days:
+        description: "Prueba: incluir ofertas de los últimos N días (0 = solo hoy)"
+        default: "0"
 
 permissions:
   contents: write
@@ -30,7 +33,7 @@ jobs:
       - name: Revisar fechas
         env:
           SERPENT_KEY: ${{ secrets.SERPENT_KEY }}
-        run: python scripts/date_check.py --max-calls=${{ github.event.inputs.max_calls || '40' }}
+        run: python scripts/date_check.py --max-calls=${{ github.event.inputs.max_calls || '40' }} --days=${{ github.event.inputs.days || '0' }}
       - name: Guardar
         run: |
           git config user.name "viajespillados-bot"

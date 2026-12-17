@@ -26,6 +26,7 @@ SHEET = "1us2JZr8rQRmeYlMTke9k2nPU26Cp6MLYQbtz3fHeL3c"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOG = ZoneInfo("America/Bogota")
 MAX_EXTRA = 0.05
+DAYS = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--days=")), "0"))   # test: also older offers
 MAX_CALLS = int(next((a.split("=")[1] for a in sys.argv if a.startswith("--max-calls=")), "40"))
 calls = 0
 
@@ -94,7 +95,7 @@ def main():
     t = str(today())
     res = {"fecha": t, "generado": datetime.now(BOG).strftime("%Y-%m-%d %H:%M"), "ofertas": []}
     for o in load_ofertas():
-        if o["publicado"] != t or o["publicar"] not in ("sí", "si", "revisar"):
+        if not (str(today() - timedelta(days=DAYS)) <= o["publicado"] <= t) or o["publicar"] not in ("sí", "si", "revisar"):
             continue
         m = re.search(r"to%20([A-Z]{3})%20from%20([A-Z]{3})", o["link"])
         ds = re.findall(r"\d{4}-\d{2}-\d{2}", o["fechas"])
