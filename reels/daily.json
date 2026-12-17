@@ -391,6 +391,7 @@
   "id": "berlin-2027-01-28",
   "destino": "Berlín",
   "kind": "guess",
-  "status": "rendering"
+  "status": "rendered",
+  "note": "destino nuevo; solo Tokio y Berlín eran nuevos, ninguno con fila en el Price log → gana la salida más temprana (28 ene): Berlín; Puerta de Brandeburgo reconocible"
  }
 }
