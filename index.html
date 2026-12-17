@@ -84,6 +84,8 @@
   .meta .row{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--muted)}
   .meta .tag{font-weight:800;color:var(--coral);white-space:nowrap}
   .meta .btn{width:100%}
+  .meta .btn2{margin-top:8px;background:#fff;color:var(--coral);box-shadow:inset 0 0 0 2px var(--coral)}
+  .meta .btn2:hover{background:#fff4f2}
   .empty{color:var(--muted);padding:30px 0 60px}
 
   footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:13px}
@@ -213,7 +215,7 @@ async function loadOffers(){
     const list=rows.slice(1).filter(r=>r[2]).map(r=>({
       publicar:r[0], publicado:r[1], destino:r[2], aerolinea:r[3],
       precio:Number(String(r[4]).replace(/[^\d]/g,"")), tipo:r[5], escalas:r[6], mes:r[7],
-      categoria:r[8], link:r[9], foto:r[10], credito:r[11], credito_link:r[12], escala_larga:(r[16]||"").trim()
+      categoria:r[8], link:r[9], foto:r[10], credito:r[11], credito_link:r[12], escala_larga:(r[16]||"").trim(), aviasales:(r[18]||"").trim()
     }));
     if(list.length) await addLibraryPhotos(list);
     return list.length ? list : FALLBACK;
@@ -266,6 +268,7 @@ function render(){
       <div class="meta">
         <div class="row"><span class="tag">${esc(o.categoria||"")}</span><span>desde Bogotá</span></div>
         <a class="btn" href="${esc(link)||"#"}" target="_blank" rel="noopener" data-dest="${esc(o.destino)}">Ver vuelos →</a>
+        ${/^https:\/\/(www\.)?aviasales\.com\//.test(o.aviasales)?`<a class="btn btn2" href="${esc(o.aviasales)}" target="_blank" rel="noopener sponsored" data-dest="${esc(o.destino)} (Aviasales)">Reservar en Aviasales</a>`:""}
         ${o.credito?`<span class="credit">📷 ${cl?`<a href="${esc(cl)}" target="_blank" rel="noopener">${esc(o.credito)}</a>`:esc(o.credito)}</span>`:""}
       </div>
     </article>`;}).join("");

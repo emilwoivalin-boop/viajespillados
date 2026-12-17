@@ -1,0 +1,36 @@
+name: Travelpayouts – ofertas y enlaces del día
+
+# Started by the daily flight price check (Claude) after it has added the day's offers: writes
+# reports/tp_daily.json (Aviasales links for offers within 5% of their price + cheap cached round trips).
+# See scripts/tp_deals.py. Nothing here writes to the sheet.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tp-deals
+  cancel-in-progress: false
+
+jobs:
+  tp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Revisar Travelpayouts
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+          TP_MARKER: ${{ vars.TP_MARKER }}
+        run: python scripts/tp_deals.py
+      - name: Guardar
+        run: |
+          git config user.name "viajespillados-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/tp_daily.json
+          git commit -qm "Travelpayouts: ofertas y enlaces del día" && (git push || (git pull --rebase -q && git push)) || echo "sin cambios"
