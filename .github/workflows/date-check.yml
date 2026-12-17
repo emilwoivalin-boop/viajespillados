@@ -1,0 +1,39 @@
+name: Fechas ±3 días (Google Flights en vivo)
+
+# Started by the daily flight price check (Claude) after it has added the day's offers.
+# Live price of each new round-trip offer + the same trip ±3 days with fewer workdays off (Serpent API).
+# Writes reports/date_check.json. See scripts/date_check.py. Nothing here writes to the sheet.
+on:
+  workflow_dispatch:
+    inputs:
+      max_calls:
+        description: "Máximo de búsquedas (cada una cuesta ~0,0006 USD)"
+        default: "40"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: date-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests pillow
+      - name: Revisar fechas
+        env:
+          SERPENT_KEY: ${{ secrets.SERPENT_KEY }}
+        run: python scripts/date_check.py --max-calls=${{ github.event.inputs.max_calls || '40' }}
+      - name: Guardar
+        run: |
+          git config user.name "viajespillados-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/date_check.json
+          git commit -qm "Fechas ±3 días del día" && (git push || (git pull --rebase -q && git push)) || echo "sin cambios"
