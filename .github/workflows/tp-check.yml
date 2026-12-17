@@ -1,0 +1,35 @@
+name: Buscar vuelos (Travelpayouts)
+
+# On-demand check of any route or "anywhere" from Bogotá with cached Aviasales prices.
+# Results appear in the run's summary page. See scripts/tp_check.py.
+on:
+  workflow_dispatch:
+    inputs:
+      origen:
+        description: "Origen (código IATA)"
+        default: "BOG"
+      destino:
+        description: "Destino (código IATA, o - para cualquier destino)"
+        default: "-"
+      ida:
+        description: "Ida: mes AAAA-MM o fecha AAAA-MM-DD"
+        required: true
+      vuelta:
+        description: "Vuelta AAAA-MM-DD (vacío = cualquiera)"
+        default: ""
+      solo_ida:
+        description: "Solo ida"
+        type: boolean
+        default: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install --quiet requests
+      - name: Buscar
+        env:
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+        run: python scripts/tp_check.py "${{ inputs.origen }}" "${{ inputs.destino }}" "${{ inputs.ida }}" "${{ inputs.vuelta }}" ${{ inputs.solo_ida && '--ow' || '' }}
