@@ -68,8 +68,11 @@ def search(orig, dest, dep, ret):
     lay = []
     for l in f.get("layovers") or []:
         if isinstance(l, dict):
-            lay.append({"ciudad": l.get("name") or l.get("id"), "aeropuerto": l.get("id"),
-                        "min": l.get("duration"), "noche": bool(l.get("overnight"))})
+            ap = l.get("airport") if isinstance(l.get("airport"), dict) else {}
+            lay.append({"ciudad": l.get("name") or l.get("city") or ap.get("name") or l.get("id") or ap.get("id"),
+                        "aeropuerto": l.get("id") or l.get("airport_id") or ap.get("id"),
+                        "min": l.get("duration"), "noche": bool(l.get("overnight")),
+                        "raw": {k: v for k, v in l.items() if isinstance(v, (str, int, float, bool))}})
     return {"precio": int(f["price"]), "aerolineas": f.get("airlines") or [], "escalas": f.get("stops"),
             "duracion_min": f.get("total_duration"), "escalas_detalle": lay,
             "salida": (f.get("segments") or [{}])[0].get("departure_time")}
@@ -105,6 +108,9 @@ def main():
         dep, ret = (date.fromisoformat(x) for x in ds)
         cur_off, length = days_off(dep, ret), (ret - dep).days
         print(f"{o['destino']} {dep}–{ret}: {cur_off} días libres")
+        if calls >= MAX_CALLS:
+            print("  límite de búsquedas alcanzado")
+            continue
         base = search(orig, dest, dep, ret)
         rec = {"row": o["row"], "destino": o["destino"], "precio_oferta": o["precio"], "fechas": f"{dep}/{ret}",
                "dias_libres": cur_off, "en_vivo": base, "alternativa": None, "busquedas": 1}
@@ -125,6 +131,9 @@ def main():
         best = None
         for off, _, a, b in cands[:8]:                 # at most 8 extra searches per offer, fewest days off first
             if best and off > best["dias_libres"]:
+                break
+            if calls >= MAX_CALLS:
+                rec["sin_busquedas"] = True
                 break
             r = search(orig, dest, a, b)
             rec["busquedas"] += 1
