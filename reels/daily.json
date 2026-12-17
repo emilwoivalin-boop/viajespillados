@@ -386,5 +386,11 @@
   "status": "published",
   "note": "destino nuevo. Destinos nuevos con ida y vuelta: Seúl 8–14 may y Tokio 5–11 jun, los dos con Reel score 8 − 1 (sale en 143/171 días) + 0 (4 días libres) + 0 (7 días) = 7; empate y mismos días libres → gana la salida más temprana: Seúl.",
   "permalink": "https://www.instagram.com/reel/Dg_92m3BByG/"
+ },
+ "2026-12-17": {
+  "id": "berlin-2027-01-28",
+  "destino": "Berlín",
+  "kind": "guess",
+  "status": "rendering"
  }
 }
