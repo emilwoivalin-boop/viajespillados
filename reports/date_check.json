@@ -1,249 +1,153 @@
 {
- "fecha": "2026-12-17",
- "generado": "2026-12-17 15:24",
+ "fecha": "2026-12-18",
+ "generado": "2026-12-18 05:10",
  "ofertas": [
   {
-   "row": 151,
-   "destino": "Lisboa",
-   "precio_oferta": 2861029,
-   "fechas": "2027-04-08/2027-04-15",
-   "dias_libres": 6,
+   "row": 166,
+   "destino": "Santiago de Chile",
+   "precio_oferta": 1075409,
+   "fechas": "2027-03-13/2027-03-20",
+   "dias_libres": 5,
    "en_vivo": {
-    "precio": 2820522,
+    "precio": 1186960,
     "aerolineas": [
-     "Air Canada"
+     "JetSMART"
     ],
-    "escalas": 1,
-    "duracion_min": 1100,
-    "escalas_detalle": [
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 335,
-      "noche": false
-     }
-    ],
-    "salida": "2027-04-08T09:00"
+    "escalas": 0,
+    "duracion_min": 358,
+    "escalas_detalle": [],
+    "salida": "2027-03-13T16:10"
    },
-   "alternativa": {
-    "fechas": "2027-04-09/2027-04-15",
-    "dias_libres": 4,
-    "precio": 2915688,
-    "aerolineas": [
-     "Air Canada"
-    ],
-    "escalas": 1,
-    "escalas_detalle": [
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 435,
-      "noche": false
-     }
-    ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20LIS%20from%20BOG%20on%202027-04-09%20through%202027-04-15&curr=COP&hl=es-419"
-   },
-   "busquedas": 2
+   "alternativa": null,
+   "busquedas": 3
   },
   {
-   "row": 156,
+   "row": 167,
+   "destino": "Bali",
+   "precio_oferta": 5533420,
+   "fechas": "2027-03-01/2027-03-10",
+   "dias_libres": 8,
+   "en_vivo": {
+    "precio": 5533420,
+    "aerolineas": [
+     "Avianca",
+     "Etihad"
+    ],
+    "escalas": 2,
+    "duracion_min": 2375,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional John F. Kennedy",
+      "aeropuerto": "JFK",
+      "min": 545,
+      "noche": false,
+      "raw": {
+       "duration": 545
+      }
+     },
+     {
+      "ciudad": "Zayed International Airport",
+      "aeropuerto": "AUH",
+      "min": 150,
+      "noche": false,
+      "raw": {
+       "duration": 150
+      }
+     }
+    ],
+    "salida": "2027-03-01T07:00"
+   },
+   "alternativa": {
+    "fechas": "2027-02-27/2027-03-08",
+    "dias_libres": 6,
+    "precio": 5707280,
+    "aerolineas": [
+     "Avianca",
+     "Etihad"
+    ],
+    "escalas": 2,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Toronto Pearson",
+      "aeropuerto": "YYZ",
+      "min": 480,
+      "noche": false,
+      "raw": {
+       "duration": 480
+      }
+     },
+     {
+      "ciudad": "Zayed International Airport",
+      "aeropuerto": "AUH",
+      "min": 590,
+      "noche": false,
+      "raw": {
+       "duration": 590
+      }
+     }
+    ],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20DPS%20from%20BOG%20on%202027-02-27%20through%202027-03-08&curr=COP&hl=es-419"
+   },
+   "busquedas": 7
+  },
+  {
+   "row": 168,
    "destino": "Tokio",
-   "precio_oferta": 5138614,
-   "fechas": "2027-06-05/2027-06-11",
-   "dias_libres": 4,
-   "en_vivo": {
-    "precio": 8240846,
-    "aerolineas": [
-     "Aeromexico"
-    ],
-    "escalas": 2,
-    "duracion_min": 1475,
-    "escalas_detalle": [
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 115,
-      "noche": false
-     },
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 90,
-      "noche": false
-     }
-    ],
-    "salida": "2027-06-05T15:55"
-   },
-   "alternativa": {
-    "fechas": "2027-06-04/2027-06-09",
-    "dias_libres": 2,
-    "precio": 8240846,
-    "aerolineas": [
-     "Aeromexico"
-    ],
-    "escalas": 2,
-    "escalas_detalle": [
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 115,
-      "noche": false
-     },
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 96,
-      "noche": false
-     }
-    ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20NRT%20from%20BOG%20on%202027-06-04%20through%202027-06-09&curr=COP&hl=es-419"
-   },
-   "busquedas": 2
-  },
-  {
-   "row": 157,
-   "destino": "Seúl",
-   "precio_oferta": 5227320,
-   "fechas": "2027-05-08/2027-05-14",
-   "dias_libres": 4,
-   "en_vivo": {
-    "precio": 5191250,
-    "aerolineas": [
-     "Iberia",
-     "Qatar Airways"
-    ],
-    "escalas": 2,
-    "duracion_min": 1765,
-    "escalas_detalle": [
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 95,
-      "noche": false
-     },
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 170,
-      "noche": false
-     }
-    ],
-    "salida": "2027-05-08T21:40"
-   },
-   "alternativa": {
-    "fechas": "2027-05-07/2027-05-12",
-    "dias_libres": 2,
-    "precio": 5339630,
-    "aerolineas": [
-     "Iberia",
-     "Qatar Airways"
-    ],
-    "escalas": 2,
-    "escalas_detalle": [
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 105,
-      "noche": false
-     },
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 145,
-      "noche": false
-     }
-    ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20ICN%20from%20BOG%20on%202027-05-07%20through%202027-05-12&curr=COP&hl=es-419"
-   },
-   "busquedas": 2
-  },
-  {
-   "row": 158,
-   "destino": "Berlín",
-   "precio_oferta": 3201949,
-   "fechas": "2027-01-28/2027-02-04",
+   "precio_oferta": 3975672,
+   "fechas": "2027-01-18/2027-01-25",
    "dias_libres": 6,
    "en_vivo": {
-    "precio": 3318666,
+    "precio": 3975672,
     "aerolineas": [
-     "Air Canada",
-     "Lufthansa"
+     "Air Canada"
     ],
     "escalas": 2,
-    "duracion_min": 1070,
+    "duracion_min": 2490,
     "escalas_detalle": [
      {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 105,
-      "noche": false
+      "ciudad": "Aeropuerto Internacional Toronto Pearson",
+      "aeropuerto": "YYZ",
+      "min": 335,
+      "noche": false,
+      "raw": {
+       "duration": 335
+      }
      },
      {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 65,
-      "noche": false
+      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
+      "aeropuerto": "YUL",
+      "min": 880,
+      "noche": false,
+      "raw": {
+       "duration": 880
+      }
      }
     ],
-    "salida": "2027-01-28T09:00"
+    "salida": "2027-01-18T09:00"
    },
    "alternativa": {
-    "fechas": "2027-01-28/2027-02-03",
+    "fechas": "2027-01-19/2027-01-25",
     "dias_libres": 5,
-    "precio": 3333856,
+    "precio": 3975672,
     "aerolineas": [
-     "Air Canada",
-     "Lufthansa"
+     "Air Canada"
     ],
-    "escalas": 2,
+    "escalas": 1,
     "escalas_detalle": [
      {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 105,
-      "noche": false
-     },
-     {
-      "ciudad": null,
-      "aeropuerto": null,
-      "min": 65,
-      "noche": false
+      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
+      "aeropuerto": "YUL",
+      "min": 1295,
+      "noche": false,
+      "raw": {
+       "duration": 1295
+      }
      }
     ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20BER%20from%20BOG%20on%202027-01-28%20through%202027-02-03&curr=COP&hl=es-419"
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20NRT%20from%20BOG%20on%202027-01-19%20through%202027-01-25&curr=COP&hl=es-419"
    },
    "busquedas": 9
-  },
-  {
-   "row": 159,
-   "destino": "Punta Cana",
-   "precio_oferta": 1103909,
-   "fechas": "2027-06-11/2027-06-18",
-   "dias_libres": 5,
-   "en_vivo": null,
-   "alternativa": null,
-   "busquedas": 2
-  },
-  {
-   "row": 160,
-   "destino": "Caracas",
-   "precio_oferta": 725444,
-   "fechas": "2027-05-01/2027-05-07",
-   "dias_libres": 5,
-   "en_vivo": null,
-   "alternativa": null,
-   "busquedas": 8
-  },
-  {
-   "row": 162,
-   "destino": "Singapur",
-   "precio_oferta": 5721030,
-   "fechas": "2027-05-03/2027-05-10",
-   "dias_libres": 5,
-   "en_vivo": null,
-   "alternativa": null,
-   "busquedas": 5
   }
  ],
- "busquedas_total": 9
+ "busquedas_total": 19
 }
