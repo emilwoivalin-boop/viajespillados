@@ -1502,6 +1502,30 @@
       "published_at": "2026-12-17 21:13",
       "carousel": false,
       "captura": false
+    },
+    {
+      "id": "bucaramanga-2026-12-18-48690",
+      "destino": "Bucaramanga",
+      "precio": 48690,
+      "sheet_row": 164,
+      "media_id": "18220051516362120",
+      "permalink": "https://www.instagram.com/p/DhGUGg-lRFP/",
+      "image": "https://viajespillados.com/instagram/img/bucaramanga-2026-12-18-48690.jpg",
+      "published_at": "2026-12-18 12:42",
+      "carousel": true,
+      "captura": false
+    },
+    {
+      "id": "bali-2026-12-18-5533420",
+      "destino": "Bali",
+      "precio": 5533420,
+      "sheet_row": 167,
+      "media_id": "18220051516362120",
+      "permalink": "https://www.instagram.com/p/DhGUGg-lRFP/",
+      "image": "https://viajespillados.com/instagram/img/bali-2026-12-18-5533420.jpg",
+      "published_at": "2026-12-18 12:42",
+      "carousel": true,
+      "captura": false
     }
   ]
 }
