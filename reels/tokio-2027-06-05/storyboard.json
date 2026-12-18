@@ -1,0 +1,190 @@
+{
+ "id": "tokio-2027-06-05",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Qué tal ver un volcán nevado reflejado en un lago, al otro lado del mundo? Sábado 5 de junio. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa' Asia!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  },
+  {
+   "text": "Audífonos puestos y la ventanilla abierta: escala en Montreal, un vuelo larguísimo y nos vamos pa' Asia, parce.",
+   "media": {
+    "type": "file",
+    "path": "reels/tokio-2027-06-05/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "¿Lo pillaste? ¡Es Tokio, parce! Llegas en pleno puente festivo y todo brilla con letreros de neón.",
+   "media": {
+    "type": "file",
+    "path": "reels/tokio-2027-06-05/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Primer plan: el cruce de Shibuya, donde cientos de personas atraviesan a la vez cuando cambia el semáforo.",
+   "media": {
+    "type": "file",
+    "path": "reels/tokio-2027-06-05/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Al otro día, a Asakusa: el templo Senso-ji y un farol rojo gigante colgando en la puerta.",
+   "media": {
+    "type": "file",
+    "path": "reels/tokio-2027-06-05/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Mañanita de tren al lago Kawaguchiko: si el cielo está despejado, el monte Fuji se refleja en el agua.",
+   "media": {
+    "type": "file",
+    "path": "reels/tokio-2027-06-05/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Por la tarde, calma total en los jardines de Shinjuku Gyoen y después un plato de soba fría.",
+   "media": {
+    "type": "file",
+    "path": "reels/tokio-2027-06-05/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Ya de noche, a Shinjuku: los callejoncitos de Omoide Yokocho, con faroles rojos y pinchos de yakitori a la parrilla.",
+   "media": {
+    "type": "file",
+    "path": "reels/tokio-2027-06-05/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "El viernes aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cuatro días libres!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  }
+ ],
+ "end": {
+  "text": "Ida y vuelta con Air Canada, desde 5 millones 139 mil pesos. Si lo pillas, lo vuelas. Pilla esta y más ofertas en viajespillados punto com.",
+  "title": "7 días en Tokio",
+  "kicker": "",
+  "airline": "Air Canada · 2 escalas · escala larga en Montreal",
+  "price": "$5.138.614",
+  "detail": "ida y vuelta · 5 jun – 11 jun",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/tokio-2027-06-05/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "7 días en Tokio desde Bogotá ✈️ Puente festivo en Tokio. Cruza el famoso paso de Shibuya, visita el templo Senso-ji en Asakusa y ve el monte Fuji desde el lago Kawaguchiko. Ida y vuelta con Air Canada desde $5.138.614 (5 jun – 11 jun). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #tokio #ofertasdevuelos"
+}

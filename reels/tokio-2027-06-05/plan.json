@@ -1,0 +1,83 @@
+{
+ "id": "tokio-2027-06-05",
+ "kind": "plan",
+ "offer": {
+  "destino": "Tokio",
+  "pais": "Japón",
+  "region": "Asia",
+  "aerolinea": "Air Canada",
+  "precio": 5138614,
+  "escalas": "2 escalas",
+  "ida": "2027-06-05",
+  "vuelta": "2027-06-11",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20NRT%20from%20BOG%20on%202027-06-05%20through%202027-06-11&curr=COP&hl=es-419",
+  "sheet_row": 158,
+  "escala_larga": "Montreal"
+ },
+ "hora_salida": null,
+ "hook": "¿Qué tal ver un volcán nevado reflejado en un lago, al otro lado del mundo?",
+ "buddy": false,
+ "ocasion": {
+  "nombre": "Puente festivo del Sagrado Corazón (lunes 7 jun)",
+  "fechas": "2027-06-05 a 2027-06-07",
+  "fuente": "fecha fija (pestaña Holidays del Price log)"
+ },
+ "que_hacer": "Puente festivo en Tokio. Cruza el famoso paso de Shibuya, visita el templo Senso-ji en Asakusa y ve el monte Fuji desde el lago Kawaguchiko.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "Audífonos puestos y la ventanilla abierta: escala en Montreal, un vuelo larguísimo y nos vamos pa' Asia, parce.",
+  "llegada": "¿Lo pillaste? ¡Es Tokio, parce! Llegas en pleno puente festivo y todo brilla con letreros de neón.",
+  "dia1": "Primer plan: el cruce de Shibuya, donde cientos de personas atraviesan a la vez cuando cambia el semáforo.",
+  "dia2": "Al otro día, a Asakusa: el templo Senso-ji y un farol rojo gigante colgando en la puerta.",
+  "dia3": "Mañanita de tren al lago Kawaguchiko: si el cielo está despejado, el monte Fuji se refleja en el agua.",
+  "dia4": "Por la tarde, calma total en los jardines de Shinjuku Gyoen y después un plato de soba fría.",
+  "dia5": "Ya de noche, a Shinjuku: los callejoncitos de Omoide Yokocho, con faroles rojos y pinchos de yakitori a la parrilla."
+ },
+ "caption_es": {
+  "hook": "¿Tokio en 5 días aprovechando el puente festivo del Sagrado Corazón? Pilla este plan, parce.",
+  "intro": "De las callecitas de sus templos a un cruce lleno de gente y de luces.",
+  "pais": "Japón",
+  "dias": [
+   {
+    "titulo": "Cruce de Shibuya",
+    "texto": "atraviésalo cuando cambie el semáforo, junto a cientos de personas a la vez."
+   },
+   {
+    "titulo": "Senso-ji en Asakusa",
+    "texto": "pasa por la puerta del farol rojo gigante y recorre las callecitas de tiendas hasta el templo."
+   },
+   {
+    "titulo": "Monte Fuji y Kawaguchiko",
+    "texto": "toma el tren al lago y, si está despejado, mira el Fuji reflejado en el agua."
+   },
+   {
+    "titulo": "Shinjuku Gyoen y soba",
+    "texto": "descansa entre prados, estanques y árboles, y luego pide fideos soba fríos o calientes."
+   },
+   {
+    "titulo": "Noche en Shinjuku",
+    "texto": "busca un izakaya en los callejones para tomarte algo con platicos pequeños."
+   }
+  ],
+  "dato": "Tokio significa «capital del este».",
+  "epoca": "marzo a mayo y octubre a noviembre",
+  "para": "te gusta comer rico, andar en tren y caminar la ciudad",
+  "no_para": "quieres calles tranquilas cerca de los sitios famosos, sobre todo en temporada de cerezos",
+  "versus": "Seúl",
+  "hashtags": [
+   "#tokio",
+   "#japon",
+   "#quehacerentokio"
+  ]
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white airplane flying across a calm blue sky in the upper part. Far below, a generic East Asian landscape: a deep blue sea with a green coastline, forested green hills and small patchwork rice fields, no cities, no mountains with snow, no recognisable landmarks. Calm open sky in the top third.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a modern airport terminal building with big glass windows and a long white canopy, neatly trimmed small green pine trees and round bushes, early summer sunshine and clear blue sky. A wide, empty light grey sidewalk across the lower third of the picture.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The Shibuya scramble crossing in Tokyo: a big wide intersection with bold white zebra stripes crossing straight and diagonally, surrounded by tall colourful buildings with big blank glowing screens and colourful blank signboards, green traffic lights, early evening sky. The zebra crossing in the lower third is completely empty and clearly visible.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Sensō-ji temple in Asakusa, Tokyo: a big red temple gate with a giant red paper lantern hanging in its centre, a red five-storey pagoda and the red temple hall with grey curved roofs behind it, sunny blue sky. A wide, empty stone-paved path across the lower third of the picture leading to the gate.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Lake Kawaguchiko in the early morning: the snow-capped cone of Mount Fuji rising in the background and mirrored in the calm blue lake, green hills and a few green trees on the shore, clear light blue sky. A wide, empty grassy lakeside path across the lower third of the picture.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Shinjuku Gyoen garden in Tokyo in early summer: wide green lawns, a calm pond with a small curved wooden bridge, neatly shaped pine trees and blooming blue and purple hydrangea bushes, a few tall city towers far in the background, soft afternoon light. In the lower third a wide, empty gravel path, with a small low wooden bench at the far right holding a tray with a bowl of cold soba noodles.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Night in a narrow Tokyo alley full of tiny restaurants: rows of glowing red paper lanterns hanging along both sides, small wooden counters with grills sending up a little smoke, skewers of grilled chicken on the grill, warm yellow light, dark blue night sky between the low roofs. The middle of the alley in the lower third is empty and clearly visible.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Tokyo and Japan: a red five-storey pagoda on a green hill on the left, the snow-capped cone of Mount Fuji in the distance on the right, pink cherry trees in the foreground corners, bright daylight. The middle of the picture is calm open blue sky. An empty stone path in the bottom fifth."
+ }
+}
