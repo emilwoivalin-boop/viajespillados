@@ -79,5 +79,251 @@
   "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Shinjuku Gyoen garden in Tokyo in early summer: wide green lawns, a calm pond with a small curved wooden bridge, neatly shaped pine trees and blooming blue and purple hydrangea bushes, a few tall city towers far in the background, soft afternoon light. In the lower third a wide, empty gravel path, with a small low wooden bench at the far right holding a tray with a bowl of cold soba noodles.",
   "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Night in a narrow Tokyo alley full of tiny restaurants: rows of glowing red paper lanterns hanging along both sides, small wooden counters with grills sending up a little smoke, skewers of grilled chicken on the grill, warm yellow light, dark blue night sky between the low roofs. The middle of the alley in the lower third is empty and clearly visible.",
   "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Tokyo and Japan: a red five-storey pagoda on a green hill on the left, the snow-capped cone of Mount Fuji in the distance on the right, pink cherry trees in the foreground corners, bright daylight. The middle of the picture is calm open blue sky. An empty stone path in the bottom fifth."
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null,
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ]
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.8,
+    "size": 390,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.45
+     },
+     {
+      "action": "celebrate",
+      "word": "Tokio",
+      "mood": "laugh"
+     },
+     {
+      "action": "wave",
+      "word": "festivo"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": null
+  },
+  "dia1": {
+   "stick": {
+    "y": 0.84,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "point",
+      "word": "personas",
+      "mood": "wow"
+     },
+     {
+      "action": "laugh",
+      "word": "semáforo",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "action": "walk",
+     "x0": 1.1,
+     "x1": 0.25,
+     "y": 0.68,
+     "size": 250,
+     "facing": -1
+    },
+    {
+     "action": "walk",
+     "x0": -0.1,
+     "x1": 0.75,
+     "y": 0.61,
+     "size": 190,
+     "facing": 1
+    },
+    {
+     "action": "run",
+     "x0": 1.12,
+     "x1": 0.62,
+     "y": 0.76,
+     "size": 300,
+     "facing": -1
+    }
+   ],
+   "pop": {
+    "icon": "pin",
+    "word": "Shibuya",
+    "x": 0.5,
+    "y": 0.42,
+    "size": 190
+   },
+   "ambience": null
+  },
+  "dia2": {
+   "stick": {
+    "y": 0.88,
+    "size": 420,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.12,
+      "x1": 0.66
+     },
+     {
+      "action": "point",
+      "word": "farol",
+      "mood": "wow"
+     },
+     {
+      "action": "photo",
+      "word": "puerta"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "action": "walk",
+     "x0": 0.38,
+     "x1": 0.45,
+     "y": 0.68,
+     "size": 150,
+     "facing": 1
+    }
+   ],
+   "pop": {
+    "icon": "sparkle",
+    "word": "gigante",
+    "x": 0.66,
+    "y": 0.5,
+    "size": 180
+   },
+   "ambience": null,
+   "sfx": [
+    {
+     "kind": "bell",
+     "frac": 0.15
+    }
+   ]
+  },
+  "dia3": {
+   "stick": {
+    "y": 0.88,
+    "size": 410,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.15,
+      "x1": 0.4
+     },
+     {
+      "action": "point",
+      "word": "Fuji",
+      "mood": "love"
+     },
+     {
+      "action": "selfie",
+      "word": "agua"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "sun",
+    "word": "despejado",
+    "x": 0.85,
+    "y": 0.1,
+    "size": 190
+   },
+   "ambience": "birds"
+  },
+  "dia4": {
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "relax",
+      "x0": 0.3,
+      "y": 0.66,
+      "size": 330
+     },
+     {
+      "action": "eat",
+      "word": "soba",
+      "x0": 0.52,
+      "y": 0.92,
+      "size": 430,
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "birds"
+  },
+  "dia5": {
+   "stick": {
+    "y": 0.93,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.3,
+      "x1": 0.48
+     },
+     {
+      "action": "point",
+      "word": "faroles",
+      "mood": "wow"
+     },
+     {
+      "action": "eat",
+      "word": "yakitori",
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "action": "sip",
+     "x0": 0.3,
+     "y": 0.78,
+     "size": 230,
+     "facing": 1
+    },
+    {
+     "action": "sip",
+     "x0": 0.7,
+     "y": 0.78,
+     "size": 230,
+     "facing": -1,
+     "speed": 0.9
+    }
+   ],
+   "pop": null,
+   "ambience": "crickets",
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.7
+    }
+   ]
+  }
  }
 }

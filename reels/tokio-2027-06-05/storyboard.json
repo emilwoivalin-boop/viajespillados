@@ -44,7 +44,12 @@
    "pops": [],
    "ambience": [],
    "crowd": [],
-   "sfx": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ],
    "steps": false,
    "action_sfx": true
   },
@@ -56,7 +61,25 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.8,
+    "size": 390,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.45
+     },
+     {
+      "action": "celebrate",
+      "word": "Tokio",
+      "mood": "laugh"
+     },
+     {
+      "action": "wave",
+      "word": "festivo"
+     }
+    ]
    },
    "pops": [],
    "ambience": [],
@@ -73,11 +96,63 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.84,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "point",
+      "word": "personas",
+      "mood": "wow"
+     },
+     {
+      "action": "laugh",
+      "word": "semáforo",
+      "mood": "laugh"
+     }
+    ]
    },
-   "pops": [],
+   "pops": [
+    {
+     "icon": "pin",
+     "word": "Shibuya",
+     "x": 0.5,
+     "y": 0.42,
+     "size": 190
+    }
+   ],
    "ambience": [],
-   "crowd": [],
+   "crowd": [
+    {
+     "action": "walk",
+     "x0": 1.1,
+     "x1": 0.25,
+     "y": 0.68,
+     "size": 250,
+     "facing": -1
+    },
+    {
+     "action": "walk",
+     "x0": -0.1,
+     "x1": 0.75,
+     "y": 0.61,
+     "size": 190,
+     "facing": 1
+    },
+    {
+     "action": "run",
+     "x0": 1.12,
+     "x1": 0.62,
+     "y": 0.76,
+     "size": 300,
+     "facing": -1
+    }
+   ],
    "sfx": [],
    "steps": false,
    "action_sfx": true
@@ -90,12 +165,52 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.88,
+    "size": 420,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.12,
+      "x1": 0.66
+     },
+     {
+      "action": "point",
+      "word": "farol",
+      "mood": "wow"
+     },
+     {
+      "action": "photo",
+      "word": "puerta"
+     }
+    ]
    },
-   "pops": [],
+   "pops": [
+    {
+     "icon": "sparkle",
+     "word": "gigante",
+     "x": 0.66,
+     "y": 0.5,
+     "size": 180
+    }
+   ],
    "ambience": [],
-   "crowd": [],
-   "sfx": [],
+   "crowd": [
+    {
+     "action": "walk",
+     "x0": 0.38,
+     "x1": 0.45,
+     "y": 0.68,
+     "size": 150,
+     "facing": 1
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "frac": 0.15
+    }
+   ],
    "steps": false,
    "action_sfx": true
   },
@@ -107,14 +222,42 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.88,
+    "size": 410,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.15,
+      "x1": 0.4
+     },
+     {
+      "action": "point",
+      "word": "Fuji",
+      "mood": "love"
+     },
+     {
+      "action": "selfie",
+      "word": "agua"
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
+   "pops": [
+    {
+     "icon": "sun",
+     "word": "despejado",
+     "x": 0.85,
+     "y": 0.1,
+     "size": 190
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Por la tarde, calma total en los jardines de Shinjuku Gyoen y después un plato de soba fría.",
@@ -124,14 +267,32 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "facing": 1,
+    "beats": [
+     {
+      "action": "relax",
+      "x0": 0.3,
+      "y": 0.66,
+      "size": 330
+     },
+     {
+      "action": "eat",
+      "word": "soba",
+      "x0": 0.52,
+      "y": 0.92,
+      "size": 430,
+      "mood": "love"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Ya de noche, a Shinjuku: los callejoncitos de Omoide Yokocho, con faroles rojos y pinchos de yakitori a la parrilla.",
@@ -141,14 +302,56 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.93,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.3,
+      "x1": 0.48
+     },
+     {
+      "action": "point",
+      "word": "faroles",
+      "mood": "wow"
+     },
+     {
+      "action": "eat",
+      "word": "yakitori",
+      "mood": "love"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
-   "crowd": [],
-   "sfx": [],
+   "ambience": [
+    "crickets"
+   ],
+   "crowd": [
+    {
+     "action": "sip",
+     "x0": 0.3,
+     "y": 0.78,
+     "size": 230,
+     "facing": 1
+    },
+    {
+     "action": "sip",
+     "x0": 0.7,
+     "y": 0.78,
+     "size": 230,
+     "facing": -1,
+     "speed": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.7
+    }
+   ],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "El viernes aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cuatro días libres!",
