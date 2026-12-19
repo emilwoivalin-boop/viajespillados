@@ -1526,6 +1526,18 @@
       "published_at": "2026-12-18 12:42",
       "carousel": true,
       "captura": false
+    },
+    {
+      "id": "tokio-2026-12-18-3975672",
+      "destino": "Tokio",
+      "precio": 3975672,
+      "sheet_row": 168,
+      "media_id": "18103878005414649",
+      "permalink": "https://www.instagram.com/p/DhHNkqBGzjH/",
+      "image": "https://viajespillados.com/instagram/img/tokio-2026-12-18-3975672.jpg",
+      "published_at": "2026-12-18 21:04",
+      "carousel": false,
+      "captura": false
     }
   ]
 }
