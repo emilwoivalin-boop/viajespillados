@@ -403,5 +403,11 @@
   "drive_folder_id": "",
   "note": "destino nuevo (el único destino nuevo con ida y vuelta). Sin fila coincidente en el Price log. 5–11 jun 2027, 7 días, 4 días libres (no había otra opción nueva con 0–1). 2 escalas con Air Canada (escala larga en Montreal). Ocasión: puente festivo del Sagrado Corazón (7 jun). Sin compañera de viaje. Imágenes Picsart: 8/8 bien a la primera.",
   "permalink": "https://www.instagram.com/reel/DhGW7zNJzY-/"
+ },
+ "2026-12-19": {
+  "id": "bali-2027-03-01",
+  "destino": "Bali",
+  "kind": "facts",
+  "status": "rendering"
  }
 }
