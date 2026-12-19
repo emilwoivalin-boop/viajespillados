@@ -1538,6 +1538,30 @@
       "published_at": "2026-12-18 21:04",
       "carousel": false,
       "captura": false
+    },
+    {
+      "id": "santiago-de-chile-2026-12-19-1075409",
+      "destino": "Santiago de Chile",
+      "precio": 1075409,
+      "sheet_row": 166,
+      "media_id": "18122381027611166",
+      "permalink": "https://www.instagram.com/p/DhIzrY7kZs6/",
+      "image": "https://viajespillados.com/instagram/img/santiago-de-chile-2026-12-19-1075409.jpg",
+      "published_at": "2026-12-19 11:56",
+      "carousel": true,
+      "captura": false
+    },
+    {
+      "id": "la-habana-2026-12-19-657955",
+      "destino": "La Habana",
+      "precio": 657955,
+      "sheet_row": 169,
+      "media_id": "18122381027611166",
+      "permalink": "https://www.instagram.com/p/DhIzrY7kZs6/",
+      "image": "https://viajespillados.com/instagram/img/la-habana-2026-12-19-657955.jpg",
+      "published_at": "2026-12-19 11:56",
+      "carousel": true,
+      "captura": false
     }
   ]
 }
