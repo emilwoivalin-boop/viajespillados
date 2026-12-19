@@ -1,153 +1,132 @@
 {
- "fecha": "2026-12-18",
- "generado": "2026-12-18 05:10",
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19 01:07",
  "ofertas": [
   {
-   "row": 166,
-   "destino": "Santiago de Chile",
-   "precio_oferta": 1075409,
-   "fechas": "2027-03-13/2027-03-20",
+   "row": 169,
+   "destino": "La Habana",
+   "precio_oferta": 657955,
+   "fechas": "2027-05-01/2027-05-08",
    "dias_libres": 5,
    "en_vivo": {
-    "precio": 1186960,
+    "precio": 657955,
     "aerolineas": [
-     "JetSMART"
+     "Wingo"
     ],
     "escalas": 0,
-    "duracion_min": 358,
+    "duracion_min": 217,
     "escalas_detalle": [],
-    "salida": "2027-03-13T16:10"
+    "salida": "2027-05-01T04:35"
    },
    "alternativa": null,
    "busquedas": 3
   },
   {
-   "row": 167,
-   "destino": "Bali",
-   "precio_oferta": 5533420,
-   "fechas": "2027-03-01/2027-03-10",
-   "dias_libres": 8,
+   "row": 170,
+   "destino": "Montego Bay",
+   "precio_oferta": 860079,
+   "fechas": "2027-04-12/2027-04-18",
+   "dias_libres": 5,
    "en_vivo": {
-    "precio": 5533420,
+    "precio": 858496,
     "aerolineas": [
-     "Avianca",
-     "Etihad"
+     "Wingo"
     ],
-    "escalas": 2,
-    "duracion_min": 2375,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional John F. Kennedy",
-      "aeropuerto": "JFK",
-      "min": 545,
-      "noche": false,
-      "raw": {
-       "duration": 545
-      }
-     },
-     {
-      "ciudad": "Zayed International Airport",
-      "aeropuerto": "AUH",
-      "min": 150,
-      "noche": false,
-      "raw": {
-       "duration": 150
-      }
-     }
-    ],
-    "salida": "2027-03-01T07:00"
+    "escalas": 0,
+    "duracion_min": 168,
+    "escalas_detalle": [],
+    "salida": "2027-04-12T15:40"
    },
-   "alternativa": {
-    "fechas": "2027-02-27/2027-03-08",
-    "dias_libres": 6,
-    "precio": 5707280,
-    "aerolineas": [
-     "Avianca",
-     "Etihad"
-    ],
-    "escalas": 2,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional Toronto Pearson",
-      "aeropuerto": "YYZ",
-      "min": 480,
-      "noche": false,
-      "raw": {
-       "duration": 480
-      }
-     },
-     {
-      "ciudad": "Zayed International Airport",
-      "aeropuerto": "AUH",
-      "min": 590,
-      "noche": false,
-      "raw": {
-       "duration": 590
-      }
-     }
-    ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20DPS%20from%20BOG%20on%202027-02-27%20through%202027-03-08&curr=COP&hl=es-419"
-   },
+   "alternativa": null,
    "busquedas": 7
   },
   {
-   "row": 168,
-   "destino": "Tokio",
-   "precio_oferta": 3975672,
-   "fechas": "2027-01-18/2027-01-25",
-   "dias_libres": 6,
+   "row": 171,
+   "destino": "Cancún",
+   "precio_oferta": 966119,
+   "fechas": "2027-06-04/2027-06-13",
+   "dias_libres": 4,
    "en_vivo": {
-    "precio": 3975672,
+    "precio": 961189,
     "aerolineas": [
-     "Air Canada"
-    ],
-    "escalas": 2,
-    "duracion_min": 2490,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional Toronto Pearson",
-      "aeropuerto": "YYZ",
-      "min": 335,
-      "noche": false,
-      "raw": {
-       "duration": 335
-      }
-     },
-     {
-      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
-      "aeropuerto": "YUL",
-      "min": 880,
-      "noche": false,
-      "raw": {
-       "duration": 880
-      }
-     }
-    ],
-    "salida": "2027-01-18T09:00"
-   },
-   "alternativa": {
-    "fechas": "2027-01-19/2027-01-25",
-    "dias_libres": 5,
-    "precio": 3975672,
-    "aerolineas": [
-     "Air Canada"
+     "Viva"
     ],
     "escalas": 1,
+    "duracion_min": 590,
     "escalas_detalle": [
      {
-      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
-      "aeropuerto": "YUL",
-      "min": 1295,
+      "ciudad": "Aeropuerto Internacional Felipe Ángeles",
+      "aeropuerto": "NLU",
+      "min": 179,
       "noche": false,
       "raw": {
-       "duration": 1295
+       "duration": 179
       }
      }
     ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20NRT%20from%20BOG%20on%202027-01-19%20through%202027-01-25&curr=COP&hl=es-419"
+    "salida": "2027-06-04T02:00"
    },
+   "alternativa": null,
+   "busquedas": 1
+  },
+  {
+   "row": 172,
+   "destino": "Barranquilla",
+   "precio_oferta": 168164,
+   "fechas": "2027-01-27/2027-02-03",
+   "dias_libres": 6,
+   "en_vivo": {
+    "precio": 261790,
+    "aerolineas": [
+     "JetSMART"
+    ],
+    "escalas": 1,
+    "duracion_min": 215,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional José María Córdova",
+      "aeropuerto": "MDE",
+      "min": 64,
+      "noche": false,
+      "raw": {
+       "duration": 64
+      }
+     }
+    ],
+    "salida": "2027-01-27T10:25"
+   },
+   "alternativa": null,
    "busquedas": 9
+  },
+  {
+   "row": 173,
+   "destino": "Santa Marta",
+   "precio_oferta": 249917,
+   "fechas": "2027-02-14/2027-02-21",
+   "dias_libres": 5,
+   "en_vivo": {
+    "precio": 295280,
+    "aerolineas": [
+     "JetSMART"
+    ],
+    "escalas": 0,
+    "duracion_min": 97,
+    "escalas_detalle": [],
+    "salida": "2027-02-14T19:45"
+   },
+   "alternativa": {
+    "fechas": "2027-02-12/2027-02-18",
+    "dias_libres": 4,
+    "precio": 306110,
+    "aerolineas": [
+     "JetSMART"
+    ],
+    "escalas": 0,
+    "escalas_detalle": [],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20SMR%20from%20BOG%20on%202027-02-12%20through%202027-02-18&curr=COP&hl=es-419"
+   },
+   "busquedas": 2
   }
  ],
- "busquedas_total": 19
+ "busquedas_total": 22
 }
