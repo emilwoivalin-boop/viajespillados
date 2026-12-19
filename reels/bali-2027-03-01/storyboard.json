@@ -1,181 +1,186 @@
 {
- "id": "bali-2027-03-01",
- "lang": "es",
- "city": "Bali",
- "country": "IDN",
- "place": "Bali, Indonesia",
- "voice": "es-CO-GonzaloNeural",
- "rate": "+35%",
- "cover_q": "¿Aquí hasta el aeropuerto cierra un día entero?",
- "facts": [
-  {
-   "text": "¿Sabías que en Nyepi, el Año Nuevo balinés, toda la isla se queda en silencio 24 horas? ¡Hasta el aeropuerto cierra!",
-   "stickers": [
+  "id": "bali-2027-03-01",
+  "lang": "es",
+  "city": "Bali",
+  "country": "IDN",
+  "place": "Bali, Indonesia",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "+35%",
+  "cover_q": "¿Aquí hasta el aeropuerto cierra un día entero?",
+  "facts": [
     {
-     "emoji": "💡",
-     "x": 0.27,
-     "y": 0.38,
-     "size": 220,
-     "at": "silencio",
-     "sfx": "pop"
-    }
-   ],
-   "stat": {
-    "big": "24 horas",
-    "small": "de silencio total",
-    "at": "24",
-    "x": 0.62,
-    "y": 0.32,
-    "count": false,
-    "drumroll": false,
-    "sfx": "ding"
-   },
-   "stick": {
-    "beats": [
-     {
-      "action": "teach_walk",
-      "x0": -0.15,
-      "x1": 0.17,
-      "t": 0
-     },
-     {
-      "action": "teach",
-      "t": 2.4
-     }
-    ]
-   },
-   "source": "https://en.wikipedia.org/wiki/Nyepi"
-  },
-  {
-   "text": "El templo Tanah Lot está sobre una roca en el mar: con marea alta queda rodeado de agua y solo llegas caminando con marea baja.",
-   "lat": -8.6212,
-   "lon": 115.0868,
-   "view": 1200,
-   "label": "Tanah Lot",
-   "photo": "File:Tanah Lot, Bali, Indonesia, 20220827 1008 1159.jpg",
-   "stick": {
-    "beats": [
-     {
-      "action": "tap",
-      "t": 0
-     },
-     {
-      "action": "teach",
-      "t": 2.0
-     }
-    ]
-   },
-   "source": "https://en.wikipedia.org/wiki/Tanah_Lot"
-  },
-  {
-   "text": "Indonesia es el país con más musulmanes del mundo, pero en Bali casi nueve de cada diez personas son hindúes.",
-   "stickers": [
-    {
-     "emoji": "🎭",
-     "x": 0.5,
-     "y": 0.45,
-     "size": 290,
-     "at": "hindúes",
-     "sfx": "sparkle"
-    }
-   ],
-   "stat": {
-    "big": "9 de 10",
-    "small": "balineses son hindúes",
-    "at": "nueve",
-    "y": 0.3,
-    "count": false,
-    "drumroll": true,
-    "sfx": "ding"
-   },
-   "stick": {
-    "beats": [
-     {
-      "action": "swing",
-      "t": 0
-     },
-     {
-      "action": "teach",
-      "t": 2.0
-     }
-    ]
-   },
-   "source": "https://en.wikipedia.org/wiki/Balinese_Hinduism"
-  },
-  {
-   "text": "Las terrazas de arroz se riegan con el subak, un sistema de canales del siglo nueve que es Patrimonio de la UNESCO desde 2012.",
-   "lat": -8.4121,
-   "lon": 115.5873,
-   "view": 1400,
-   "label": "Tirta Gangga",
-   "photo": "File:Rice terraces, Rice fields, Tirta Gangga, Bali.jpg",
-   "stick": {
-    "beats": [
-     {
-      "action": "knock",
-      "t": 0
-     },
-     {
-      "action": "teach",
-      "t": 1.7
-     }
-    ]
-   },
-   "source": "https://whc.unesco.org/en/list/1194"
-  },
-  {
-   "text": "Y los nombres se repiten: al primer hijo le dicen Wayan, al segundo Made, al tercero Nyoman y al cuarto Ketut.",
-   "stickers": [
-    {
-     "emoji": "💬",
-     "x": 0.3,
-     "y": 0.47,
-     "size": 250,
-     "at": "Wayan",
-     "sfx": "pop"
+      "text": "¿Sabías que en Nyepi, el Año Nuevo balinés, toda la isla se queda en silencio 24 horas? ¡Hasta el aeropuerto cierra!",
+      "stickers": [
+        {
+          "emoji": "💡",
+          "x": 0.27,
+          "y": 0.38,
+          "size": 220,
+          "at": "silencio",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "24 horas",
+        "small": "de silencio total",
+        "at": "24",
+        "x": 0.62,
+        "y": 0.32,
+        "count": false,
+        "drumroll": false,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "teach_walk",
+            "x0": -0.15,
+            "x1": 0.17,
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.4
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Nyepi"
     },
     {
-     "emoji": "📜",
-     "x": 0.74,
-     "y": 0.5,
-     "size": 220,
-     "at": "Ketut",
-     "sfx": "boing"
+      "text": "El templo Tanah Lot está sobre una roca en el mar: con marea alta queda rodeado de agua y solo llegas caminando con marea baja.",
+      "lat": -8.6212,
+      "lon": 115.0868,
+      "view": 1200,
+      "label": "Tanah Lot",
+      "photo": "File:Tanah Lot, Bali, Indonesia, 20220827 1008 1159.jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "tap",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Tanah_Lot"
+    },
+    {
+      "text": "Indonesia es el país con más musulmanes del mundo, pero en Bali casi nueve de cada diez personas son hindúes.",
+      "stickers": [
+        {
+          "emoji": "🎭",
+          "x": 0.5,
+          "y": 0.45,
+          "size": 290,
+          "at": "hindúes",
+          "sfx": "sparkle"
+        }
+      ],
+      "stat": {
+        "big": "9 de 10",
+        "small": "balineses son hindúes",
+        "at": "nueve",
+        "y": 0.3,
+        "count": false,
+        "drumroll": true,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "swing",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Balinese_Hinduism"
+    },
+    {
+      "text": "Las terrazas de arroz se riegan con el subak, un sistema de canales del siglo nueve que es Patrimonio de la UNESCO desde 2012.",
+      "lat": -8.4121,
+      "lon": 115.5873,
+      "view": 1400,
+      "label": "Tirta Gangga",
+      "photo": "File:Rice terraces, Rice fields, Tirta Gangga, Bali.jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "knock",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.7
+          }
+        ]
+      },
+      "source": "https://whc.unesco.org/en/list/1194"
+    },
+    {
+      "text": "Y los nombres se repiten: al primer hijo le dicen Wayan, al segundo Made, al tercero Nyoman y al cuarto Ketut.",
+      "stickers": [
+        {
+          "emoji": "💬",
+          "x": 0.3,
+          "y": 0.47,
+          "size": 250,
+          "at": "Wayan",
+          "sfx": "pop"
+        },
+        {
+          "emoji": "📜",
+          "x": 0.74,
+          "y": 0.5,
+          "size": 220,
+          "at": "Ketut",
+          "sfx": "boing"
+        }
+      ],
+      "stat": {
+        "big": "4",
+        "small": "nombres por orden de nacimiento",
+        "at": "cuarto",
+        "y": 0.3,
+        "count": false,
+        "drumroll": false,
+        "sfx": "tada"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "celebrate",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.6
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Balinese_name"
     }
-   ],
-   "stat": {
-    "big": "4",
-    "small": "nombres por orden de nacimiento",
-    "at": "cuarto",
-    "y": 0.3,
-    "count": false,
-    "drumroll": false,
-    "sfx": "tada"
-   },
-   "stick": {
-    "beats": [
-     {
-      "action": "celebrate",
-      "t": 0
-     },
-     {
-      "action": "teach",
-      "t": 1.6
-     }
-    ]
-   },
-   "source": "https://en.wikipedia.org/wiki/Balinese_name"
-  }
- ],
- "end": {
-  "text": "",
-  "stick": {
-   "action": "wave",
-   "x0": 0.5,
-   "y": 0.86,
-   "size": 330
+  ],
+  "end": {
+    "text": "",
+    "stick": {
+      "action": "wave",
+      "x0": 0.5,
+      "y": 0.86,
+      "size": 330
+    },
+    "title": "Datos de Bali"
   },
-  "title": "Datos de Bali"
- },
- "caption": "5 datos de Bali que seguro no sabías 📍\n\n1. En Nyepi, el Año Nuevo balinés, la isla calla 24 horas y cierra el aeropuerto\n2. Al templo Tanah Lot solo llegas caminando con marea baja\n3. Casi nueve de cada diez balineses son hindúes\n4. El subak, riego de terrazas del siglo IX, es Patrimonio UNESCO\n5. Wayan, Made, Nyoman y Ketut: los nombres según el orden de nacimiento\n\n¿Cuál te sorprendió más? ✈️\n\n#datoscuriosos #viajespillados #bali #indonesia #asia"
+  "caption": "5 datos de Bali que seguro no sabías 📍\n\n1. En Nyepi, el Año Nuevo balinés, la isla calla 24 horas y cierra el aeropuerto\n2. Al templo Tanah Lot solo llegas caminando con marea baja\n3. Casi nueve de cada diez balineses son hindúes\n4. El subak, riego de terrazas del siglo IX, es Patrimonio UNESCO\n5. Wayan, Made, Nyoman y Ketut: los nombres según el orden de nacimiento\n\n¿Cuál te sorprendió más? ✈️\n\n#datoscuriosos #viajespillados #bali #indonesia #asia",
+  "end_extras": {
+    "captura": "https://drive.google.com/file/d/1h96E1NmKrsp9UYetralQH13EzBJy4NYo/view",
+    "price": 5533420,
+    "shots": 1
+  }
 }
