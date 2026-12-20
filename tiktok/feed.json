@@ -1,5 +1,21 @@
 [
  {
+  "kind": "video",
+  "title": "Reel: puerto-vallarta-2027-04-29",
+  "files": [
+   "reels/puerto-vallarta-2027-04-29/reel.mp4",
+   "reels/puerto-vallarta-2027-04-29/cover_ig.jpg"
+  ],
+  "caption": "¿Adivinas el destino? 🤔 Tres pistas, y la respuesta está al final del video.\n\n¿Le atinaste? Cuéntanos en los comentarios 👇\n\nVuelos baratos desde Bogotá en viajespillados.com (link en la bio).\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #adivinaeldestino #viajarbarato",
+  "yt_title": "¿Adivinas el destino? 🤔 3 pistas",
+  "instagram": "https://www.instagram.com/reel/DhLd9FUNzIl/",
+  "at": "2026-12-20 12:45",
+  "id": "video-2026-12-20 12:45",
+  "destinos": [
+   "Puerto Vallarta"
+  ]
+ },
+ {
   "kind": "photos",
   "title": "Ofertas: Montego Bay, Cancún",
   "files": [
@@ -954,21 +970,6 @@
   "destinos": [
    "San Andrés",
    "Pasto"
-  ]
- },
- {
-  "kind": "photos",
-  "title": "Ofertas: Santo Domingo",
-  "files": [
-   "instagram/img/santo-domingo-2026-11-24-1072088.jpg"
-  ],
-  "caption": "📍 Santo Domingo, República Dominicana\n\nCamina por la Zona Colonial, baja a las cuevas de Los Tres Ojos y escápate a la playa de Boca Chica.\n\n💡 Dato: Revisa si el vuelo tiene escala y cuánto dura antes de reservar.\n\n¿Con quién irías? 👇\nVuelos baratos desde Bogotá en viajespillados.com ✈️\n\n#santodomingo #republicadominicana #viajes #quehacer #viajespillados",
-  "yt_title": "Qué hacer en Santo Domingo, República Dominicana ✈️",
-  "instagram": "https://www.instagram.com/p/DgJxsfvlYll/",
-  "at": "2026-11-25 00:26",
-  "id": "photos-2026-11-25 00:26",
-  "destinos": [
-   "Santo Domingo"
   ]
  }
 ]
