@@ -1,0 +1,62 @@
+{
+ "answer": "Puerto Vallarta",
+ "clues": [
+  {
+   "text": "aquí brindan con raicilla, una prima del mezcal hecha con agave de la sierra cercana.",
+   "stickers": [
+    {
+     "emoji": "🥃",
+     "at": "raicilla",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 240
+    },
+    {
+     "emoji": "🌵",
+     "at": "agave",
+     "x": 0.72,
+     "y": 0.5,
+     "size": 230
+    }
+   ]
+  },
+  {
+   "text": "a su enorme bahía llegan ballenas jorobadas cada invierno, y su malecón está lleno de esculturas.",
+   "stickers": [
+    {
+     "emoji": "🐋",
+     "at": "ballenas",
+     "x": 0.3,
+     "y": 0.46,
+     "size": 250
+    },
+    {
+     "emoji": "🗿",
+     "at": "esculturas",
+     "x": 0.72,
+     "y": 0.52,
+     "size": 220
+    }
+   ]
+  },
+  {
+   "text": "queda en la costa del Pacífico de México, y en su malecón brilla una iglesia con corona.",
+   "stickers": [
+    {
+     "emoji": "🇲🇽",
+     "at": "México",
+     "x": 0.28,
+     "y": 0.45,
+     "size": 240
+    },
+    {
+     "emoji": "👑",
+     "at": "corona",
+     "x": 0.72,
+     "y": 0.5,
+     "size": 240
+    }
+   ]
+  }
+ ]
+}
