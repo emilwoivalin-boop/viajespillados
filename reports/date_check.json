@@ -1,132 +1,105 @@
 {
- "fecha": "2026-12-19",
- "generado": "2026-12-19 01:07",
+ "fecha": "2026-12-20",
+ "generado": "2026-12-20 01:10",
  "ofertas": [
   {
-   "row": 169,
-   "destino": "La Habana",
-   "precio_oferta": 657955,
-   "fechas": "2027-05-01/2027-05-08",
-   "dias_libres": 5,
-   "en_vivo": {
-    "precio": 657955,
-    "aerolineas": [
-     "Wingo"
-    ],
-    "escalas": 0,
-    "duracion_min": 217,
-    "escalas_detalle": [],
-    "salida": "2027-05-01T04:35"
-   },
-   "alternativa": null,
-   "busquedas": 3
-  },
-  {
-   "row": 170,
-   "destino": "Montego Bay",
-   "precio_oferta": 860079,
-   "fechas": "2027-04-12/2027-04-18",
-   "dias_libres": 5,
-   "en_vivo": {
-    "precio": 858496,
-    "aerolineas": [
-     "Wingo"
-    ],
-    "escalas": 0,
-    "duracion_min": 168,
-    "escalas_detalle": [],
-    "salida": "2027-04-12T15:40"
-   },
-   "alternativa": null,
-   "busquedas": 7
-  },
-  {
-   "row": 171,
-   "destino": "Cancún",
-   "precio_oferta": 966119,
-   "fechas": "2027-06-04/2027-06-13",
+   "row": 174,
+   "destino": "Puerto Vallarta",
+   "precio_oferta": 1005777,
+   "fechas": "2027-04-16/2027-04-22",
    "dias_libres": 4,
    "en_vivo": {
-    "precio": 961189,
+    "precio": 1005777,
     "aerolineas": [
      "Viva"
     ],
     "escalas": 1,
-    "duracion_min": 590,
+    "duracion_min": 543,
     "escalas_detalle": [
      {
       "ciudad": "Aeropuerto Internacional Felipe Ángeles",
       "aeropuerto": "NLU",
-      "min": 179,
+      "min": 176,
       "noche": false,
       "raw": {
-       "duration": 179
+       "duration": 176
       }
      }
     ],
-    "salida": "2027-06-04T02:00"
-   },
-   "alternativa": null,
-   "busquedas": 1
-  },
-  {
-   "row": 172,
-   "destino": "Barranquilla",
-   "precio_oferta": 168164,
-   "fechas": "2027-01-27/2027-02-03",
-   "dias_libres": 6,
-   "en_vivo": {
-    "precio": 261790,
-    "aerolineas": [
-     "JetSMART"
-    ],
-    "escalas": 1,
-    "duracion_min": 215,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional José María Córdova",
-      "aeropuerto": "MDE",
-      "min": 64,
-      "noche": false,
-      "raw": {
-       "duration": 64
-      }
-     }
-    ],
-    "salida": "2027-01-27T10:25"
-   },
-   "alternativa": null,
-   "busquedas": 9
-  },
-  {
-   "row": 173,
-   "destino": "Santa Marta",
-   "precio_oferta": 249917,
-   "fechas": "2027-02-14/2027-02-21",
-   "dias_libres": 5,
-   "en_vivo": {
-    "precio": 295280,
-    "aerolineas": [
-     "JetSMART"
-    ],
-    "escalas": 0,
-    "duracion_min": 97,
-    "escalas_detalle": [],
-    "salida": "2027-02-14T19:45"
+    "salida": "2027-04-16T02:10"
    },
    "alternativa": {
-    "fechas": "2027-02-12/2027-02-18",
-    "dias_libres": 4,
-    "precio": 306110,
+    "fechas": "2027-04-16/2027-04-21",
+    "dias_libres": 3,
+    "precio": 1005777,
     "aerolineas": [
-     "JetSMART"
+     "Viva"
     ],
-    "escalas": 0,
-    "escalas_detalle": [],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20SMR%20from%20BOG%20on%202027-02-12%20through%202027-02-18&curr=COP&hl=es-419"
+    "escalas": 1,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Felipe Ángeles",
+      "aeropuerto": "NLU",
+      "min": 176,
+      "noche": false,
+      "raw": {
+       "duration": 176
+      }
+     }
+    ],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20PVR%20from%20BOG%20on%202027-04-16%20through%202027-04-21&curr=COP&hl=es-419"
+   },
+   "busquedas": 2
+  },
+  {
+   "row": 175,
+   "destino": "Madrid",
+   "precio_oferta": 2761347,
+   "fechas": "2027-02-09/2027-02-23",
+   "dias_libres": 11,
+   "en_vivo": {
+    "precio": 2896952,
+    "aerolineas": [
+     "Air Canada"
+    ],
+    "escalas": 1,
+    "duracion_min": 1020,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
+      "aeropuerto": "YUL",
+      "min": 225,
+      "noche": false,
+      "raw": {
+       "duration": 225
+      }
+     }
+    ],
+    "salida": "2027-02-09T09:00"
+   },
+   "alternativa": {
+    "fechas": "2027-02-12/2027-02-25",
+    "dias_libres": 9,
+    "precio": 2896952,
+    "aerolineas": [
+     "Air Canada"
+    ],
+    "escalas": 1,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
+      "aeropuerto": "YUL",
+      "min": 225,
+      "noche": false,
+      "raw": {
+       "duration": 225
+      }
+     }
+    ],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MAD%20from%20BOG%20on%202027-02-12%20through%202027-02-25&curr=COP&hl=es-419"
    },
    "busquedas": 2
   }
  ],
- "busquedas_total": 22
+ "busquedas_total": 4
 }
