@@ -1,20 +1,8 @@
 {
- "fecha": "2026-12-20",
- "generado": "2026-12-20 01:04",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 01:00",
  "marker": "824451",
  "links": [
-  {
-   "row": 161,
-   "destino": "Montego Bay",
-   "precio_oferta": 545185,
-   "resultado": "sin precio"
-  },
-  {
-   "row": 162,
-   "destino": "Singapur",
-   "precio_oferta": 5721030,
-   "resultado": "sin precio"
-  },
   {
    "row": 164,
    "destino": "Bucaramanga",
@@ -60,28 +48,17 @@
   {
    "row": 174,
    "destino": "Puerto Vallarta",
-   "precio_oferta": 1005777,
+   "precio_oferta": 1004552,
+   "resultado": "sin precio"
+  },
+  {
+   "row": 175,
+   "destino": "Madrid",
+   "precio_oferta": 2762358,
    "resultado": "sin precio"
   }
  ],
  "deals": [
-  {
-   "destino_iata": "CUR",
-   "precio": 1279831,
-   "ida": "2027-01-27T10:25",
-   "vuelta": "2027-02-03T18:32",
-   "escalas_ida": 1,
-   "escalas_vuelta": 1,
-   "aerolinea": "JetSMART",
-   "aerolinea_iata": "JA",
-   "duracion_ida_min": 185,
-   "duracion_vuelta_min": 173,
-   "buscado": "2026-12-18",
-   "link_aviasales": "https://www.aviasales.com/search/BOG2701CUR03021?t=P518010455001801070040000349BOGMDECUR18016795201801690500000243CURMDEBOG_efda4aaa686179b3c26300e5ed6b1927_31025&search_date=18122026&expected_price_uuid=01a289ac-918e-8040-a064-31da78994329&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=M_SZNoqxZXiC1YqpkXECow&expected_price_source=share&expected_price_currency=cop&expected_price=1279831&marker=824451",
-   "mediana_cache": 1858500,
-   "bajo_mediana": 0.311,
-   "precios_en_cache": 9
-  },
   {
    "destino_iata": "NYC",
    "precio": 1579235,
@@ -100,21 +77,21 @@
    "precios_en_cache": 6
   },
   {
-   "destino_iata": "MAD",
-   "precio": 2761347,
-   "ida": "2027-02-09T09:00",
-   "vuelta": "2027-02-23T13:25",
-   "escalas_ida": 1,
-   "escalas_vuelta": 1,
-   "aerolinea": "Air Canada",
-   "aerolinea_iata": "AC",
-   "duracion_ida_min": 795,
-   "duracion_vuelta_min": 870,
-   "buscado": "2026-12-20",
-   "link_aviasales": "https://www.aviasales.com/search/BOG0902MAD23021?t=AC18021636001802246400001020BOGYULMAD18033891001803446400001315MADYULBOG_f50440695a949cae83f4757b475e878f_66217&search_date=20122026&expected_price_uuid=01a291c0-03b0-8040-aca3-ff99a0159218&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tkLUjJZR0seLd-ztkbSy8w&expected_price_source=share&expected_price_currency=cop&expected_price=2761347&marker=824451",
-   "mediana_cache": 3531885,
-   "bajo_mediana": 0.218,
-   "precios_en_cache": 15
+   "destino_iata": "CTG",
+   "precio": 260426,
+   "ida": "2027-02-01T19:45",
+   "vuelta": "2027-02-04T06:59",
+   "escalas_ida": 0,
+   "escalas_vuelta": 0,
+   "aerolinea": "JetSMART",
+   "aerolinea_iata": "JA",
+   "duracion_ida_min": 97,
+   "duracion_vuelta_min": 96,
+   "buscado": "2026-12-19",
+   "link_aviasales": "https://www.aviasales.com/search/BOG0102CTG04021?t=JA18015111001801516920000097BOGCTG18017243401801730100000096CTGBOG_dddb529681cc30b1b5391103d19be656_6245&search_date=19122026&expected_price_uuid=01a28e0f-c28e-8031-2eb6-b000d46cd63a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EMHmEaUKezZ7pCbi5njvTA&expected_price_source=share&expected_price_currency=cop&expected_price=260426&marker=824451",
+   "mediana_cache": 344588,
+   "bajo_mediana": 0.244,
+   "precios_en_cache": 19
   },
   {
    "destino_iata": "PEI",
@@ -134,21 +111,21 @@
    "precios_en_cache": 6
   },
   {
-   "destino_iata": "CTG",
-   "precio": 247046,
-   "ida": "2027-01-25T16:05",
-   "vuelta": "2027-01-29T06:24",
-   "escalas_ida": 0,
-   "escalas_vuelta": 0,
+   "destino_iata": "BUE",
+   "precio": 1899264,
+   "ida": "2027-04-03T12:10",
+   "vuelta": "2027-04-10T15:24",
+   "escalas_ida": 2,
+   "escalas_vuelta": 3,
    "aerolinea": "JetSMART",
    "aerolinea_iata": "JA",
-   "duracion_ida_min": 97,
-   "duracion_vuelta_min": 96,
-   "buscado": "2026-12-18",
-   "link_aviasales": "https://www.aviasales.com/search/BOG2501CTG29011?t=JA18008931001800898920000097BOGCTG18012038401801209600000096CTGBOG_4706566055c0654aeefeb4c3bc7a50b0_5976&search_date=18122026&expected_price_uuid=01a28a1d-fa3e-8040-66c3-a811d565bd5d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gdgAbWUX-waYGY2IkBEQaQ&expected_price_source=share&expected_price_currency=cop&expected_price=247046&marker=824451",
-   "mediana_cache": 302711,
-   "bajo_mediana": 0.184,
-   "precios_en_cache": 17
+   "duracion_ida_min": 571,
+   "duracion_vuelta_min": 604,
+   "buscado": "2026-12-20",
+   "link_aviasales": "https://www.aviasales.com/search/BOG0304BUE10041?t=JA18067542001806825600001070BOGMDESCLAEP18073706401807525500002701EZEMDZSCLCLOBOG_658e617a6441c38059e538bc70a98c5f_45698&search_date=20122026&expected_price_uuid=01a29588-ebe4-8030-a5c0-5d64519c9ee5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7-LqkHKns-V4-ZvbXRgo9g&expected_price_source=share&expected_price_currency=cop&expected_price=1899264&marker=824451",
+   "mediana_cache": 2314394,
+   "bajo_mediana": 0.179,
+   "precios_en_cache": 14
   }
  ]
 }
