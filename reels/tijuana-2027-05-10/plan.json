@@ -1,0 +1,84 @@
+{
+ "id": "tijuana-2027-05-10",
+ "kind": "plan",
+ "offer": {
+  "destino": "Tijuana",
+  "pais": "México",
+  "region": "Norteamérica",
+  "aerolinea": "Viva",
+  "precio": 958446,
+  "escalas": "1 escala",
+  "ida": "2027-05-10",
+  "vuelta": "2027-05-16",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20TIJ%20from%20BOG%20on%202027-05-10%20through%202027-05-16&curr=COP&hl=es-419",
+  "sheet_row": 109,
+  "escala_larga": "Ciudad de México"
+ },
+ "note": "No quedan destinos nuevos. El más antiguo con 30+ días es Ciudad de México (40 días), pero su única oferta (6–12 may) ya tuvo Reel → Tijuana, último Reel hace 38 días. Ninguna oferta de Tijuana con 0–1 días libres. 10–16 may: score 6 − 1 (sale en 140 días) + 0 (4 días libres) + 0 (7 días) = 5; 7–14 jun: 7 − 1 − 2 (5 días libres) + 0 = 4; 29 may–7 jun ya tuvo Reel. 40% bajo el mínimo usual. Viva, 1 escala (escala larga en Ciudad de México). Ocasión: lunes festivo de la Ascensión (10 may). Con compañera de viaje.",
+ "teaser": "el Pacífico",
+ "hora_salida": null,
+ "hook": "¿Langosta, viñedos y un géiser de mar en una sola semana?",
+ "buddy": true,
+ "ocasion": {
+  "nombre": "Lunes festivo de la Ascensión (10 may)",
+  "fechas": "2027-05-10",
+  "fuente": "fecha fija (pestaña Holidays del Price log)"
+ },
+ "que_hacer": "Semana con lunes festivo en Tijuana. Recorre la Avenida Revolución, prueba vinos en el Valle de Guadalupe y come langosta en Puerto Nuevo.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "¿Ya adivinaste? Otra pista: una escala, cerros dorados allá abajo y un océano azul que no se acaba.",
+  "llegada": "Plot twist: ¡estamos en Tijuana! Aprovechaste el lunes festivo y afuera ya huele a tacos al carbón.",
+  "dia1": "Pa' calentar motores: la Avenida Revolución, su arco gigante y una ensalada César en la ciudad donde nació.",
+  "dia2": "Cambio de paisaje: viñedos y cerros en el Valle de Guadalupe, con una copa de vino mexicano en la mano.",
+  "dia3": "¿Hambre? En Puerto Nuevo te sirven langosta con arroz, frijoles y tortillas de harina, frente al mar.",
+  "dia4": "El día cuatro, carretera a Ensenada: en La Bufadora el mar se mete en una grieta y sale disparado como un géiser.",
+  "dia5": "Y pa' despedirte, malecón en Playas de Tijuana: churro en mano y el sol hundiéndose en el Pacífico."
+ },
+ "caption_es": {
+  "hook": "¿Tijuana en 5 días, arrancando en lunes festivo? Pilla este plan, parce.",
+  "intro": "Mucho más que una frontera: tacos, viñedos, langosta y atardeceres sobre el Pacífico.",
+  "pais": "México",
+  "dias": [
+   {
+    "titulo": "Avenida Revolución",
+    "texto": "camina hasta el gran arco y pide una ensalada César en la ciudad donde la inventaron."
+   },
+   {
+    "titulo": "Valle de Guadalupe",
+    "texto": "prueba vinos mexicanos entre viñedos y cerros dorados."
+   },
+   {
+    "titulo": "Langosta en Puerto Nuevo",
+    "texto": "cómela al estilo del pueblo, con arroz, frijoles y tortillas de harina."
+   },
+   {
+    "titulo": "La Bufadora, en Ensenada",
+    "texto": "mira cómo el mar sale disparado entre las rocas como un géiser."
+   },
+   {
+    "titulo": "Atardecer en Playas de Tijuana",
+    "texto": "cierra el viaje en el malecón, con el sol cayendo sobre el Pacífico."
+   }
+  ],
+  "dato": "la ensalada César nació en Tijuana, en el restaurante de César Cardini, en 1924.",
+  "para": "te gusta comer rico, probar vinos y andar por carretera junto al mar",
+  "no_para": "quieres playas de agua tibia: aquí el Pacífico es frío",
+  "hashtags": [
+   "#tijuana",
+   "#mexico",
+   "#bajacalifornia",
+   "#quehacerentijuana"
+  ]
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white airplane flying across a calm blue sky in the upper part. Far below, a generic dry coastline: soft golden hills meeting a huge deep blue ocean, no cities, no buildings, no recognisable landmarks. Calm open sky in the top third.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a small modern airport terminal with big blank glass windows, dry golden-brown hills in the background, two tall fan palms, and at the far right edge a simple taco stand with a red and white striped awning and a little smoke rising from its grill. Bright sunny blue sky, calm top third. A very wide, completely empty light grey sidewalk across the whole lower third of the picture.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Avenida Revolucion in Tijuana: a wide street with colourful two-storey shops with blank signs on both sides, strings of colourful papel picado paper flags, and one huge slim silver metal arch, a tall monumental parabolic arch, spanning over the end of the street. Sunny blue sky, calm top third. At the far right edge a small round cafe table with a bowl of green salad. A very wide, completely empty pavement across the whole lower third of the picture.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The Valle de Guadalupe wine valley in Baja California: neat green rows of grapevines, golden rocky hills, a small rustic stone winery with a terracotta roof, warm late-afternoon light. At the far right edge a wooden barrel with a plain wine bottle without label and two glasses on top. Calm sky in the top third. A very wide, completely empty dirt path across the whole lower third of the picture.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. An open-air restaurant terrace on a cliff above the blue Pacific Ocean in a small Mexican fishing village, white waves on the rocks below, sunny midday sky, calm top third. On the right side one wooden table with a big plate of split red lobster, a bowl of rice, a bowl of beans and a stack of flour tortillas. A very wide, completely empty terracotta-tiled terrace floor across the lower third of the picture.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. La Bufadora marine geyser near Ensenada, Baja California: a rugged brown rocky sea cliff with a narrow crack where a tall white column of sea water shoots high into the air with splashing drops, deep blue ocean and dry headlands behind, sunny blue sky. In the lower third a very wide, completely empty stone viewpoint terrace with a low stone wall along its far edge.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Sunset at a wide sandy Pacific beach seen from a seaside boardwalk: a big orange sun touching the ocean horizon, orange and pink sky with a calm top third, gentle waves, a few fan palms and colourful small cafes with blank fronts at the left edge. In the lower third a very wide, completely empty boardwalk with a simple wooden bench at the far right.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Tijuana: a huge slim silver metal parabolic arch monument rising over a sunny street with colourful low shops with blank signs at both sides, strings of colourful papel picado paper flags at the very top corners, golden hills far behind, bright daylight. The middle of the picture is calm open blue sky seen through the arch. An empty clean pavement in the bottom fifth."
+ }
+}
