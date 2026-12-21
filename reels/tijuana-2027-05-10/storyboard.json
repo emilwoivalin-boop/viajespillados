@@ -1,0 +1,451 @@
+{
+ "id": "tijuana-2027-05-10",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Langosta, viñedos y un géiser de mar en una sola semana? Lunes 10 de mayo. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa'l Pacífico!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "suitcase",
+     "x0": 0.05,
+     "x1": 0.36,
+     "y": 0.99,
+     "y1": 0.7,
+     "size": 480,
+     "size1": 245
+    }
+   ]
+  },
+  {
+   "text": "¿Ya adivinaste? Otra pista: una escala, cerros dorados allá abajo y un océano azul que no se acaba.",
+   "media": {
+    "type": "file",
+    "path": "reels/tijuana-2027-05-10/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Plot twist: ¡estamos en Tijuana! Aprovechaste el lunes festivo y afuera ya huele a tacos al carbón.",
+   "media": {
+    "type": "file",
+    "path": "reels/tijuana-2027-05-10/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.34
+     },
+     {
+      "action": "celebrate",
+      "word": "Tijuana",
+      "mood": "wow"
+     },
+     {
+      "action": "point",
+      "word": "tacos",
+      "mood": "love"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "heart",
+     "word": "tacos",
+     "x": 0.88,
+     "y": 0.41,
+     "size": 170
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.88,
+     "size": 400,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "wave",
+       "x0": 0.67
+      },
+      {
+       "action": "laugh",
+       "word": "festivo"
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Pa' calentar motores: la Avenida Revolución, su arco gigante y una ensalada César en la ciudad donde nació.",
+   "media": {
+    "type": "file",
+    "path": "reels/tijuana-2027-05-10/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.28
+     },
+     {
+      "action": "point",
+      "word": "arco",
+      "mood": "wow"
+     },
+     {
+      "action": "selfie",
+      "word": "ciudad",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "photo",
+     "x0": 0.62,
+     "y": 0.9,
+     "size": 410,
+     "facing": -1
+    }
+   ],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Cambio de paisaje: viñedos y cerros en el Valle de Guadalupe, con una copa de vino mexicano en la mano.",
+   "media": {
+    "type": "file",
+    "path": "reels/tijuana-2027-05-10/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.92,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.15,
+      "x1": 0.4
+     },
+     {
+      "action": "celebrate",
+      "word": "Valle"
+     },
+     {
+      "action": "point",
+      "word": "copa",
+      "mood": "love"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "sparkle",
+     "word": "copa",
+     "x": 0.8,
+     "y": 0.53,
+     "size": 170
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.75
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "¿Hambre? En Puerto Nuevo te sirven langosta con arroz, frijoles y tortillas de harina, frente al mar.",
+   "media": {
+    "type": "file",
+    "path": "reels/tijuana-2027-05-10/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.93,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "shrug",
+      "x0": 0.22
+     },
+     {
+      "action": "point",
+      "word": "langosta",
+      "mood": "wow"
+     },
+     {
+      "action": "eat",
+      "word": "frijoles",
+      "mood": "love"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.95,
+     "size": 410,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "stand",
+       "x0": 0.56
+      },
+      {
+       "action": "laugh",
+       "word": "tortillas"
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "El día cuatro, carretera a Ensenada: en La Bufadora el mar se mete en una grieta y sale disparado como un géiser.",
+   "media": {
+    "type": "file",
+    "path": "reels/tijuana-2027-05-10/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.93,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.25
+     },
+     {
+      "action": "point",
+      "word": "Bufadora"
+     },
+     {
+      "action": "scared",
+      "word": "disparado",
+      "mood": "scared"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.92,
+     "size": 400,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "photo",
+       "x0": 0.74
+      },
+      {
+       "action": "scared",
+       "word": "géiser",
+       "mood": "scared"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.78
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Y pa' despedirte, malecón en Playas de Tijuana: churro en mano y el sol hundiéndose en el Pacífico.",
+   "media": {
+    "type": "file",
+    "path": "reels/tijuana-2027-05-10/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.3
+     },
+     {
+      "action": "dance",
+      "word": "churro",
+      "mood": "laugh"
+     },
+     {
+      "action": "stand",
+      "word": "sol",
+      "mood": "love"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "sparkle",
+     "word": "sol",
+     "x": 0.74,
+     "y": 0.41,
+     "size": 170
+    }
+   ],
+   "ambience": [
+    "waves"
+   ],
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.9,
+     "size": 400,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "wave",
+       "x0": 0.6
+      },
+      {
+       "action": "photo",
+       "word": "hundiéndose",
+       "mood": "love"
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "El domingo aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cuatro días libres!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "suitcase",
+     "x0": 0.36,
+     "x1": 0.58,
+     "y": 0.7,
+     "y1": 0.99,
+     "size": 245,
+     "size1": 480
+    }
+   ]
+  }
+ ],
+ "end": {
+  "text": "¿Y el precio? Ida y vuelta con Viva, por solo 958 mil pesos. Pilla esta y más ofertas en viajespillados punto com.",
+  "title": "7 días en Tijuana",
+  "kicker": "",
+  "airline": "Viva · 1 escala · escala larga en Ciudad de México",
+  "price": "$958.446",
+  "detail": "ida y vuelta · 10 may – 16 may",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/tijuana-2027-05-10/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "7 días en Tijuana desde Bogotá ✈️ Semana con lunes festivo en Tijuana. Recorre la Avenida Revolución, prueba vinos en el Valle de Guadalupe y come langosta en Puerto Nuevo. Ida y vuelta con Viva desde $958.446 (10 may – 16 may). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #tijuana #ofertasdevuelos"
+}

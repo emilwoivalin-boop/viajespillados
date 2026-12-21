@@ -80,5 +80,287 @@
   "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. La Bufadora marine geyser near Ensenada, Baja California: a rugged brown rocky sea cliff with a narrow crack where a tall white column of sea water shoots high into the air with splashing drops, deep blue ocean and dry headlands behind, sunny blue sky. In the lower third a very wide, completely empty stone viewpoint terrace with a low stone wall along its far edge.",
   "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Sunset at a wide sandy Pacific beach seen from a seaside boardwalk: exactly one plain solid orange sun, a simple half circle of one single flat colour setting behind the ocean horizon with nothing drawn inside it, orange and pink sky with a calm top third, gentle waves, a few fan palms and colourful small cafes with blank fronts at the left edge. In the lower third a very wide, completely empty boardwalk with a simple wooden bench at the far right.",
   "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Tijuana: a huge slim silver metal parabolic arch monument rising over a sunny street with colourful low shops with blank signs at both sides, strings of colourful papel picado paper flags at the very top corners, golden hills far behind, bright daylight. The middle of the picture is calm open blue sky seen through the arch. An empty clean pavement in the bottom fifth."
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null,
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ]
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.9,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.34
+     },
+     {
+      "action": "celebrate",
+      "word": "Tijuana",
+      "mood": "wow"
+     },
+     {
+      "action": "point",
+      "word": "tacos",
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.88,
+     "size": 400,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "wave",
+       "x0": 0.67
+      },
+      {
+       "action": "laugh",
+       "word": "festivo"
+      }
+     ]
+    }
+   ],
+   "pop": {
+    "icon": "heart",
+    "word": "tacos",
+    "x": 0.88,
+    "y": 0.41,
+    "size": 170
+   },
+   "ambience": "birds"
+  },
+  "dia1": {
+   "stick": {
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.28
+     },
+     {
+      "action": "point",
+      "word": "arco",
+      "mood": "wow"
+     },
+     {
+      "action": "selfie",
+      "word": "ciudad",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "action": "photo",
+     "x0": 0.62,
+     "y": 0.9,
+     "size": 410,
+     "facing": -1
+    }
+   ],
+   "pop": null,
+   "ambience": null
+  },
+  "dia2": {
+   "stick": {
+    "y": 0.92,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.15,
+      "x1": 0.4
+     },
+     {
+      "action": "celebrate",
+      "word": "Valle"
+     },
+     {
+      "action": "point",
+      "word": "copa",
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "sparkle",
+    "word": "copa",
+    "x": 0.8,
+    "y": 0.53,
+    "size": 170
+   },
+   "ambience": "birds",
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.75
+    }
+   ]
+  },
+  "dia3": {
+   "stick": {
+    "y": 0.93,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "shrug",
+      "x0": 0.22
+     },
+     {
+      "action": "point",
+      "word": "langosta",
+      "mood": "wow"
+     },
+     {
+      "action": "eat",
+      "word": "frijoles",
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.95,
+     "size": 410,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "stand",
+       "x0": 0.56
+      },
+      {
+       "action": "laugh",
+       "word": "tortillas"
+      }
+     ]
+    }
+   ],
+   "pop": null,
+   "ambience": "waves"
+  },
+  "dia4": {
+   "stick": {
+    "y": 0.93,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.25
+     },
+     {
+      "action": "point",
+      "word": "Bufadora"
+     },
+     {
+      "action": "scared",
+      "word": "disparado",
+      "mood": "scared"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.92,
+     "size": 400,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "photo",
+       "x0": 0.74
+      },
+      {
+       "action": "scared",
+       "word": "géiser",
+       "mood": "scared"
+      }
+     ]
+    }
+   ],
+   "pop": null,
+   "ambience": "waves",
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.78
+    }
+   ]
+  },
+  "dia5": {
+   "stick": {
+    "y": 0.9,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.3
+     },
+     {
+      "action": "dance",
+      "word": "churro",
+      "mood": "laugh"
+     },
+     {
+      "action": "stand",
+      "word": "sol",
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.9,
+     "size": 400,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "wave",
+       "x0": 0.6
+      },
+      {
+       "action": "photo",
+       "word": "hundiéndose",
+       "mood": "love"
+      }
+     ]
+    }
+   ],
+   "pop": {
+    "icon": "sparkle",
+    "word": "sol",
+    "x": 0.74,
+    "y": 0.41,
+    "size": 170
+   },
+   "ambience": [
+    "waves"
+   ]
+  }
  }
 }
