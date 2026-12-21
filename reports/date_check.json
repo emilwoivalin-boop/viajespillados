@@ -1,37 +1,37 @@
 {
- "fecha": "2026-12-20",
- "generado": "2026-12-20 01:10",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21 01:06",
  "ofertas": [
   {
-   "row": 174,
-   "destino": "Puerto Vallarta",
-   "precio_oferta": 1005777,
-   "fechas": "2027-04-16/2027-04-22",
+   "row": 176,
+   "destino": "Tijuana",
+   "precio_oferta": 901592,
+   "fechas": "2027-05-29/2027-06-04",
    "dias_libres": 4,
    "en_vivo": {
-    "precio": 1005777,
+    "precio": 901592,
     "aerolineas": [
      "Viva"
     ],
     "escalas": 1,
-    "duracion_min": 543,
+    "duracion_min": 1072,
     "escalas_detalle": [
      {
       "ciudad": "Aeropuerto Internacional Felipe Ángeles",
       "aeropuerto": "NLU",
-      "min": 176,
+      "min": 575,
       "noche": false,
       "raw": {
-       "duration": 176
+       "duration": 575
       }
      }
     ],
-    "salida": "2027-04-16T02:10"
+    "salida": "2027-05-29T02:00"
    },
    "alternativa": {
-    "fechas": "2027-04-16/2027-04-21",
-    "dias_libres": 3,
-    "precio": 1005777,
+    "fechas": "2027-05-28/2027-06-02",
+    "dias_libres": 2,
+    "precio": 902204,
     "aerolineas": [
      "Viva"
     ],
@@ -40,66 +40,17 @@
      {
       "ciudad": "Aeropuerto Internacional Felipe Ángeles",
       "aeropuerto": "NLU",
-      "min": 176,
+      "min": 575,
       "noche": false,
       "raw": {
-       "duration": 176
+       "duration": 575
       }
      }
     ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20PVR%20from%20BOG%20on%202027-04-16%20through%202027-04-21&curr=COP&hl=es-419"
-   },
-   "busquedas": 2
-  },
-  {
-   "row": 175,
-   "destino": "Madrid",
-   "precio_oferta": 2761347,
-   "fechas": "2027-02-09/2027-02-23",
-   "dias_libres": 11,
-   "en_vivo": {
-    "precio": 2896952,
-    "aerolineas": [
-     "Air Canada"
-    ],
-    "escalas": 1,
-    "duracion_min": 1020,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
-      "aeropuerto": "YUL",
-      "min": 225,
-      "noche": false,
-      "raw": {
-       "duration": 225
-      }
-     }
-    ],
-    "salida": "2027-02-09T09:00"
-   },
-   "alternativa": {
-    "fechas": "2027-02-12/2027-02-25",
-    "dias_libres": 9,
-    "precio": 2896952,
-    "aerolineas": [
-     "Air Canada"
-    ],
-    "escalas": 1,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
-      "aeropuerto": "YUL",
-      "min": 225,
-      "noche": false,
-      "raw": {
-       "duration": 225
-      }
-     }
-    ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MAD%20from%20BOG%20on%202027-02-12%20through%202027-02-25&curr=COP&hl=es-419"
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20TIJ%20from%20BOG%20on%202027-05-28%20through%202027-06-02&curr=COP&hl=es-419"
    },
    "busquedas": 2
   }
  ],
- "busquedas_total": 4
+ "busquedas_total": 2
 }
