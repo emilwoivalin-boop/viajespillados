@@ -1,189 +1,194 @@
 {
- "id": "la-habana-2027-01-30",
- "lang": "es",
- "city": "La Habana",
- "country": "CUB",
- "place": "La Habana, Cuba",
- "voice": "es-CO-GonzaloNeural",
- "rate": "+35%",
- "cover_q": "¿Aquí disparan un cañón todas las noches?",
- "facts": [
-  {
-   "text": "¿Sabías que La Habana no nació donde está hoy? La fundaron en la costa sur y en 1519 se mudó junto a esta bahía.",
-   "stickers": [
+  "id": "la-habana-2027-01-30",
+  "lang": "es",
+  "city": "La Habana",
+  "country": "CUB",
+  "place": "La Habana, Cuba",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "+35%",
+  "cover_q": "¿Aquí disparan un cañón todas las noches?",
+  "facts": [
     {
-     "emoji": "🧭",
-     "x": 0.27,
-     "y": 0.37,
-     "size": 220,
-     "at": "sur",
-     "sfx": "pop"
-    }
-   ],
-   "stat": {
-    "big": "1519",
-    "small": "llega a la bahía",
-    "at": "1519",
-    "x": 0.62,
-    "y": 0.32,
-    "count": false,
-    "drumroll": false,
-    "sfx": "ding"
-   },
-   "stick": {
-    "beats": [
-     {
-      "action": "teach_walk",
-      "x0": -0.15,
-      "x1": 0.17,
-      "t": 0
-     },
-     {
-      "action": "teach",
-      "t": 2.4
-     }
-    ]
-   },
-   "source": "https://en.wikipedia.org/wiki/Havana#History"
-  },
-  {
-   "text": "En la entrada de la bahía está el Castillo del Morro: los españoles lo empezaron en 1589 para defender la ciudad de piratas.",
-   "lat": 23.1503,
-   "lon": -82.3567,
-   "view": 1200,
-   "label": "Castillo del Morro",
-   "photo": "File:El Moro Havanna Cuba.jpg",
-   "stick": {
-    "beats": [
-     {
-      "action": "tap",
-      "t": 0
-     },
-     {
-      "action": "teach",
-      "t": 2.0
-     }
-    ]
-   },
-   "source": "https://en.wikipedia.org/wiki/Morro_Castle_(Havana)"
-  },
-  {
-   "text": "Por sus calles todavía ruedan carros americanos de los años 50, muchos convertidos en taxis y cuidados como joyas.",
-   "stickers": [
-    {
-     "emoji": "🚕",
-     "x": 0.5,
-     "y": 0.46,
-     "size": 300,
-     "at": "carros",
-     "sfx": "boing"
+      "text": "¿Sabías que La Habana no nació donde está hoy? La fundaron en la costa sur y en 1519 se mudó junto a esta bahía.",
+      "stickers": [
+        {
+          "emoji": "🧭",
+          "x": 0.27,
+          "y": 0.37,
+          "size": 220,
+          "at": "sur",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "1519",
+        "small": "llega a la bahía",
+        "at": "1519",
+        "x": 0.62,
+        "y": 0.32,
+        "count": false,
+        "drumroll": false,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "teach_walk",
+            "x0": -0.15,
+            "x1": 0.17,
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.4
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Havana#History"
     },
     {
-     "emoji": "🌴",
-     "x": 0.8,
-     "y": 0.3,
-     "size": 180,
-     "at": "taxis",
-     "sfx": "pop"
-    }
-   ],
-   "stat": {
-    "big": "Años 50",
-    "small": "carros clásicos",
-    "at": "50",
-    "y": 0.3,
-    "count": false,
-    "drumroll": false,
-    "sfx": "ding"
-   },
-   "stick": {
-    "beats": [
-     {
-      "action": "swing",
-      "t": 0
-     },
-     {
-      "action": "teach",
-      "t": 2.0
-     }
-    ]
-   },
-   "source": "https://en.wikipedia.org/wiki/Automobiles_in_Cuba"
-  },
-  {
-   "text": "El Malecón recorre unos ocho kilómetros frente al mar. Lo empezaron en 1901 y hoy es la sala de los habaneros.",
-   "lat": 23.144,
-   "lon": -82.37,
-   "view": 1400,
-   "label": "Malecón",
-   "photo": "File:AvMalecon-LaHabanaCuba-04735.jpg",
-   "stick": {
-    "beats": [
-     {
-      "action": "knock",
-      "t": 0
-     },
-     {
-      "action": "teach",
-      "t": 1.7
-     }
-    ]
-   },
-   "source": "https://en.wikipedia.org/wiki/Malec%C3%B3n,_Havana"
-  },
-  {
-   "text": "Y cada noche, a las nueve en punto, dispara un cañón desde la fortaleza de La Cabaña, una tradición que viene de la Colonia.",
-   "stickers": [
-    {
-     "emoji": "🏰",
-     "x": 0.3,
-     "y": 0.48,
-     "size": 250,
-     "at": "fortaleza",
-     "sfx": "pop"
+      "text": "En la entrada de la bahía está el Castillo del Morro: los españoles lo empezaron en 1589 para defender la ciudad de piratas.",
+      "lat": 23.1503,
+      "lon": -82.3567,
+      "view": 1200,
+      "label": "Castillo del Morro",
+      "photo": "File:El Moro Havanna Cuba.jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "tap",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Morro_Castle_(Havana)"
     },
     {
-     "emoji": "💨",
-     "x": 0.74,
-     "y": 0.5,
-     "size": 220,
-     "at": "cañón",
-     "sfx": "boing"
+      "text": "Por sus calles todavía ruedan carros americanos de los años 50, muchos convertidos en taxis y cuidados como joyas.",
+      "stickers": [
+        {
+          "emoji": "🚕",
+          "x": 0.5,
+          "y": 0.46,
+          "size": 300,
+          "at": "carros",
+          "sfx": "boing"
+        },
+        {
+          "emoji": "🌴",
+          "x": 0.8,
+          "y": 0.3,
+          "size": 180,
+          "at": "taxis",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "Años 50",
+        "small": "carros clásicos",
+        "at": "50",
+        "y": 0.3,
+        "count": false,
+        "drumroll": false,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "swing",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Automobiles_in_Cuba"
+    },
+    {
+      "text": "El Malecón recorre unos ocho kilómetros frente al mar. Lo empezaron en 1901 y hoy es la sala de los habaneros.",
+      "lat": 23.144,
+      "lon": -82.37,
+      "view": 1400,
+      "label": "Malecón",
+      "photo": "File:AvMalecon-LaHabanaCuba-04735.jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "knock",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.7
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Malec%C3%B3n,_Havana"
+    },
+    {
+      "text": "Y cada noche, a las nueve en punto, dispara un cañón desde la fortaleza de La Cabaña, una tradición que viene de la Colonia.",
+      "stickers": [
+        {
+          "emoji": "🏰",
+          "x": 0.3,
+          "y": 0.48,
+          "size": 250,
+          "at": "fortaleza",
+          "sfx": "pop"
+        },
+        {
+          "emoji": "💨",
+          "x": 0.74,
+          "y": 0.5,
+          "size": 220,
+          "at": "cañón",
+          "sfx": "boing"
+        }
+      ],
+      "stat": {
+        "big": "9:00 p. m.",
+        "small": "el cañonazo",
+        "at": "nueve",
+        "y": 0.3,
+        "count": false,
+        "drumroll": true,
+        "sfx": "tada"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "celebrate",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.5
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/La_Caba%C3%B1a"
     }
-   ],
-   "stat": {
-    "big": "9:00 p. m.",
-    "small": "el cañonazo",
-    "at": "nueve",
-    "y": 0.3,
-    "count": false,
-    "drumroll": true,
-    "sfx": "tada"
-   },
-   "stick": {
-    "beats": [
-     {
-      "action": "celebrate",
-      "t": 0
-     },
-     {
-      "action": "teach",
-      "t": 1.5
-     }
-    ]
-   },
-   "source": "https://en.wikipedia.org/wiki/La_Caba%C3%B1a"
+  ],
+  "end": {
+    "text": "",
+    "stick": {
+      "action": "wave",
+      "x0": 0.5,
+      "y": 0.86,
+      "size": 330
+    },
+    "title": "Datos de La Habana"
+  },
+  "caption": "5 datos de La Habana que seguro no sabías 📍\n\n1. No nació donde está hoy: en 1519 se mudó junto a la bahía\n2. El Castillo del Morro se empezó en 1589 contra los piratas\n3. Los carros americanos de los años 50 siguen rodando como taxis\n4. El Malecón: unos 8 km frente al mar, empezado en 1901\n5. Cada noche a las 9 suena el cañonazo de La Cabaña\n\n¿Cuál te sorprendió más? ✈️\n\n#datoscuriosos #viajespillados #lahabana #cuba #caribe",
+  "end_extras": {
+    "captura": "",
+    "price": 707190,
+    "shots": 0
   }
- ],
- "end": {
-  "text": "",
-  "stick": {
-   "action": "wave",
-   "x0": 0.5,
-   "y": 0.86,
-   "size": 330
-  },
-  "title": "Datos de La Habana"
- },
- "caption": "5 datos de La Habana que seguro no sabías 📍\n\n1. No nació donde está hoy: en 1519 se mudó junto a la bahía\n2. El Castillo del Morro se empezó en 1589 contra los piratas\n3. Los carros americanos de los años 50 siguen rodando como taxis\n4. El Malecón: unos 8 km frente al mar, empezado en 1901\n5. Cada noche a las 9 suena el cañonazo de La Cabaña\n\n¿Cuál te sorprendió más? ✈️\n\n#datoscuriosos #viajespillados #lahabana #cuba #caribe"
 }
