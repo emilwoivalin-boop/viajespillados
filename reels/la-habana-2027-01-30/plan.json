@@ -1,0 +1,18 @@
+{
+ "id": "la-habana-2027-01-30",
+ "kind": "facts",
+ "offer": {
+  "destino": "La Habana",
+  "pais": "Cuba",
+  "region": "Caribe e islas",
+  "aerolinea": "Wingo",
+  "precio": 707190,
+  "escalas": "directo",
+  "ida": "2027-01-30",
+  "vuelta": "2027-02-06",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20HAV%20from%20BOG%20on%202027-01-30%20through%202027-02-06&curr=COP&hl=es-419",
+  "sheet_row": 35,
+  "escala_larga": ""
+ },
+ "note": "No quedan destinos nuevos; el más antiguo con 30+ días y oferta sin usar es La Habana (último Reel 14 nov, hace 38 días; Atenas sin oferta, Ciudad de México ya usó su oferta). 30 ene–6 feb: score 8 + 1 (sale en 39 días) − 2 (5 días libres) + 0 (8 días) = 7, empata con 13–20 feb y gana por salir antes. 46% bajo el mínimo usual, Wingo directo ~3 h."
+}
