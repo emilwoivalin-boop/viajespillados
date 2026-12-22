@@ -1610,6 +1610,30 @@
       "published_at": "2026-12-20 21:04",
       "carousel": true,
       "captura": false
+    },
+    {
+      "id": "la-habana-2026-12-22-467726",
+      "destino": "La Habana",
+      "precio": 467726,
+      "sheet_row": 177,
+      "media_id": "17912530776601042",
+      "permalink": "https://www.instagram.com/p/DhQxJonnfG-/",
+      "image": "https://viajespillados.com/instagram/img/la-habana-2026-12-22-467726.jpg",
+      "published_at": "2026-12-22 14:08",
+      "carousel": true,
+      "captura": false
+    },
+    {
+      "id": "aruba-2026-12-22-760860",
+      "destino": "Aruba",
+      "precio": 760860,
+      "sheet_row": 178,
+      "media_id": "17912530776601042",
+      "permalink": "https://www.instagram.com/p/DhQxJonnfG-/",
+      "image": "https://viajespillados.com/instagram/img/aruba-2026-12-22-760860.jpg",
+      "published_at": "2026-12-22 14:08",
+      "carousel": true,
+      "captura": false
     }
   ]
 }
