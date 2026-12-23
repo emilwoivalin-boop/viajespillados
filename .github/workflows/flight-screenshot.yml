@@ -8,6 +8,9 @@ on:
       filename:
         description: Output PNG filename (no path)
         required: true
+  push:
+    paths:
+      - "screenshot-requests/*.json"
 permissions:
   contents: write
 jobs:
@@ -19,12 +22,31 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install playwright && playwright install --with-deps chromium
-      - run: |
+      - name: Capture screenshots
+        env:
+          INPUT_URL: ${{ inputs.url }}
+          INPUT_FILENAME: ${{ inputs.filename }}
+        run: |
           mkdir -p screenshots
-          python tools/screenshot_flight.py "${{ inputs.url }}" "screenshots/${{ inputs.filename }}"
+          python - <<'PY'
+          import glob, json, os, subprocess, sys
+          jobs = []
+          if os.environ.get("INPUT_URL"):
+              jobs.append({"url": os.environ["INPUT_URL"], "filename": os.environ["INPUT_FILENAME"]})
+          for path in sorted(glob.glob("screenshot-requests/*.json")):
+              with open(path) as f:
+                  jobs.append(json.load(f))
+          for job in jobs:
+              out = os.path.join("screenshots", os.path.basename(job["filename"]))
+              if os.path.exists(out):
+                  print("skip existing", out)
+                  continue
+              subprocess.run([sys.executable, "tools/screenshot_flight.py", job["url"], out], check=True)
+          PY
       - run: |
           git config user.name "flight-screenshot"
           git config user.email "actions@github.com"
           git add screenshots/
-          git commit -m "Screenshot ${{ inputs.filename }}" || echo "nothing to commit"
+          git commit -m "Flight screenshots" || echo "nothing to commit"
           git push
+          
