@@ -16,7 +16,7 @@ def fill_place(page, label_patterns, value):
         try:
             box = page.get_by_placeholder(re.compile(pat)).first
             box.click(timeout=4000)
-            box.fill(value)
+            page.keyboard.type(value, delay=90)
             page.wait_for_timeout(2500)
             try:
                 page.get_by_role("option", name=re.compile(value)).first.click(timeout=4000)
