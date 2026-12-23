@@ -12,7 +12,7 @@ def shoot(url, out):
         page = ctx.new_page()
         for attempt in range(2):
             page.goto(url, wait_until="domcontentloaded", timeout=60000)
-            page.wait_for_timeout(6000)
+            page.wait_for_timeout(14000)
             for label in ["Aceptar todo", "Accept all", "Rechazar todo", "Reject all"]:
                 try:
                     page.get_by_role("button", name=label).click(timeout=1500)
@@ -21,7 +21,7 @@ def shoot(url, out):
                 except Exception:
                     pass
             text = page.inner_text("body")
-            if re.search(r"COP|\\$\\s?[0-9]{3}", text) and "¿Desde dónde" not in text[:2000]:
+            if re.search(r"COP\s?[0-9]|[0-9]{1,3}(\.[0-9]{3}){2}", text):
                 break
             page.wait_for_timeout(4000)
         page.screenshot(path=out)
