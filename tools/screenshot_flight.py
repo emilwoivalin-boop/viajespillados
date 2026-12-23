@@ -54,11 +54,16 @@ def shoot(url, out):
             page.get_by_role("button", name=re.compile("Buscar|Search")).first.click(timeout=5000)
         except Exception:
             pass
-        for _ in range(6):
+        for _ in range(8):
             page.wait_for_timeout(5000)
             text = page.inner_text("body")
             if re.search(r"COP\s?[0-9]|[0-9]{1,3}(\.[0-9]{3}){2}", text):
                 break
+            if "se ha producido un error" in text or "Something went wrong" in text:
+                try:
+                    page.get_by_role("button", name=re.compile("Volver a cargar|Reload")).first.click(timeout=4000)
+                except Exception:
+                    page.reload(wait_until="domcontentloaded", timeout=60000)
         page.screenshot(path=out)
         b.close()
     return out
