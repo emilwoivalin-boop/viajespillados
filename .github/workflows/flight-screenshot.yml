@@ -1,0 +1,30 @@
+name: Flight screenshot
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Google Flights itinerary URL
+        required: true
+      filename:
+        description: Output PNG filename (no path)
+        required: true
+permissions:
+  contents: write
+jobs:
+  screenshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && playwright install --with-deps chromium
+      - run: |
+          mkdir -p screenshots
+          python tools/screenshot_flight.py "${{ inputs.url }}" "screenshots/${{ inputs.filename }}"
+      - run: |
+          git config user.name "flight-screenshot"
+          git config user.email "actions@github.com"
+          git add screenshots/
+          git commit -m "Screenshot ${{ inputs.filename }}" || echo "nothing to commit"
+          git push
