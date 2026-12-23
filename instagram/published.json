@@ -1634,6 +1634,18 @@
       "published_at": "2026-12-22 14:08",
       "carousel": true,
       "captura": false
+    },
+    {
+      "id": "san-andres-2026-12-22-421000",
+      "destino": "San Andrés",
+      "precio": 421000,
+      "sheet_row": 179,
+      "media_id": "18507430432105622",
+      "permalink": "https://www.instagram.com/p/DhRpu1_m1ZK/",
+      "image": "https://raw.githubusercontent.com/emilwoivalin-boop/viajespillados/main/instagram/img/san-andres-2026-12-22-421000.jpg",
+      "published_at": "2026-12-22 22:22",
+      "carousel": false,
+      "captura": false
     }
   ]
 }
