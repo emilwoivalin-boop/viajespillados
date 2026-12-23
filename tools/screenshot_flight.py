@@ -18,9 +18,10 @@ def fill_place(page, label_patterns, value):
             box.click(timeout=4000)
             box.fill(value)
             page.wait_for_timeout(2500)
-            page.keyboard.press("ArrowDown")
-            page.wait_for_timeout(600)
-            page.keyboard.press("Enter")
+            try:
+                page.get_by_role("option", name=re.compile(value)).first.click(timeout=4000)
+            except Exception:
+                page.locator("li", has_text=value).first.click(timeout=4000)
             page.wait_for_timeout(1500)
             return True
         except Exception:
