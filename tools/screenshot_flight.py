@@ -1,8 +1,34 @@
-"""Screenshot a Google Flights itinerary page (runs in GitHub Actions)."""
-import re, sys
+"""Screenshot a Google Flights search (runs in GitHub Actions)."""
+import glob, json, os, re, sys
 from playwright.sync_api import sync_playwright
 
+def request_for(out):
+    name = os.path.basename(out)
+    for path in glob.glob("screenshot-requests/*.json"):
+        with open(path) as f:
+            job = json.load(f)
+        if job.get("filename") == name:
+            return job
+    return {}
+
+def fill_place(page, label_patterns, value):
+    for pat in label_patterns:
+        try:
+            box = page.get_by_placeholder(re.compile(pat)).first
+            box.click(timeout=4000)
+            box.fill(value)
+            page.wait_for_timeout(2500)
+            page.keyboard.press("ArrowDown")
+            page.wait_for_timeout(600)
+            page.keyboard.press("Enter")
+            page.wait_for_timeout(1500)
+            return True
+        except Exception:
+            continue
+    return False
+
 def shoot(url, out):
+    job = request_for(out)
     with sync_playwright() as p:
         b = p.chromium.launch()
         ctx = b.new_context(viewport={"width": 900, "height": 1600},
@@ -10,20 +36,28 @@ def shoot(url, out):
                             user_agent=("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
                                         "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"))
         page = ctx.new_page()
-        for attempt in range(2):
-            page.goto(url, wait_until="domcontentloaded", timeout=60000)
-            page.wait_for_timeout(14000)
-            for label in ["Aceptar todo", "Accept all", "Rechazar todo", "Reject all"]:
-                try:
-                    page.get_by_role("button", name=label).click(timeout=1500)
-                    page.wait_for_timeout(3000)
-                    break
-                except Exception:
-                    pass
+        page.goto(url, wait_until="domcontentloaded", timeout=60000)
+        page.wait_for_timeout(8000)
+        for label in ["Aceptar todo", "Accept all", "Rechazar todo", "Reject all"]:
+            try:
+                page.get_by_role("button", name=label).click(timeout=1500)
+                page.wait_for_timeout(2000)
+                break
+            except Exception:
+                pass
+        if job.get("origin"):
+            fill_place(page, ["Desde dónde", "Where from"], job["origin"])
+        if job.get("destination"):
+            fill_place(page, ["A dónde", "Where to"], job["destination"])
+        try:
+            page.get_by_role("button", name=re.compile("Buscar|Search")).first.click(timeout=5000)
+        except Exception:
+            pass
+        for _ in range(6):
+            page.wait_for_timeout(5000)
             text = page.inner_text("body")
             if re.search(r"COP\s?[0-9]|[0-9]{1,3}(\.[0-9]{3}){2}", text):
                 break
-            page.wait_for_timeout(4000)
         page.screenshot(path=out)
         b.close()
     return out
