@@ -1,0 +1,62 @@
+{
+ "answer": "Singapur",
+ "clues": [
+  {
+   "text": "su plato estrella es un cangrejo entero bañado en una salsa de tomate con ají.",
+   "stickers": [
+    {
+     "emoji": "🦀",
+     "at": "cangrejo",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 250
+    },
+    {
+     "emoji": "🌶",
+     "at": "salsa",
+     "x": 0.72,
+     "y": 0.5,
+     "size": 230
+    }
+   ]
+  },
+  {
+   "text": "aquí está prohibido vender chicle desde 1992, y su jardín botánico es Patrimonio de la Humanidad.",
+   "stickers": [
+    {
+     "emoji": "🌳",
+     "at": "jardín",
+     "x": 0.28,
+     "y": 0.46,
+     "size": 240
+    },
+    {
+     "emoji": "🌷",
+     "at": "botánico",
+     "x": 0.72,
+     "y": 0.52,
+     "size": 220
+    }
+   ]
+  },
+  {
+   "text": "es una ciudad isla justo al sur de Malasia, con un museo en forma de flor de loto.",
+   "stickers": [
+    {
+     "emoji": "🏝",
+     "at": "isla",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 240
+    },
+    {
+     "emoji": "🏙",
+     "at": "museo",
+     "x": 0.72,
+     "y": 0.5,
+     "size": 230
+    }
+   ]
+  }
+ ]
+}

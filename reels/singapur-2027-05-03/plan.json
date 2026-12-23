@@ -1,0 +1,17 @@
+{
+ "id": "singapur-2027-05-03",
+ "kind": "guess",
+ "offer": {
+  "destino": "Singapur",
+  "pais": "Singapur",
+  "region": "Asia",
+  "aerolinea": "Avianca y Etihad",
+  "precio": 5721030,
+  "escalas": "2 escalas",
+  "ida": "2027-05-03",
+  "vuelta": "2027-05-10",
+  "fechas": "2027-05-03/2027-05-10",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20SIN%20from%20BOG%20on%202027-05-03%20through%202027-05-10&curr=COP&hl=es-419",
+  "sheet_row": 162
+ }
+}
