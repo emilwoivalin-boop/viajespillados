@@ -1,84 +1,202 @@
 {
- "fecha": "2026-12-22",
- "generado": "2026-12-22 01:09",
+ "fecha": "2026-12-23",
+ "generado": "2026-12-23 01:10",
  "ofertas": [
   {
-   "row": 178,
-   "destino": "Aruba",
-   "precio_oferta": 760860,
-   "fechas": "2027-06-10/2027-06-13",
-   "dias_libres": 2,
+   "row": 182,
+   "destino": "Toronto",
+   "precio_oferta": 1546511,
+   "fechas": "2027-06-10/2027-06-16",
+   "dias_libres": 5,
    "en_vivo": {
-    "precio": 760860,
+    "precio": 1545796,
     "aerolineas": [
-     "Wingo"
+     "Arajet"
+    ],
+    "escalas": 1,
+    "duracion_min": 580,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto de Punta Cana",
+      "aeropuerto": "PUJ",
+      "min": 138,
+      "noche": false,
+      "raw": {
+       "duration": 138
+      }
+     }
+    ],
+    "salida": "2027-06-10T13:15"
+   },
+   "alternativa": null,
+   "busquedas": 9
+  },
+  {
+   "row": 183,
+   "destino": "Punta Cana",
+   "precio_oferta": 1181682,
+   "fechas": "2027-05-10/2027-05-16",
+   "dias_libres": 4,
+   "en_vivo": {
+    "precio": 1181682,
+    "aerolineas": [
+     "Arajet"
     ],
     "escalas": 0,
-    "duracion_min": 116,
+    "duracion_min": 172,
     "escalas_detalle": [],
-    "salida": "2027-06-10T04:45"
+    "salida": "2027-05-10T15:15"
    },
    "alternativa": null,
    "busquedas": 4
   },
   {
-   "row": 179,
-   "destino": "San Andrés",
-   "precio_oferta": 421000,
-   "fechas": "2027-01-31/2027-02-09",
-   "dias_libres": 7,
+   "row": 184,
+   "destino": "Leticia",
+   "precio_oferta": 566900,
+   "fechas": "2027-05-21/2027-05-28",
+   "dias_libres": 5,
    "en_vivo": {
-    "precio": 445900,
+    "precio": 566900,
     "aerolineas": [
      "LATAM"
     ],
     "escalas": 0,
-    "duracion_min": 135,
+    "duracion_min": 120,
     "escalas_detalle": [],
-    "salida": "2027-01-31T15:45"
+    "salida": "2027-05-21T15:40"
    },
    "alternativa": null,
-   "busquedas": 7
+   "busquedas": 2
   },
   {
-   "row": 181,
-   "destino": "Sídney",
-   "precio_oferta": 6515880,
-   "fechas": "2027-02-14/2027-02-20",
-   "dias_libres": 5,
+   "row": 185,
+   "destino": "Estambul",
+   "precio_oferta": 3741060,
+   "fechas": "2027-05-03/2027-05-11",
+   "dias_libres": 6,
    "en_vivo": {
-    "precio": 6566375,
+    "precio": 3741087,
     "aerolineas": [
-     "Qatar Airways",
-     "Virgin Australia"
+     "Iberia",
+     "Pegasus"
     ],
-    "escalas": 2,
-    "duracion_min": 2695,
+    "escalas": 1,
+    "duracion_min": 1235,
     "escalas_detalle": [
      {
-      "ciudad": "Aeropuerto Internacional de Maiquetía Simón Bolívar",
-      "aeropuerto": "CCS",
-      "min": 150,
+      "ciudad": "Aeropuerto Adolfo Suárez Madrid-Barajas",
+      "aeropuerto": "MAD",
+      "min": 415,
       "noche": false,
       "raw": {
-       "duration": 150
-      }
-     },
-     {
-      "ciudad": "Aeropuerto Internacional Hamad",
-      "aeropuerto": "DOH",
-      "min": 730,
-      "noche": false,
-      "raw": {
-       "duration": 730
+       "duration": 415
       }
      }
     ],
-    "salida": "2027-02-14T17:55"
+    "salida": "2027-05-03T17:35"
+   },
+   "alternativa": {
+    "fechas": "2027-05-03/2027-05-10",
+    "dias_libres": 5,
+    "precio": 3926043,
+    "aerolineas": [
+     "Iberia",
+     "Pegasus"
+    ],
+    "escalas": 1,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Adolfo Suárez Madrid-Barajas",
+      "aeropuerto": "MAD",
+      "min": 415,
+      "noche": false,
+      "raw": {
+       "duration": 415
+      }
+     }
+    ],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20SAW%20from%20BOG%20on%202027-05-03%20through%202027-05-10&curr=COP&hl=es-419"
+   },
+   "busquedas": 9
+  },
+  {
+   "row": 186,
+   "destino": "Melbourne",
+   "precio_oferta": 6319020,
+   "fechas": "2027-02-22/2027-03-01",
+   "dias_libres": 6,
+   "en_vivo": {
+    "precio": 7234310,
+    "aerolineas": [
+     "LATAM"
+    ],
+    "escalas": 1,
+    "duracion_min": 1450,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Arturo Merino Benítez",
+      "aeropuerto": "SCL",
+      "min": 230,
+      "noche": false,
+      "raw": {
+       "duration": 230
+      }
+     }
+    ],
+    "salida": "2027-02-22T13:15"
+   },
+   "alternativa": {
+    "fechas": "2027-02-19/2027-02-25",
+    "dias_libres": 4,
+    "precio": 7284710,
+    "aerolineas": [
+     "United"
+    ],
+    "escalas": 2,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Libertad de Newark",
+      "aeropuerto": "EWR",
+      "min": 136,
+      "noche": false,
+      "raw": {
+       "duration": 136
+      }
+     },
+     {
+      "ciudad": "Aeropuerto Internacional de Los Ángeles",
+      "aeropuerto": "LAX",
+      "min": 75,
+      "noche": false,
+      "raw": {
+       "duration": 75
+      }
+     }
+    ],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MEL%20from%20BOG%20on%202027-02-19%20through%202027-02-25&curr=COP&hl=es-419"
+   },
+   "busquedas": 2
+  },
+  {
+   "row": 187,
+   "destino": "Santa Marta",
+   "precio_oferta": 156681,
+   "fechas": "2027-01-29/2027-01-31",
+   "dias_libres": 0,
+   "en_vivo": {
+    "precio": 387860,
+    "aerolineas": [
+     "JetSMART"
+    ],
+    "escalas": 0,
+    "duracion_min": 97,
+    "escalas_detalle": [],
+    "salida": "2027-01-29T04:50"
    },
    "alternativa": null,
-   "busquedas": 7
+   "busquedas": 1
   }
  ],
- "busquedas_total": 18
+ "busquedas_total": 27
 }
