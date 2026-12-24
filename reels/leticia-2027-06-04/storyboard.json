@@ -1,0 +1,333 @@
+{
+ "id": "leticia-2027-06-04",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Tres países en un solo día sin subirte a otro avión? Viernes 4 de junio. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa' un rincón de Colombia!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  },
+  {
+   "text": "Sube, sube… y cuando bajas, ¡sorpresa! Vuelo directo y abajo un tapete verde con ríos que serpentean como culebras.",
+   "media": {
+    "type": "file",
+    "path": "reels/leticia-2027-06-04/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Abran la puerta, que llegamos a… ¡Leticia, en pleno puente festivo! El calor húmedo te empaña hasta las gafas.",
+   "media": {
+    "type": "file",
+    "path": "reels/leticia-2027-06-04/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.84,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "Leticia",
+      "mood": "wow"
+     },
+     {
+      "action": "shrug",
+      "word": "gafas",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Por la tarde, al parque Santander: miles de pericos llegan en bandada y la plaza se vuelve un concierto.",
+   "media": {
+    "type": "file",
+    "path": "reels/leticia-2027-06-04/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.36
+     },
+     {
+      "action": "point",
+      "word": "pericos",
+      "mood": "wow"
+     },
+     {
+      "action": "dance",
+      "word": "concierto",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Mañanita de lancha río arriba por el Amazonas hasta Puerto Nariño, un pueblito donde no circulan carros.",
+   "media": {
+    "type": "file",
+    "path": "reels/leticia-2027-06-04/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 440,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": 1.12,
+      "x1": 0.62
+     },
+     {
+      "action": "wave",
+      "word": "Amazonas"
+     },
+     {
+      "action": "sit",
+      "word": "pueblito",
+      "x0": 0.56,
+      "y": 0.73,
+      "size": 300,
+      "facing": -1,
+      "mood": "love"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.35
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Pa' recargar pilas, canoa por los lagos de Tarapoto: los delfines rosados salen a respirar al ladito.",
+   "media": {
+    "type": "file",
+    "path": "reels/leticia-2027-06-04/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "photo",
+    "x0": 0.72,
+    "y": 0.87,
+    "size": 430,
+    "facing": -1
+   },
+   "pops": [
+    {
+     "icon": "heart",
+     "word": "rosados",
+     "x": 0.4,
+     "y": 0.37,
+     "size": 180
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.6
+    }
+   ],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "El lunes festivo, tres países en un día: a pie a Tabatinga, Brasil, y en lancha a Santa Rosa, Perú.",
+   "media": {
+    "type": "file",
+    "path": "reels/leticia-2027-06-04/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "Brasil",
+      "mood": "laugh"
+     },
+     {
+      "action": "wave",
+      "word": "Perú",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "pin",
+     "word": "Tabatinga",
+     "x": 0.2,
+     "y": 0.42,
+     "size": 180
+    }
+   ],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.75
+    }
+   ],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Antes de volver, una laguna llena de victoria regia: hojas redondas tan grandes que parecen bandejas flotando.",
+   "media": {
+    "type": "file",
+    "path": "reels/leticia-2027-06-04/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.92,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.32
+     },
+     {
+      "action": "point",
+      "word": "bandejas",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "crickets"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "El jueves aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste tres días libres!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  }
+ ],
+ "end": {
+  "text": "¿Y cuánto cuesta todo esto? Tranquilo, siéntate: ida y vuelta con LATAM, 567 mil pesos. ¡Vuelo pillado! ¡Mira esta oferta y muchas más en viajespillados punto com.",
+  "title": "7 días en Leticia",
+  "kicker": "",
+  "airline": "LATAM · vuelo directo",
+  "price": "$566.900",
+  "detail": "ida y vuelta · 4 jun – 10 jun",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/leticia-2027-06-04/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "7 días en Leticia desde Bogotá ✈️ Puente festivo en Leticia. Navega el Amazonas hasta Puerto Nariño, busca delfines rosados en los lagos de Tarapoto y cruza a pie a Tabatinga, en Brasil. Ida y vuelta con LATAM desde $566.900 (4 jun – 10 jun). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #leticia #ofertasdevuelos"
+}

@@ -79,5 +79,188 @@
    "#amazonas",
    "#quehacerenleticia"
   ]
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null,
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ]
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.84,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "Leticia",
+      "mood": "wow"
+     },
+     {
+      "action": "shrug",
+      "word": "gafas",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "birds"
+  },
+  "dia1": {
+   "stick": {
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.36
+     },
+     {
+      "action": "point",
+      "word": "pericos",
+      "mood": "wow"
+     },
+     {
+      "action": "dance",
+      "word": "concierto",
+      "mood": "laugh"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "birds"
+  },
+  "dia2": {
+   "stick": {
+    "y": 0.9,
+    "size": 440,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": 1.12,
+      "x1": 0.62
+     },
+     {
+      "action": "wave",
+      "word": "Amazonas"
+     },
+     {
+      "action": "sit",
+      "word": "pueblito",
+      "x0": 0.56,
+      "y": 0.73,
+      "size": 300,
+      "facing": -1,
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "birds",
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.35
+    }
+   ]
+  },
+  "dia3": {
+   "stick": {
+    "action": "photo",
+    "x0": 0.72,
+    "y": 0.87,
+    "size": 430,
+    "facing": -1
+   },
+   "pop": {
+    "icon": "heart",
+    "word": "rosados",
+    "x": 0.4,
+    "y": 0.37,
+    "size": 180
+   },
+   "ambience": "birds",
+   "action_sfx": true,
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.6
+    }
+   ]
+  },
+  "dia4": {
+   "stick": {
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "Brasil",
+      "mood": "laugh"
+     },
+     {
+      "action": "wave",
+      "word": "Perú",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "pin",
+    "word": "Tabatinga",
+    "x": 0.2,
+    "y": 0.42,
+    "size": 180
+   },
+   "ambience": null,
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.75
+    }
+   ]
+  },
+  "dia5": {
+   "stick": {
+    "y": 0.92,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.32
+     },
+     {
+      "action": "point",
+      "word": "bandejas",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "crickets"
+  }
  }
 }
