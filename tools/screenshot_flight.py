@@ -1,5 +1,5 @@
 """Screenshot a Google Flights search (runs in GitHub Actions)."""
-import glob, json, os, re, sys
+import glob, json, os, re, subprocess, sys, time
 from playwright.sync_api import sync_playwright
 
 def request_for(out):
@@ -30,8 +30,10 @@ def fill_place(page, label_patterns, value):
 
 def shoot(url, out):
     job = request_for(out)
+    xvfb = subprocess.Popen(["Xvfb", ":99", "-screen", "0", "1280x1800x24"]) if not os.environ.get("DISPLAY") else None
+    if xvfb: os.environ["DISPLAY"] = ":99"; time.sleep(2)
     with sync_playwright() as p:
-        b = p.chromium.launch(args=['--disable-blink-features=AutomationControlled','--no-sandbox'])
+        b = p.chromium.launch(headless=False, args=['--disable-blink-features=AutomationControlled','--no-sandbox'])
         ctx = b.new_context(extra_http_headers={"Accept-Language":"es-CO,es;q=0.9"},viewport={"width": 900, "height": 1600},
                             locale="es-CO", timezone_id="America/Bogota",
                             user_agent=("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
