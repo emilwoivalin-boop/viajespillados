@@ -1,142 +1,112 @@
 {
- "fecha": "2026-12-23",
- "generado": "2026-12-23 01:10",
+ "fecha": "2026-12-24",
+ "generado": "2026-12-24 01:12",
  "ofertas": [
   {
-   "row": 182,
-   "destino": "Toronto",
-   "precio_oferta": 1546511,
-   "fechas": "2027-06-10/2027-06-16",
-   "dias_libres": 5,
+   "row": 188,
+   "destino": "Miami",
+   "precio_oferta": 1317430,
+   "fechas": "2027-06-07/2027-06-15",
+   "dias_libres": 6,
    "en_vivo": {
-    "precio": 1545796,
+    "precio": 1317430,
     "aerolineas": [
-     "Arajet"
-    ],
-    "escalas": 1,
-    "duracion_min": 580,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto de Punta Cana",
-      "aeropuerto": "PUJ",
-      "min": 138,
-      "noche": false,
-      "raw": {
-       "duration": 138
-      }
-     }
-    ],
-    "salida": "2027-06-10T13:15"
-   },
-   "alternativa": null,
-   "busquedas": 9
-  },
-  {
-   "row": 183,
-   "destino": "Punta Cana",
-   "precio_oferta": 1181682,
-   "fechas": "2027-05-10/2027-05-16",
-   "dias_libres": 4,
-   "en_vivo": {
-    "precio": 1181682,
-    "aerolineas": [
-     "Arajet"
+     "Emirates"
     ],
     "escalas": 0,
-    "duracion_min": 172,
+    "duracion_min": 215,
     "escalas_detalle": [],
-    "salida": "2027-05-10T15:15"
+    "salida": "2027-06-07T17:15"
    },
-   "alternativa": null,
-   "busquedas": 4
-  },
-  {
-   "row": 184,
-   "destino": "Leticia",
-   "precio_oferta": 566900,
-   "fechas": "2027-05-21/2027-05-28",
-   "dias_libres": 5,
-   "en_vivo": {
-    "precio": 566900,
+   "alternativa": {
+    "fechas": "2027-06-05/2027-06-13",
+    "dias_libres": 4,
+    "precio": 1347770,
     "aerolineas": [
-     "LATAM"
+     "American"
     ],
     "escalas": 0,
-    "duracion_min": 120,
     "escalas_detalle": [],
-    "salida": "2027-05-21T15:40"
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MIA%20from%20BOG%20on%202027-06-05%20through%202027-06-13&curr=COP&hl=es-419"
+   },
+   "busquedas": 7
+  },
+  {
+   "row": 189,
+   "destino": "Curaçao",
+   "precio_oferta": 1434815,
+   "fechas": "2027-01-16/2027-01-23",
+   "dias_libres": 5,
+   "en_vivo": {
+    "precio": 1441759,
+    "aerolineas": [
+     "Wingo"
+    ],
+    "escalas": 0,
+    "duracion_min": 115,
+    "escalas_detalle": [],
+    "salida": "2027-01-16T16:20"
    },
    "alternativa": null,
    "busquedas": 2
   },
   {
-   "row": 185,
-   "destino": "Estambul",
-   "precio_oferta": 3741060,
-   "fechas": "2027-05-03/2027-05-11",
-   "dias_libres": 6,
+   "row": 190,
+   "destino": "Singapur",
+   "precio_oferta": 6077687,
+   "fechas": "2027-06-07/2027-06-14",
+   "dias_libres": 5,
    "en_vivo": {
-    "precio": 3741087,
+    "precio": 6130808,
     "aerolineas": [
-     "Iberia",
-     "Pegasus"
+     "Avianca",
+     "Etihad"
     ],
-    "escalas": 1,
-    "duracion_min": 1235,
+    "escalas": 2,
+    "duracion_min": 2675,
     "escalas_detalle": [
      {
-      "ciudad": "Aeropuerto Adolfo Suárez Madrid-Barajas",
-      "aeropuerto": "MAD",
-      "min": 415,
+      "ciudad": "Aeropuerto Internacional Toronto Pearson",
+      "aeropuerto": "YYZ",
+      "min": 380,
       "noche": false,
       "raw": {
-       "duration": 415
+       "duration": 380
+      }
+     },
+     {
+      "ciudad": "Zayed International Airport",
+      "aeropuerto": "AUH",
+      "min": 640,
+      "noche": false,
+      "raw": {
+       "duration": 640
       }
      }
     ],
-    "salida": "2027-05-03T17:35"
+    "salida": "2027-06-07T00:05"
    },
-   "alternativa": {
-    "fechas": "2027-05-03/2027-05-10",
-    "dias_libres": 5,
-    "precio": 3926043,
-    "aerolineas": [
-     "Iberia",
-     "Pegasus"
-    ],
-    "escalas": 1,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Adolfo Suárez Madrid-Barajas",
-      "aeropuerto": "MAD",
-      "min": 415,
-      "noche": false,
-      "raw": {
-       "duration": 415
-      }
-     }
-    ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20SAW%20from%20BOG%20on%202027-05-03%20through%202027-05-10&curr=COP&hl=es-419"
-   },
+   "alternativa": null,
    "busquedas": 9
   },
   {
-   "row": 186,
-   "destino": "Melbourne",
-   "precio_oferta": 6319020,
-   "fechas": "2027-02-22/2027-03-01",
-   "dias_libres": 6,
+   "row": 191,
+   "destino": "Río de Janeiro",
+   "precio_oferta": 1586313,
+   "fechas": "2027-03-01/2027-03-04",
+   "dias_libres": 4,
    "en_vivo": {
-    "precio": 7234310,
+    "precio": 1563834,
     "aerolineas": [
-     "LATAM"
+     "Avianca",
+     "Gol"
     ],
     "escalas": 1,
-    "duracion_min": 1450,
+    "duracion_min": 665,
     "escalas_detalle": [
      {
-      "ciudad": "Aeropuerto Internacional Arturo Merino Benítez",
-      "aeropuerto": "SCL",
+      "ciudad": "Aeropuerto Internacional de São Paulo-Guarulhos",
+      "aeropuerto": "GRU",
       "min": 230,
       "noche": false,
       "raw": {
@@ -144,58 +114,20 @@
       }
      }
     ],
-    "salida": "2027-02-22T13:15"
+    "salida": "2027-03-01T17:05"
    },
    "alternativa": {
-    "fechas": "2027-02-19/2027-02-25",
-    "dias_libres": 4,
-    "precio": 7284710,
+    "fechas": "2027-03-04/2027-03-06",
+    "dias_libres": 2,
+    "precio": 1541875,
     "aerolineas": [
-     "United"
-    ],
-    "escalas": 2,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional Libertad de Newark",
-      "aeropuerto": "EWR",
-      "min": 136,
-      "noche": false,
-      "raw": {
-       "duration": 136
-      }
-     },
-     {
-      "ciudad": "Aeropuerto Internacional de Los Ángeles",
-      "aeropuerto": "LAX",
-      "min": 75,
-      "noche": false,
-      "raw": {
-       "duration": 75
-      }
-     }
-    ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MEL%20from%20BOG%20on%202027-02-19%20through%202027-02-25&curr=COP&hl=es-419"
-   },
-   "busquedas": 2
-  },
-  {
-   "row": 187,
-   "destino": "Santa Marta",
-   "precio_oferta": 156681,
-   "fechas": "2027-01-29/2027-01-31",
-   "dias_libres": 0,
-   "en_vivo": {
-    "precio": 387860,
-    "aerolineas": [
-     "JetSMART"
+     "Avianca"
     ],
     "escalas": 0,
-    "duracion_min": 97,
     "escalas_detalle": [],
-    "salida": "2027-01-29T04:50"
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20GIG%20from%20BOG%20on%202027-03-04%20through%202027-03-06&curr=COP&hl=es-419"
    },
-   "alternativa": null,
-   "busquedas": 1
+   "busquedas": 9
   }
  ],
  "busquedas_total": 27
