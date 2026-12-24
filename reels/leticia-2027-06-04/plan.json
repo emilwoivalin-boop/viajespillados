@@ -1,0 +1,83 @@
+{
+ "id": "leticia-2027-06-04",
+ "kind": "plan",
+ "offer": {
+  "destino": "Leticia",
+  "pais": "Colombia",
+  "region": "Colombia",
+  "aerolinea": "LATAM",
+  "precio": 566900,
+  "escalas": "directo",
+  "ida": "2027-06-04",
+  "vuelta": "2027-06-10",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20LET%20from%20BOG%20on%202027-06-04%20through%202027-06-10&curr=COP&hl=es-419",
+  "sheet_row": 134,
+  "escala_larga": ""
+ },
+ "note": "No quedan destinos nuevos; el que lleva más tiempo sin Reel diario es Leticia (último 16 nov, hace 38 días). Ninguna oferta de Leticia con 0–1 días libres. 4–10 jun: score 5 − 1 (sale en 162 días) + 0 (3–4 días libres: 3 según el calendario, 4 en el Price log) + 0 (7 días) = 4, 13% bajo el mínimo usual; 21–28 may sin fila en el Price log. LATAM directo. Ocasión: lunes festivo del Sagrado Corazón (7 jun). Sin compañera de viaje.",
+ "teaser": null,
+ "hora_salida": null,
+ "hook": "¿Tres países en un solo día sin subirte a otro avión?",
+ "buddy": false,
+ "ocasion": {
+  "nombre": "Lunes festivo del Sagrado Corazón (7 jun)",
+  "fechas": "2027-06-07",
+  "fuente": "fecha fija (pestaña Holidays del Price log)"
+ },
+ "que_hacer": "Puente festivo en Leticia. Navega el Amazonas hasta Puerto Nariño, busca delfines rosados en los lagos de Tarapoto y cruza a pie a Tabatinga, en Brasil.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "Sube, sube… y cuando bajas, ¡sorpresa! Vuelo directo y abajo un tapete verde con ríos que serpentean como culebras.",
+  "llegada": "Abran la puerta, que llegamos a… ¡Leticia, en pleno puente festivo! El calor húmedo te empaña hasta las gafas.",
+  "dia1": "Por la tarde, al parque Santander: miles de pericos llegan en bandada y la plaza se vuelve un concierto.",
+  "dia2": "Mañanita de lancha río arriba por el Amazonas hasta Puerto Nariño, un pueblito donde no circulan carros.",
+  "dia3": "Pa' recargar pilas, canoa por los lagos de Tarapoto: los delfines rosados salen a respirar al ladito.",
+  "dia4": "El lunes festivo, tres países en un día: a pie a Tabatinga, Brasil, y en lancha a Santa Rosa, Perú.",
+  "dia5": "Antes de volver, una laguna llena de victoria regia: hojas redondas tan grandes que parecen bandejas flotando."
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white airplane flying across a calm blue sky in the upper part. Far below, an endless flat green rainforest canopy with a few winding brown rivers curving like snakes, no towns, no buildings, no recognisable landmarks. Calm open sky in the top third.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a small simple tropical airport: a low white building with a plain blank wall and a light metal roof, completely blank with no writing anywhere, tall dense green jungle trees and a few palms behind, one bright red flowering bush, hot sunny sky with a few white clouds, calm top third. A very wide, completely empty light grey sidewalk across the whole lower third of the picture.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A small tropical town square at sunset: a few big leafy trees full of hundreds of small green parakeets flying around them in flocks, a simple white bandstand kiosk and low colourful houses with blank fronts behind, orange and pink sunset sky, calm top third. A very wide, completely empty paved plaza across the whole lower third of the picture.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The wide brown Amazon river seen from a small wooden boat dock: dense green jungle on both banks, a long narrow wooden river boat with a plain blue roof moored at the dock, a tiny village of wooden houses on stilts with colourful walls on the far bank, sunny morning sky, calm top third. In the lower third a very wide, completely empty wooden dock with a plain edge.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A calm dark jungle lake surrounded by tall green rainforest trees: two pink river dolphins with long thin snouts rising out of the water with small splashes, a simple empty wooden canoe floating at the right edge, soft morning light, calm top third. In the lower third a wide, completely empty muddy riverbank with a few roots and ferns.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A riverside border town on a wide brown river: on the left a street with small colourful shops with blank fronts, on the right a few small wooden motor boats moored at a simple wooden pier, green jungle on the far bank, sunny blue sky, calm top third. A very wide, completely empty concrete waterfront promenade across the whole lower third of the picture.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A quiet jungle lagoon covered with giant round floating water lily pads with raised edges, like huge green trays, with one big white and pink water lily flower, tall rainforest trees and hanging vines behind, soft afternoon light, calm top third. In the lower third a wide, completely empty wooden boardwalk along the edge of the lagoon.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of the Amazon rainforest near Leticia: a huge wide brown Amazon river curving through endless lush green jungle, a small wooden river boat with a plain blue roof, a few colourful macaws flying at the edges, bright daylight. The middle of the picture is calm open blue sky. An empty sandy riverbank in the bottom fifth."
+ },
+ "caption_es": {
+  "hook": "¿Tres países, selva y delfines rosados en 5 días con puente festivo? Pilla este plan, parce.",
+  "intro": "El Amazonas colombiano: ríos gigantes, selva que suena todo el día y una frontera con Brasil y Perú a la vuelta de la esquina.",
+  "pais": "Colombia",
+  "dias": [
+   {
+    "titulo": "Parque Santander",
+    "texto": "llega al atardecer y mira las bandadas de pericos llegar a dormir en los árboles."
+   },
+   {
+    "titulo": "Puerto Nariño",
+    "texto": "sube en lancha por el Amazonas hasta este pueblito sin carros."
+   },
+   {
+    "titulo": "Lagos de Tarapoto",
+    "texto": "sal en canoa a buscar delfines rosados."
+   },
+   {
+    "titulo": "Tres países",
+    "texto": "cruza a pie a Tabatinga, en Brasil, y en lancha a Santa Rosa, en Perú."
+   },
+   {
+    "titulo": "Victoria regia",
+    "texto": "busca las hojas flotantes gigantes en las lagunas cerca del río."
+   }
+  ],
+  "dato": "Leticia queda en la triple frontera: Colombia, Brasil y Perú se juntan a orillas del Amazonas.",
+  "para": "te gustan la naturaleza, los ríos y los animales",
+  "no_para": "odias el calor húmedo y los mosquitos, o quieres playa. Ojo: se exige la vacuna contra la fiebre amarilla (al menos 10 días antes) y se paga una tasa turística al llegar",
+  "hashtags": [
+   "#leticia",
+   "#amazonas",
+   "#quehacerenleticia"
+  ]
+ }
+}
