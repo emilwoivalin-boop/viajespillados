@@ -42,7 +42,7 @@ def shoot(url, out):
         page.add_init_script("Object.defineProperty(navigator,'webdriver',{get:()=>undefined})")
         page.goto(url, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(8000)
-        for label in ["Aceptar todo", "Accept all", "Rechazar todo", "Reject all"]:
+        for label in ["Aceptar todo", "Accept all", "Rechazar todo", "Reject all", "Rechazar todas", "Aceptar", "Accept"]:
             try:
                 page.get_by_role("button", name=label).click(timeout=1500)
                 page.wait_for_timeout(2000)
