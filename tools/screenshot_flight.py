@@ -31,12 +31,13 @@ def fill_place(page, label_patterns, value):
 def shoot(url, out):
     job = request_for(out)
     with sync_playwright() as p:
-        b = p.chromium.launch()
-        ctx = b.new_context(viewport={"width": 900, "height": 1600},
+        b = p.chromium.launch(args=['--disable-blink-features=AutomationControlled','--no-sandbox'])
+        ctx = b.new_context(extra_http_headers={"Accept-Language":"es-CO,es;q=0.9"},viewport={"width": 900, "height": 1600},
                             locale="es-CO", timezone_id="America/Bogota",
                             user_agent=("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
                                         "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"))
         page = ctx.new_page()
+        page.add_init_script("Object.defineProperty(navigator,'webdriver',{get:()=>undefined})")
         page.goto(url, wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(8000)
         for label in ["Aceptar todo", "Accept all", "Rechazar todo", "Reject all"]:
