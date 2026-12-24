@@ -2,6 +2,7 @@ name: TikTok – conectar / subir
 
 # auth   = una vez: pega el código que muestra viajespillados.com/tiktok/callback.html
 # upload = envía reels/<id>/reel.mp4 a los borradores (bandeja) de TikTok
+# push de tiktok-requests/<id>.json = upload automático de ese reel
 on:
   workflow_dispatch:
     inputs:
@@ -12,6 +13,9 @@ on:
       value:
         description: "upload: id del reel (carpeta en reels/) · auth: código de TikTok"
         required: true
+  push:
+    paths:
+      - "tiktok-requests/*.json"
 
 permissions:
   contents: write
@@ -28,20 +32,32 @@ jobs:
       - run: pip install --quiet requests
       - name: Ocultar el código en los registros
         run: |
-          V=$(jq -r '.inputs.value' "$GITHUB_EVENT_PATH")
-          if [ "$(jq -r '.inputs.mode' "$GITHUB_EVENT_PATH")" = "auth" ]; then echo "::add-mask::$V"; fi
+          V=$(jq -r '.inputs.value // empty' "$GITHUB_EVENT_PATH")
+          if [ "$(jq -r '.inputs.mode // empty' "$GITHUB_EVENT_PATH")" = "auth" ]; then echo "::add-mask::$V"; fi
       - name: TikTok
         env:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           GH_ADMIN_TOKEN: ${{ secrets.GH_ADMIN_TOKEN }}
-        run: python scripts/tiktok.py "$(jq -r '.inputs.mode' "$GITHUB_EVENT_PATH")" "$(jq -r '.inputs.value' "$GITHUB_EVENT_PATH")"
+        run: |
+          MODE=$(jq -r '.inputs.mode // empty' "$GITHUB_EVENT_PATH")
+          VALUE=$(jq -r '.inputs.value // empty' "$GITHUB_EVENT_PATH")
+          if [ -n "$MODE" ]; then
+            python scripts/tiktok.py "$MODE" "$VALUE"
+          else
+            for f in tiktok-requests/*.json; do
+              ID=$(jq -r '.id' "$f")
+              if [ -f "tiktok-uploaded/$ID.done" ]; then echo "ya subido: $ID"; continue; fi
+              python scripts/tiktok.py upload "$ID"
+              mkdir -p tiktok-uploaded && touch "tiktok-uploaded/$ID.done"
+            done
+          fi
       - name: Guardar resultado
         if: always()
         run: |
           git config user.name "viajespillados-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reels tiktok || true
-          git commit -m "TikTok: ${{ github.event.inputs.mode }}" || exit 0
+          git add reels tiktok tiktok-uploaded || true
+          git commit -m "TikTok: ${{ github.event.inputs.mode || 'upload-request' }}" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
