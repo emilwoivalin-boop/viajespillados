@@ -1,184 +1,183 @@
 {
-  "id": "aruba-2027-04-29",
-  "lang": "es",
-  "city": "Aruba",
-  "country": "ABW",
-  "place": "Aruba",
-  "voice": "es-CO-GonzaloNeural",
-  "rate": "+35%",
-  "cover_q": "¿Un faro con nombre de barco hundido?",
-  "facts": [
+ "id": "aruba-2027-04-29",
+ "lang": "es",
+ "city": "Aruba",
+ "country": "ABW",
+ "place": "Aruba",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "cover_q": "¿Esta isla fue el mayor exportador de aloe del mundo?",
+ "facts": [
+  {
+   "text": "¿Sabías que Aruba llegó a ser el mayor exportador de aloe del mundo? Lo trajeron en 1840 y todavía lo cultivan.",
+   "stickers": [
     {
-      "text": "¿Sabías que Aruba queda a solo 29 kilómetros de Venezuela? Es una isla seca, llena de cactus y sin selva.",
-      "stickers": [
-        {
-          "emoji": "🌵",
-          "x": 0.28,
-          "y": 0.42,
-          "size": 240,
-          "at": "cactus",
-          "sfx": "boing"
-        }
-      ],
-      "stat": {
-        "big": "29 km",
-        "small": "de Venezuela",
-        "at": "29",
-        "x": 0.62,
-        "y": 0.32,
-        "count": true,
-        "sfx": "ding"
-      },
-      "stick": {
-        "beats": [
-          {
-            "action": "teach_walk",
-            "x0": -0.15,
-            "x1": 0.17,
-            "t": 0
-          },
-          {
-            "action": "teach",
-            "t": 2.4
-          }
-        ]
-      },
-      "source": "https://en.wikipedia.org/wiki/Aruba"
-    },
-    {
-      "text": "En la punta norte está el faro California, de 1916. Le pusieron el nombre de un barco que naufragó cerca en 1891.",
-      "lat": 12.6138,
-      "lon": -70.0514,
-      "view": 1200,
-      "label": "Faro California",
-      "photo": "File:California Lighthouse at sunset.jpg",
-      "stick": {
-        "beats": [
-          {
-            "action": "tap",
-            "t": 0
-          },
-          {
-            "action": "teach",
-            "t": 2.0
-          }
-        ]
-      },
-      "source": "https://en.wikipedia.org/wiki/California_Lighthouse"
-    },
-    {
-      "text": "Aquí se habla papiamento, una lengua criolla que mezcla portugués, español, holandés y lenguas africanas. ¡Bon bini quiere decir bienvenido!",
-      "stickers": [
-        {
-          "emoji": "💬",
-          "x": 0.3,
-          "y": 0.44,
-          "size": 260,
-          "at": "papiamento",
-          "sfx": "pop"
-        },
-        {
-          "emoji": "👋",
-          "x": 0.74,
-          "y": 0.36,
-          "size": 220,
-          "at": "bienvenido",
-          "sfx": "sparkle"
-        }
-      ],
-      "stick": {
-        "beats": [
-          {
-            "action": "swing",
-            "t": 0
-          },
-          {
-            "action": "teach",
-            "t": 2.0
-          }
-        ]
-      },
-      "source": "https://en.wikipedia.org/wiki/Papiamento"
-    },
-    {
-      "text": "En Oranjestad está el Fuerte Zoutman, el edificio más antiguo de Aruba: lo terminaron en 1798 para proteger el puerto.",
-      "lat": 12.5178,
-      "lon": -70.0357,
-      "view": 1300,
-      "label": "Fuerte Zoutman",
-      "photo": "File:Willem III tower, Fort Zoutman, Oranjestad, ARUBA.JPG",
-      "stick": {
-        "beats": [
-          {
-            "action": "knock",
-            "t": 0
-          },
-          {
-            "action": "teach",
-            "t": 1.7
-          }
-        ]
-      },
-      "source": "https://en.wikipedia.org/wiki/Fort_Zoutman"
-    },
-    {
-      "text": "Y desde 1986 Aruba es un país propio dentro del Reino de los Países Bajos, con su bandera y su moneda: el florín.",
-      "stickers": [
-        {
-          "emoji": "🇦🇼",
-          "x": 0.3,
-          "y": 0.46,
-          "size": 240,
-          "at": "bandera",
-          "sfx": "pop"
-        },
-        {
-          "emoji": "💰",
-          "x": 0.74,
-          "y": 0.48,
-          "size": 220,
-          "at": "florín",
-          "sfx": "ding"
-        }
-      ],
-      "stat": {
-        "big": "1986",
-        "small": "país propio",
-        "at": "1986",
-        "y": 0.3,
-        "count": false,
-        "drumroll": true,
-        "sfx": "tada"
-      },
-      "stick": {
-        "beats": [
-          {
-            "action": "celebrate",
-            "t": 0
-          },
-          {
-            "action": "teach",
-            "t": 1.5
-          }
-        ]
-      },
-      "source": "https://en.wikipedia.org/wiki/Aruba#History"
+     "emoji": "🌵",
+     "x": 0.28,
+     "y": 0.42,
+     "size": 250,
+     "at": "aloe",
+     "sfx": "boing"
     }
-  ],
-  "end": {
-    "text": "",
-    "stick": {
-      "action": "wave",
-      "x0": 0.5,
-      "y": 0.86,
-      "size": 330
-    },
-    "title": "Datos de Aruba"
+   ],
+   "stat": {
+    "big": "1840",
+    "small": "llega el aloe",
+    "at": "1840",
+    "x": 0.62,
+    "y": 0.32,
+    "count": false,
+    "sfx": "ding"
+   },
+   "stick": {
+    "beats": [
+     {
+      "action": "teach_walk",
+      "x0": -0.15,
+      "x1": 0.17,
+      "t": 0
+     },
+     {
+      "action": "teach",
+      "t": 2.4
+     }
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Aruba"
   },
-  "caption": "5 datos de Aruba que seguro no sabías 📍\n\n1. Queda a solo 29 km de Venezuela y es una isla seca llena de cactus\n2. El faro California (1916) lleva el nombre de un barco que naufragó en 1891\n3. Se habla papiamento: \"bon bini\" quiere decir bienvenido\n4. El Fuerte Zoutman, terminado en 1798, es su edificio más antiguo\n5. Desde 1986 es un país propio dentro del Reino de los Países Bajos\n\n¿Cuál te sorprendió más? ✈️\n\n#datoscuriosos #viajespillados #aruba #caribe #onehappyisland",
-  "end_extras": {
-    "captura": "",
-    "price": 645976,
-    "shots": 0
+  {
+   "text": "En Eagle Beach crecen los fofoti, árboles torcidos por el viento que se volvieron la foto más famosa de la isla.",
+   "lat": 12.5515,
+   "lon": -70.0585,
+   "view": 1500,
+   "label": "Eagle Beach",
+   "photo": "File:Fofoti Tree, Eagle Beach, Aruba (28568601953).jpg",
+   "stick": {
+    "beats": [
+     {
+      "action": "tap",
+      "t": 0
+     },
+     {
+      "action": "teach",
+      "t": 2.0
+     }
+    ]
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:Fofoti_Tree,_Eagle_Beach,_Aruba_(28568601953).jpg"
+  },
+  {
+   "text": "Aruba queda al sur de la zona donde nacen los huracanes, así que casi siempre se salva de las tormentas.",
+   "stickers": [
+    {
+     "emoji": "🌧",
+     "x": 0.3,
+     "y": 0.44,
+     "size": 240,
+     "at": "huracanes",
+     "sfx": "whistle"
+    },
+    {
+     "emoji": "☀",
+     "x": 0.74,
+     "y": 0.34,
+     "size": 260,
+     "at": "salva",
+     "sfx": "sparkle"
+    }
+   ],
+   "stick": {
+    "beats": [
+     {
+      "action": "swing",
+      "t": 0
+     },
+     {
+      "action": "teach",
+      "t": 2.0
+     }
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Aruba"
+  },
+  {
+   "text": "En Oranjestad, la torre Willem III del Fuerte Zoutman se terminó en 1868 y funcionó como faro. Hoy hace parte del museo histórico.",
+   "lat": 12.5178,
+   "lon": -70.0357,
+   "view": 1200,
+   "label": "Torre Willem III",
+   "photo": "File:Willem III tower, Fort Zoutman, Oranjestad, ARUBA.JPG",
+   "stick": {
+    "beats": [
+     {
+      "action": "knock",
+      "t": 0
+     },
+     {
+      "action": "teach",
+      "t": 1.7
+     }
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Fort_Zoutman"
+  },
+  {
+   "text": "Y el Parque Nacional Arikok, protegido desde el año 2000, ocupa el veinte por ciento de toda la isla.",
+   "stickers": [
+    {
+     "emoji": "⛰",
+     "x": 0.3,
+     "y": 0.48,
+     "size": 250,
+     "at": "Arikok",
+     "sfx": "pop"
+    },
+    {
+     "emoji": "🌳",
+     "x": 0.75,
+     "y": 0.48,
+     "size": 220,
+     "at": "isla",
+     "sfx": "pop"
+    }
+   ],
+   "stat": {
+    "big": "20 %",
+    "small": "de la isla",
+    "at": "veinte",
+    "y": 0.3,
+    "count": true,
+    "sfx": "tada"
+   },
+   "stick": {
+    "beats": [
+     {
+      "action": "celebrate",
+      "t": 0
+     },
+     {
+      "action": "teach",
+      "t": 1.5
+     }
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Aruba"
   }
+ ],
+ "end": {
+  "text": "",
+  "stick": {
+   "action": "wave",
+   "x0": 0.5,
+   "y": 0.86,
+   "size": 330
+  },
+  "title": "Datos de Aruba"
+ },
+ "caption": "5 datos de Aruba que seguro no sabías 📍\n\n1. Llegó a ser el mayor exportador de aloe del mundo\n2. En Eagle Beach están los fofoti, los árboles torcidos por el viento\n3. Queda al sur de la zona de huracanes y casi siempre se salva\n4. La torre Willem III (1868) del Fuerte Zoutman funcionó como faro\n5. El Parque Nacional Arikok ocupa el 20 % de la isla\n\n¿Cuál te sorprendió más? ✈️\n\n#datoscuriosos #viajespillados #aruba #caribe #onehappyisland",
+ "end_extras": {
+  "captura": "",
+  "price": 645976,
+  "shots": 0
+ }
 }
