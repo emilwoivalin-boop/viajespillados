@@ -1,133 +1,237 @@
 {
- "fecha": "2026-12-24",
- "generado": "2026-12-24 01:12",
+ "fecha": "2026-12-25",
+ "generado": "2026-12-25 01:10",
  "ofertas": [
   {
-   "row": 188,
-   "destino": "Miami",
-   "precio_oferta": 1317430,
-   "fechas": "2027-06-07/2027-06-15",
-   "dias_libres": 6,
+   "row": 192,
+   "destino": "Punta Cana",
+   "precio_oferta": 983983,
+   "fechas": "2027-06-11/2027-06-20",
+   "dias_libres": 5,
    "en_vivo": {
-    "precio": 1317430,
+    "precio": 983640,
     "aerolineas": [
-     "Emirates"
+     "Arajet"
     ],
     "escalas": 0,
-    "duracion_min": 215,
+    "duracion_min": 172,
     "escalas_detalle": [],
-    "salida": "2027-06-07T17:15"
+    "salida": "2027-06-11T16:25"
    },
-   "alternativa": {
-    "fechas": "2027-06-05/2027-06-13",
-    "dias_libres": 4,
-    "precio": 1347770,
+   "alternativa": null,
+   "busquedas": 1
+  },
+  {
+   "row": 193,
+   "destino": "San Andrés",
+   "precio_oferta": 275000,
+   "fechas": "2027-02-07/2027-02-16",
+   "dias_libres": 7,
+   "en_vivo": {
+    "precio": 275000,
     "aerolineas": [
-     "American"
+     "LATAM"
     ],
     "escalas": 0,
+    "duracion_min": 135,
     "escalas_detalle": [],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MIA%20from%20BOG%20on%202027-06-05%20through%202027-06-13&curr=COP&hl=es-419"
+    "salida": "2027-02-07T19:00"
    },
+   "alternativa": null,
    "busquedas": 7
   },
   {
-   "row": 189,
-   "destino": "Curaçao",
-   "precio_oferta": 1434815,
-   "fechas": "2027-01-16/2027-01-23",
-   "dias_libres": 5,
+   "row": 194,
+   "destino": "Tokio",
+   "precio_oferta": 4635585,
+   "fechas": "2027-05-08/2027-05-14",
+   "dias_libres": 4,
    "en_vivo": {
-    "precio": 1441759,
+    "precio": 4635585,
     "aerolineas": [
-     "Wingo"
-    ],
-    "escalas": 0,
-    "duracion_min": 115,
-    "escalas_detalle": [],
-    "salida": "2027-01-16T16:20"
-   },
-   "alternativa": null,
-   "busquedas": 2
-  },
-  {
-   "row": 190,
-   "destino": "Singapur",
-   "precio_oferta": 6077687,
-   "fechas": "2027-06-07/2027-06-14",
-   "dias_libres": 5,
-   "en_vivo": {
-    "precio": 6130808,
-    "aerolineas": [
-     "Avianca",
-     "Etihad"
+     "Air Canada"
     ],
     "escalas": 2,
-    "duracion_min": 2675,
+    "duracion_min": 2395,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
+      "aeropuerto": "YUL",
+      "min": 290,
+      "noche": false,
+      "raw": {
+       "duration": 290
+      }
+     },
+     {
+      "ciudad": "Aeropuerto Internacional de Vancouver",
+      "aeropuerto": "YVR",
+      "min": 789,
+      "noche": false,
+      "raw": {
+       "duration": 789
+      }
+     }
+    ],
+    "salida": "2027-05-08T09:00"
+   },
+   "alternativa": {
+    "fechas": "2027-05-08/2027-05-13",
+    "dias_libres": 3,
+    "precio": 4635585,
+    "aerolineas": [
+     "Air Canada"
+    ],
+    "escalas": 2,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
+      "aeropuerto": "YUL",
+      "min": 290,
+      "noche": false,
+      "raw": {
+       "duration": 290
+      }
+     },
+     {
+      "ciudad": "Aeropuerto Internacional de Vancouver",
+      "aeropuerto": "YVR",
+      "min": 789,
+      "noche": false,
+      "raw": {
+       "duration": 789
+      }
+     }
+    ],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20NRT%20from%20BOG%20on%202027-05-08%20through%202027-05-13&curr=COP&hl=es-419"
+   },
+   "busquedas": 6
+  },
+  {
+   "row": 195,
+   "destino": "Malta",
+   "precio_oferta": 3426696,
+   "fechas": "2027-06-03/2027-06-09",
+   "dias_libres": 4,
+   "en_vivo": {
+    "precio": 3424140,
+    "aerolineas": [
+     "Lufthansa",
+     "SWISS"
+    ],
+    "escalas": 2,
+    "duracion_min": 1580,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto de Fráncfort del Meno",
+      "aeropuerto": "FRA",
+      "min": 215,
+      "noche": false,
+      "raw": {
+       "duration": 215
+      }
+     },
+     {
+      "ciudad": "Aeropuerto de Zúrich",
+      "aeropuerto": "ZRH",
+      "min": 540,
+      "noche": false,
+      "raw": {
+       "duration": 540
+      }
+     }
+    ],
+    "salida": "2027-06-03T23:30"
+   },
+   "alternativa": {
+    "fechas": "2027-06-03/2027-06-08",
+    "dias_libres": 3,
+    "precio": 3558431,
+    "aerolineas": [
+     "Lufthansa"
+    ],
+    "escalas": 1,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto de Fráncfort del Meno",
+      "aeropuerto": "FRA",
+      "min": 190,
+      "noche": false,
+      "raw": {
+       "duration": 190
+      }
+     }
+    ],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MLA%20from%20BOG%20on%202027-06-03%20through%202027-06-08&curr=COP&hl=es-419"
+   },
+   "busquedas": 6
+  },
+  {
+   "row": 196,
+   "destino": "Tokio",
+   "precio_oferta": 3928059,
+   "fechas": "2027-02-02/2027-03-04",
+   "dias_libres": 23,
+   "en_vivo": {
+    "precio": 3908615,
+    "aerolineas": [
+     "Air Canada"
+    ],
+    "escalas": 2,
+    "duracion_min": 2490,
     "escalas_detalle": [
      {
       "ciudad": "Aeropuerto Internacional Toronto Pearson",
       "aeropuerto": "YYZ",
-      "min": 380,
+      "min": 335,
       "noche": false,
       "raw": {
-       "duration": 380
+       "duration": 335
       }
      },
      {
-      "ciudad": "Zayed International Airport",
-      "aeropuerto": "AUH",
-      "min": 640,
+      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
+      "aeropuerto": "YUL",
+      "min": 880,
       "noche": false,
       "raw": {
-       "duration": 640
+       "duration": 880
       }
      }
     ],
-    "salida": "2027-06-07T00:05"
-   },
-   "alternativa": null,
-   "busquedas": 9
-  },
-  {
-   "row": 191,
-   "destino": "Río de Janeiro",
-   "precio_oferta": 1586313,
-   "fechas": "2027-03-01/2027-03-04",
-   "dias_libres": 4,
-   "en_vivo": {
-    "precio": 1563834,
-    "aerolineas": [
-     "Avianca",
-     "Gol"
-    ],
-    "escalas": 1,
-    "duracion_min": 665,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional de São Paulo-Guarulhos",
-      "aeropuerto": "GRU",
-      "min": 230,
-      "noche": false,
-      "raw": {
-       "duration": 230
-      }
-     }
-    ],
-    "salida": "2027-03-01T17:05"
+    "salida": "2027-02-02T09:00"
    },
    "alternativa": {
-    "fechas": "2027-03-04/2027-03-06",
-    "dias_libres": 2,
-    "precio": 1541875,
+    "fechas": "2027-01-30/2027-03-01",
+    "dias_libres": 21,
+    "precio": 3908615,
     "aerolineas": [
-     "Avianca"
+     "Air Canada"
     ],
-    "escalas": 0,
-    "escalas_detalle": [],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20GIG%20from%20BOG%20on%202027-03-04%20through%202027-03-06&curr=COP&hl=es-419"
+    "escalas": 2,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Toronto Pearson",
+      "aeropuerto": "YYZ",
+      "min": 90,
+      "noche": false,
+      "raw": {
+       "duration": 90
+      }
+     },
+     {
+      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
+      "aeropuerto": "YUL",
+      "min": 1125,
+      "noche": false,
+      "raw": {
+       "duration": 1125
+      }
+     }
+    ],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20NRT%20from%20BOG%20on%202027-01-30%20through%202027-03-01&curr=COP&hl=es-419"
    },
-   "busquedas": 9
+   "busquedas": 7
   }
  ],
  "busquedas_total": 27
