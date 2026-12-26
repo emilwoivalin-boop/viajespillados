@@ -1,0 +1,62 @@
+{
+ "answer": "Montego Bay",
+ "clues": [
+  {
+   "text": "aquí te saludan con un «Wah gwaan», y el plato estrella es el pollo jerk, bien picante.",
+   "stickers": [
+    {
+     "emoji": "👋",
+     "at": "Wah",
+     "x": 0.28,
+     "y": 0.45,
+     "size": 240
+    },
+    {
+     "emoji": "🌶",
+     "at": "picante",
+     "x": 0.72,
+     "y": 0.5,
+     "size": 230
+    }
+   ]
+  },
+  {
+   "text": "en esta isla nació el reggae, y en sus montañas crece el famoso café Blue Mountain.",
+   "stickers": [
+    {
+     "emoji": "🎶",
+     "at": "reggae",
+     "x": 0.27,
+     "y": 0.44,
+     "size": 240
+    },
+    {
+     "emoji": "⛰",
+     "at": "montañas",
+     "x": 0.72,
+     "y": 0.5,
+     "size": 240
+    }
+   ]
+  },
+  {
+   "text": "es una bahía en la costa norte de Jamaica, famosa por playas como Doctor's Cave Beach.",
+   "stickers": [
+    {
+     "emoji": "🏝",
+     "at": "costa",
+     "x": 0.28,
+     "y": 0.46,
+     "size": 240
+    },
+    {
+     "emoji": "🏖",
+     "at": "playas",
+     "x": 0.72,
+     "y": 0.43,
+     "size": 240
+    }
+   ]
+  }
+ ]
+}

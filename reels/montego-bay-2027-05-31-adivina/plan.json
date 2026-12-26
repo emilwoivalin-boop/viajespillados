@@ -1,0 +1,17 @@
+{
+ "id": "montego-bay-2027-05-31-adivina",
+ "kind": "guess",
+ "offer": {
+  "destino": "Montego Bay",
+  "pais": "Jamaica",
+  "region": "Caribe e islas",
+  "aerolinea": "Wingo",
+  "precio": 818391,
+  "escalas": "directo",
+  "ida": "2027-05-31",
+  "vuelta": "2027-06-06",
+  "fechas": "2027-05-31/2027-06-06",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20MBJ%20from%20BOG%20on%202027-05-31%20through%202027-06-06&curr=COP&hl=es-419",
+  "sheet_row": 147
+ }
+}
