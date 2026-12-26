@@ -1,238 +1,124 @@
 {
- "fecha": "2026-12-25",
- "generado": "2026-12-25 01:10",
+ "fecha": "2026-12-26",
+ "generado": "2026-12-26 01:09",
  "ofertas": [
   {
-   "row": 192,
-   "destino": "Punta Cana",
-   "precio_oferta": 983983,
-   "fechas": "2027-06-11/2027-06-20",
+   "row": 197,
+   "destino": "La Habana",
+   "precio_oferta": 686434,
+   "fechas": "2027-02-13/2027-02-20",
    "dias_libres": 5,
    "en_vivo": {
-    "precio": 983640,
+    "precio": 686434,
     "aerolineas": [
-     "Arajet"
+     "Wingo"
     ],
     "escalas": 0,
-    "duracion_min": 172,
+    "duracion_min": 214,
     "escalas_detalle": [],
-    "salida": "2027-06-11T16:25"
+    "salida": "2027-02-13T04:35"
    },
    "alternativa": null,
-   "busquedas": 1
+   "busquedas": 2
   },
   {
-   "row": 193,
-   "destino": "San Andrés",
-   "precio_oferta": 275000,
-   "fechas": "2027-02-07/2027-02-16",
-   "dias_libres": 7,
+   "row": 198,
+   "destino": "Montego Bay",
+   "precio_oferta": 870632,
+   "fechas": "2027-02-22/2027-03-01",
+   "dias_libres": 6,
    "en_vivo": {
-    "precio": 275000,
+    "precio": 870632,
     "aerolineas": [
-     "LATAM"
+     "Wingo"
     ],
     "escalas": 0,
-    "duracion_min": 135,
+    "duracion_min": 168,
     "escalas_detalle": [],
-    "salida": "2027-02-07T19:00"
-   },
-   "alternativa": null,
-   "busquedas": 7
-  },
-  {
-   "row": 194,
-   "destino": "Tokio",
-   "precio_oferta": 4635585,
-   "fechas": "2027-05-08/2027-05-14",
-   "dias_libres": 4,
-   "en_vivo": {
-    "precio": 4635585,
-    "aerolineas": [
-     "Air Canada"
-    ],
-    "escalas": 2,
-    "duracion_min": 2395,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
-      "aeropuerto": "YUL",
-      "min": 290,
-      "noche": false,
-      "raw": {
-       "duration": 290
-      }
-     },
-     {
-      "ciudad": "Aeropuerto Internacional de Vancouver",
-      "aeropuerto": "YVR",
-      "min": 789,
-      "noche": false,
-      "raw": {
-       "duration": 789
-      }
-     }
-    ],
-    "salida": "2027-05-08T09:00"
+    "salida": "2027-02-22T11:05"
    },
    "alternativa": {
-    "fechas": "2027-05-08/2027-05-13",
-    "dias_libres": 3,
-    "precio": 4635585,
+    "fechas": "2027-02-22/2027-02-28",
+    "dias_libres": 5,
+    "precio": 893627,
     "aerolineas": [
-     "Air Canada"
+     "Wingo"
     ],
-    "escalas": 2,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
-      "aeropuerto": "YUL",
-      "min": 290,
-      "noche": false,
-      "raw": {
-       "duration": 290
-      }
-     },
-     {
-      "ciudad": "Aeropuerto Internacional de Vancouver",
-      "aeropuerto": "YVR",
-      "min": 789,
-      "noche": false,
-      "raw": {
-       "duration": 789
-      }
-     }
-    ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20NRT%20from%20BOG%20on%202027-05-08%20through%202027-05-13&curr=COP&hl=es-419"
+    "escalas": 0,
+    "escalas_detalle": [],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MBJ%20from%20BOG%20on%202027-02-22%20through%202027-02-28&curr=COP&hl=es-419"
    },
-   "busquedas": 6
+   "busquedas": 9
   },
   {
-   "row": 195,
-   "destino": "Malta",
-   "precio_oferta": 3426696,
-   "fechas": "2027-06-03/2027-06-09",
-   "dias_libres": 4,
+   "row": 200,
+   "destino": "Bali",
+   "precio_oferta": 5902010,
+   "fechas": "2027-05-09/2027-05-17",
+   "dias_libres": 5,
    "en_vivo": {
-    "precio": 3424140,
+    "precio": 5897310,
     "aerolineas": [
-     "Lufthansa",
-     "SWISS"
+     "Avianca",
+     "China Airlines"
     ],
     "escalas": 2,
-    "duracion_min": 1580,
+    "duracion_min": 2545,
     "escalas_detalle": [
      {
-      "ciudad": "Aeropuerto de Fráncfort del Meno",
-      "aeropuerto": "FRA",
-      "min": 215,
+      "ciudad": "Aeropuerto Internacional John F. Kennedy",
+      "aeropuerto": "JFK",
+      "min": 680,
       "noche": false,
       "raw": {
-       "duration": 215
+       "duration": 680
       }
      },
      {
-      "ciudad": "Aeropuerto de Zúrich",
-      "aeropuerto": "ZRH",
-      "min": 540,
+      "ciudad": "Aeropuerto Internacional de Taiwán Taoyuan",
+      "aeropuerto": "TPE",
+      "min": 200,
       "noche": false,
       "raw": {
-       "duration": 540
+       "duration": 200
       }
      }
     ],
-    "salida": "2027-06-03T23:30"
+    "salida": "2027-05-09T07:10"
    },
    "alternativa": {
-    "fechas": "2027-06-03/2027-06-08",
-    "dias_libres": 3,
-    "precio": 3558431,
+    "fechas": "2027-05-08/2027-05-15",
+    "dias_libres": 4,
+    "precio": 6045580,
     "aerolineas": [
-     "Lufthansa"
-    ],
-    "escalas": 1,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto de Fráncfort del Meno",
-      "aeropuerto": "FRA",
-      "min": 190,
-      "noche": false,
-      "raw": {
-       "duration": 190
-      }
-     }
-    ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MLA%20from%20BOG%20on%202027-06-03%20through%202027-06-08&curr=COP&hl=es-419"
-   },
-   "busquedas": 6
-  },
-  {
-   "row": 196,
-   "destino": "Tokio",
-   "precio_oferta": 3928059,
-   "fechas": "2027-02-02/2027-03-04",
-   "dias_libres": 23,
-   "en_vivo": {
-    "precio": 3908615,
-    "aerolineas": [
-     "Air Canada"
-    ],
-    "escalas": 2,
-    "duracion_min": 2490,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional Toronto Pearson",
-      "aeropuerto": "YYZ",
-      "min": 335,
-      "noche": false,
-      "raw": {
-       "duration": 335
-      }
-     },
-     {
-      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
-      "aeropuerto": "YUL",
-      "min": 880,
-      "noche": false,
-      "raw": {
-       "duration": 880
-      }
-     }
-    ],
-    "salida": "2027-02-02T09:00"
-   },
-   "alternativa": {
-    "fechas": "2027-01-30/2027-03-01",
-    "dias_libres": 21,
-    "precio": 3908615,
-    "aerolineas": [
-     "Air Canada"
+     "Avianca",
+     "China Airlines"
     ],
     "escalas": 2,
     "escalas_detalle": [
      {
-      "ciudad": "Aeropuerto Internacional Toronto Pearson",
-      "aeropuerto": "YYZ",
-      "min": 90,
+      "ciudad": "Aeropuerto Internacional John F. Kennedy",
+      "aeropuerto": "JFK",
+      "min": 1530,
       "noche": false,
       "raw": {
-       "duration": 90
+       "duration": 1530
       }
      },
      {
-      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
-      "aeropuerto": "YUL",
-      "min": 1125,
+      "ciudad": "Aeropuerto Internacional de Taiwán Taoyuan",
+      "aeropuerto": "TPE",
+      "min": 200,
       "noche": false,
       "raw": {
-       "duration": 1125
+       "duration": 200
       }
      }
     ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20NRT%20from%20BOG%20on%202027-01-30%20through%202027-03-01&curr=COP&hl=es-419"
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20DPS%20from%20BOG%20on%202027-05-08%20through%202027-05-15&curr=COP&hl=es-419"
    },
    "busquedas": 7
   }
  ],
- "busquedas_total": 27
+ "busquedas_total": 18
 }
