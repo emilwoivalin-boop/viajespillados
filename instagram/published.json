@@ -1730,6 +1730,30 @@
       "published_at": "2026-12-25 22:00",
       "carousel": false,
       "captura": false
+    },
+    {
+      "id": "la-habana-2026-12-26-686434",
+      "destino": "La Habana",
+      "precio": 686434,
+      "sheet_row": 197,
+      "media_id": "18113852105333694",
+      "permalink": "https://www.instagram.com/p/Dha6OgSFP7K/",
+      "image": "https://viajespillados.com/instagram/img/la-habana-2026-12-26-686434.jpg",
+      "published_at": "2026-12-26 12:39",
+      "carousel": true,
+      "captura": false
+    },
+    {
+      "id": "montego-bay-2026-12-26-893627",
+      "destino": "Montego Bay",
+      "precio": 893627,
+      "sheet_row": 198,
+      "media_id": "18113852105333694",
+      "permalink": "https://www.instagram.com/p/Dha6OgSFP7K/",
+      "image": "https://viajespillados.com/instagram/img/montego-bay-2026-12-26-893627.jpg",
+      "published_at": "2026-12-26 12:39",
+      "carousel": true,
+      "captura": false
     }
   ]
 }
