@@ -1,124 +1,105 @@
 {
- "fecha": "2026-12-26",
- "generado": "2026-12-26 01:09",
+ "fecha": "2026-12-27",
+ "generado": "2026-12-27 01:08",
  "ofertas": [
   {
-   "row": 197,
-   "destino": "La Habana",
-   "precio_oferta": 686434,
-   "fechas": "2027-02-13/2027-02-20",
-   "dias_libres": 5,
+   "row": 202,
+   "destino": "Lisboa",
+   "precio_oferta": 3384924,
+   "fechas": "2027-06-05/2027-06-12",
+   "dias_libres": 4,
    "en_vivo": {
-    "precio": 686434,
+    "precio": 3384924,
     "aerolineas": [
-     "Wingo"
+     "Air Canada"
     ],
-    "escalas": 0,
-    "duracion_min": 214,
-    "escalas_detalle": [],
-    "salida": "2027-02-13T04:35"
+    "escalas": 1,
+    "duracion_min": 1100,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
+      "aeropuerto": "YUL",
+      "min": 320,
+      "noche": false,
+      "raw": {
+       "duration": 320
+      }
+     }
+    ],
+    "salida": "2027-06-05T09:00"
    },
-   "alternativa": null,
+   "alternativa": {
+    "fechas": "2027-06-04/2027-06-10",
+    "dias_libres": 3,
+    "precio": 3386967,
+    "aerolineas": [
+     "Air Canada"
+    ],
+    "escalas": 1,
+    "escalas_detalle": [
+     {
+      "ciudad": "Aeropuerto Internacional Toronto Pearson",
+      "aeropuerto": "YYZ",
+      "min": 410,
+      "noche": false,
+      "raw": {
+       "duration": 410
+      }
+     }
+    ],
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20LIS%20from%20BOG%20on%202027-06-04%20through%202027-06-10&curr=COP&hl=es-419"
+   },
    "busquedas": 2
   },
   {
-   "row": 198,
-   "destino": "Montego Bay",
-   "precio_oferta": 870632,
-   "fechas": "2027-02-22/2027-03-01",
-   "dias_libres": 6,
-   "en_vivo": {
-    "precio": 870632,
-    "aerolineas": [
-     "Wingo"
-    ],
-    "escalas": 0,
-    "duracion_min": 168,
-    "escalas_detalle": [],
-    "salida": "2027-02-22T11:05"
-   },
-   "alternativa": {
-    "fechas": "2027-02-22/2027-02-28",
-    "dias_libres": 5,
-    "precio": 893627,
-    "aerolineas": [
-     "Wingo"
-    ],
-    "escalas": 0,
-    "escalas_detalle": [],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MBJ%20from%20BOG%20on%202027-02-22%20through%202027-02-28&curr=COP&hl=es-419"
-   },
-   "busquedas": 9
-  },
-  {
-   "row": 200,
-   "destino": "Bali",
-   "precio_oferta": 5902010,
-   "fechas": "2027-05-09/2027-05-17",
+   "row": 203,
+   "destino": "Ciudad de México",
+   "precio_oferta": 898089,
+   "fechas": "2027-06-06/2027-06-14",
    "dias_libres": 5,
    "en_vivo": {
-    "precio": 5897310,
+    "precio": 896051,
     "aerolineas": [
-     "Avianca",
-     "China Airlines"
+     "Viva"
     ],
-    "escalas": 2,
-    "duracion_min": 2545,
+    "escalas": 1,
+    "duracion_min": 664,
     "escalas_detalle": [
      {
-      "ciudad": "Aeropuerto Internacional John F. Kennedy",
-      "aeropuerto": "JFK",
-      "min": 680,
+      "ciudad": "Aeropuerto Internacional de Cancún",
+      "aeropuerto": "CUN",
+      "min": 310,
       "noche": false,
       "raw": {
-       "duration": 680
-      }
-     },
-     {
-      "ciudad": "Aeropuerto Internacional de Taiwán Taoyuan",
-      "aeropuerto": "TPE",
-      "min": 200,
-      "noche": false,
-      "raw": {
-       "duration": 200
+       "duration": 310
       }
      }
     ],
-    "salida": "2027-05-09T07:10"
+    "salida": "2027-06-06T01:37"
    },
    "alternativa": {
-    "fechas": "2027-05-08/2027-05-15",
+    "fechas": "2027-06-05/2027-06-12",
     "dias_libres": 4,
-    "precio": 6045580,
+    "precio": 896051,
     "aerolineas": [
-     "Avianca",
-     "China Airlines"
+     "Viva"
     ],
-    "escalas": 2,
+    "escalas": 1,
     "escalas_detalle": [
      {
-      "ciudad": "Aeropuerto Internacional John F. Kennedy",
-      "aeropuerto": "JFK",
-      "min": 1530,
+      "ciudad": "Aeropuerto Internacional de Cancún",
+      "aeropuerto": "CUN",
+      "min": 310,
       "noche": false,
       "raw": {
-       "duration": 1530
-      }
-     },
-     {
-      "ciudad": "Aeropuerto Internacional de Taiwán Taoyuan",
-      "aeropuerto": "TPE",
-      "min": 200,
-      "noche": false,
-      "raw": {
-       "duration": 200
+       "duration": 310
       }
      }
     ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20DPS%20from%20BOG%20on%202027-05-08%20through%202027-05-15&curr=COP&hl=es-419"
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20NLU%20from%20BOG%20on%202027-06-05%20through%202027-06-12&curr=COP&hl=es-419"
    },
    "busquedas": 7
   }
  ],
- "busquedas_total": 18
+ "busquedas_total": 9
 }
