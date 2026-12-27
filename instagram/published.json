@@ -1754,6 +1754,18 @@
       "published_at": "2026-12-26 12:39",
       "carousel": true,
       "captura": false
+    },
+    {
+      "id": "cartagena-2026-12-26-87010",
+      "destino": "Cartagena",
+      "precio": 87010,
+      "sheet_row": 199,
+      "media_id": "18472376797185711",
+      "permalink": "https://www.instagram.com/p/Dhb3UZ1kaXQ/",
+      "image": "https://viajespillados.com/instagram/img/cartagena-2026-12-26-87010.jpg",
+      "published_at": "2026-12-26 21:33",
+      "carousel": false,
+      "captura": false
     }
   ]
 }
