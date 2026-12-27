@@ -1,0 +1,81 @@
+{
+ "id": "caracas-2027-05-01",
+ "kind": "plan",
+ "offer": {
+  "destino": "Caracas",
+  "pais": "Venezuela",
+  "region": "Sudamérica",
+  "aerolinea": "Wingo",
+  "precio": 725444,
+  "escalas": "directo",
+  "ida": "2027-05-01",
+  "vuelta": "2027-05-07",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20CCS%20from%20BOG%20on%202027-05-01%20through%202027-05-07&curr=COP&hl=es-419",
+  "sheet_row": 160,
+  "escala_larga": ""
+ },
+ "note": "No quedan destinos nuevos. El más antiguo con 30+ días es Ciudad de México (último 11 nov), pero su oferta (6–12 may) ya tuvo Reel → Caracas, último Reel diario hace 38 días (19 nov). Ofertas 1–7 mar y 1–7 abr ya tuvieron Reel; queda 1–7 may. Ninguna oferta de Caracas con 0–1 días libres. Score 5 − 1 (sale en 125 días) − 2 (5 días libres) + 0 (7 días) = 2, 14% bajo el mínimo usual. Wingo directo, 2 h. Sin ocasión (el 1 de mayo cae sábado, sin puente). Sin compañera de viaje.",
+ "teaser": null,
+ "hora_salida": null,
+ "hook": "¿Te le mides a subir una montaña y ver el mar Caribe desde arriba?",
+ "buddy": false,
+ "que_hacer": "Sube en teleférico al Ávila, recorre el centro histórico y vuela al archipiélago de Los Roques.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "Te doy una pista: dos horitas de vuelo directo y abajo una muralla verde de montañas cae al mar.",
+  "llegada": "Y la respuesta es… ¡Caracas! Sales del aeropuerto y la montaña verde del Ávila te recibe de frente.",
+  "dia1": "Arrancamos en la Plaza Bolívar: el Libertador a caballo y, a la vuelta, la casa donde nació.",
+  "dia2": "Al otro día, sendero por el Ávila: subes entre árboles y arriba tienes toda Caracas a tus pies.",
+  "dia3": "Ya de noche, a una arepera: pide una reina pepiada, rellena de pollo y aguacate, bien calientica.",
+  "dia4": "Pa' cambiar de aire, La Guaira: un puerto viejo de calles coloniales, metido entre montañas empinadas y el Caribe.",
+  "dia5": "Último día, y se viene la joya: avioneta a Los Roques, arena blanquísima y agua transparente."
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white airplane flying, and far below a generic South American tropical coastline: a long wall of steep green mountains dropping straight into a blue sea, no city, no landmarks. Calm light-blue sky in the top third.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a simple modern tropical airport terminal building with big glass windows, a few palm trees, and a huge steep green mountain range rising right behind it under a sunny blue sky, calm top third. In the lower third a wide, completely empty light-grey sidewalk.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A colonial Latin American main square in sunny daylight: a bronze equestrian statue of a general on a horse on a tall stone pedestal in the centre, tall leafy trees, a white colonial cathedral with a bell tower on one side, green mountains far in the background, calm blue sky in the top third. In the lower third a wide, completely empty paved plaza with tiled ground.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A mountain hiking trail on a lush green tropical mountainside: the dirt trail is clearly visible and empty, winding up through tall trees and ferns; from this viewpoint a big city of small buildings fills the valley far below, with more green mountains around it, sunny morning sky, calm top third. A wide, completely empty patch of trail with a plain rock to sit on in the lower third.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Evening street corner in a Latin American city at sunset with an orange-pink sky: a small cheerful arepa restaurant with a colourful striped awning, a counter with plates of round golden stuffed arepas filled with green avocado and shredded chicken, warm hanging lights, plain blank sign board with no writing, calm sky in the top third. In the lower third a wide, completely empty sidewalk.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. An old Caribbean colonial port town squeezed between very steep green mountains and the turquoise sea: narrow cobblestone street with low colourful colonial houses with red tile roofs and wooden windows, the blue Caribbean sea at the end of the street, sunny day, calm blue sky in the top third. The cobblestone street in the lower third is clearly visible and empty.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A tiny Caribbean coral island with a very white sand beach and crystal-clear turquoise shallow water, a small white propeller plane parked on a little airstrip at the side, a couple of palm trees, bright sunny day, calm blue sky in the top third. A wide, completely empty stretch of white sand across the lower third.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. The most iconic colourful view of Caracas: a big green mountain range (El Ávila) rising high behind a valley city of colourful buildings and a few tall towers, bright daylight. The middle of the picture is calm open blue sky. An empty green park lawn with a path in the bottom fifth."
+ },
+ "caption_es": {
+  "hook": "¿Caracas en 5 días, del Ávila a Los Roques? Pilla este plan, parce.",
+  "intro": "La capital de Venezuela, en un valle verde a los pies de la montaña del Ávila.",
+  "pais": "Venezuela",
+  "dias": [
+   {
+    "titulo": "Plaza Bolívar",
+    "texto": "recorre la plaza principal y visita la casa natal de Bolívar, a la vuelta."
+   },
+   {
+    "titulo": "Sendero del Ávila",
+    "texto": "sube por un camino del parque nacional y mira la ciudad desde arriba."
+   },
+   {
+    "titulo": "Noche de arepas",
+    "texto": "pide una reina pepiada o una de carne mechada."
+   },
+   {
+    "titulo": "La Guaira",
+    "texto": "camina el puerto viejo, entre montañas empinadas y el mar Caribe."
+   },
+   {
+    "titulo": "Los Roques",
+    "texto": "vuela a este archipiélago de arena blanca y agua transparente."
+   }
+  ],
+  "bonus": "Pasa por el Panteón Nacional, donde está la tumba de Simón Bolívar.",
+  "dato": "Simón Bolívar nació en Caracas en 1783",
+  "epoca": "diciembre a abril",
+  "para": "te gustan la historia, caminar montaña y comer rico",
+  "no_para": "no quieres ir a un país al que muchos gobiernos hoy desaconsejan viajar. Ojo: revisa los requisitos de entrada vigentes y lleva dólares en efectivo",
+  "versus": "Bogotá",
+  "hashtags": [
+   "#caracas",
+   "#venezuela",
+   "#quehacerencaracas"
+  ]
+ }
+}
