@@ -1,0 +1,334 @@
+{
+ "id": "caracas-2027-05-01",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Te le mides a subir una montaña y ver el mar Caribe desde arriba? Sábado 1 de mayo. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa' Venezuela!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  },
+  {
+   "text": "Te doy una pista: dos horitas de vuelo directo y abajo una muralla verde de montañas cae al mar.",
+   "media": {
+    "type": "file",
+    "path": "reels/caracas-2027-05-01/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Y la respuesta es… ¡Caracas! Sales del aeropuerto y la montaña verde del Ávila te recibe de frente.",
+   "media": {
+    "type": "file",
+    "path": "reels/caracas-2027-05-01/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.88,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "parachute",
+      "x0": 0.5
+     },
+     {
+      "action": "celebrate",
+      "word": "Caracas",
+      "mood": "laugh"
+     },
+     {
+      "action": "point",
+      "word": "Ávila",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Arrancamos en la Plaza Bolívar: el Libertador a caballo y, a la vuelta, la casa donde nació.",
+   "media": {
+    "type": "file",
+    "path": "reels/caracas-2027-05-01/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.15,
+      "x1": 0.25
+     },
+     {
+      "action": "photo",
+      "word": "caballo",
+      "mood": "wow"
+     },
+     {
+      "action": "wave",
+      "word": "casa"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "pin",
+     "word": "Bolívar",
+     "x": 0.5,
+     "y": 0.42,
+     "size": 180
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Al otro día, sendero por el Ávila: subes entre árboles y arriba tienes toda Caracas a tus pies.",
+   "media": {
+    "type": "file",
+    "path": "reels/caracas-2027-05-01/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.76,
+    "size": 320,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "sit",
+      "x0": 0.42
+     },
+     {
+      "action": "point",
+      "word": "Caracas",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "birds"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Ya de noche, a una arepera: pide una reina pepiada, rellena de pollo y aguacate, bien calientica.",
+   "media": {
+    "type": "file",
+    "path": "reels/caracas-2027-05-01/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.92,
+    "size": 440,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "eat",
+      "x0": 0.62
+     },
+     {
+      "action": "laugh",
+      "word": "calientica",
+      "mood": "love"
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "heart",
+     "word": "aguacate",
+     "x": 0.8,
+     "y": 0.5,
+     "size": 170
+    }
+   ],
+   "ambience": [
+    "crickets"
+   ],
+   "crowd": [],
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.3
+    }
+   ],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Pa' cambiar de aire, La Guaira: un puerto viejo de calles coloniales, metido entre montañas empinadas y el Caribe.",
+   "media": {
+    "type": "file",
+    "path": "reels/caracas-2027-05-01/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.5,
+      "x1": 0.52,
+      "y": 0.97,
+      "y1": 0.8,
+      "size": 470,
+      "size1": 300
+     },
+     {
+      "action": "point",
+      "word": "Caribe",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pops": [],
+   "ambience": [
+    "birds",
+    "waves"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "Último día, y se viene la joya: avioneta a Los Roques, arena blanquísima y agua transparente.",
+   "media": {
+    "type": "file",
+    "path": "reels/caracas-2027-05-01/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "y": 0.72,
+    "size": 320,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.15,
+      "x1": 0.45
+     },
+     {
+      "action": "celebrate",
+      "word": "joya",
+      "mood": "wow"
+     },
+     {
+      "action": "dive",
+      "word": "agua",
+      "x1": 0.4,
+      "y1": 0.93
+     }
+    ]
+   },
+   "pops": [
+    {
+     "icon": "plane",
+     "word": "avioneta",
+     "x": 0.82,
+     "y": 0.4,
+     "size": 180
+    }
+   ],
+   "ambience": [
+    "waves",
+    "steeldrum"
+   ],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": false
+  },
+  {
+   "text": "El viernes aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cinco días libres!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  }
+ ],
+ "end": {
+  "text": "¿Lo mejor? El vuelo ida y vuelta con Wingo sale en 725 mil pesos. Pilas, que vuela. El link está en el perfil: viajespillados punto com.",
+  "title": "7 días en Caracas",
+  "kicker": "",
+  "airline": "Wingo · vuelo directo",
+  "price": "$725.444",
+  "detail": "ida y vuelta · 1 may – 7 may",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/caracas-2027-05-01/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "7 días en Caracas desde Bogotá ✈️ Sube en teleférico al Ávila, recorre el centro histórico y vuela al archipiélago de Los Roques. Ida y vuelta con Wingo desde $725.444 (1 may – 7 may). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #caracas #ofertasdevuelos"
+}

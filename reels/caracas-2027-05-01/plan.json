@@ -77,5 +77,188 @@
    "#venezuela",
    "#quehacerencaracas"
   ]
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null,
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ]
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.88,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "parachute",
+      "x0": 0.5
+     },
+     {
+      "action": "celebrate",
+      "word": "Caracas",
+      "mood": "laugh"
+     },
+     {
+      "action": "point",
+      "word": "Ávila",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": null
+  },
+  "dia1": {
+   "stick": {
+    "y": 0.9,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.15,
+      "x1": 0.25
+     },
+     {
+      "action": "photo",
+      "word": "caballo",
+      "mood": "wow"
+     },
+     {
+      "action": "wave",
+      "word": "casa"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "pin",
+    "word": "Bolívar",
+    "x": 0.5,
+    "y": 0.42,
+    "size": 180
+   },
+   "ambience": "birds"
+  },
+  "dia2": {
+   "stick": {
+    "y": 0.76,
+    "size": 320,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "sit",
+      "x0": 0.42
+     },
+     {
+      "action": "point",
+      "word": "Caracas",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "birds"
+  },
+  "dia3": {
+   "stick": {
+    "y": 0.92,
+    "size": 440,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "eat",
+      "x0": 0.62
+     },
+     {
+      "action": "laugh",
+      "word": "calientica",
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "heart",
+    "word": "aguacate",
+    "x": 0.8,
+    "y": 0.5,
+    "size": 170
+   },
+   "ambience": "crickets",
+   "sfx": [
+    {
+     "kind": "clink",
+     "frac": 0.3
+    }
+   ]
+  },
+  "dia4": {
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.5,
+      "x1": 0.52,
+      "y": 0.97,
+      "y1": 0.8,
+      "size": 470,
+      "size1": 300
+     },
+     {
+      "action": "point",
+      "word": "Caribe",
+      "mood": "wow"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": [
+    "birds",
+    "waves"
+   ]
+  },
+  "dia5": {
+   "stick": {
+    "y": 0.72,
+    "size": 320,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "run",
+      "x0": -0.15,
+      "x1": 0.45
+     },
+     {
+      "action": "celebrate",
+      "word": "joya",
+      "mood": "wow"
+     },
+     {
+      "action": "dive",
+      "word": "agua",
+      "x1": 0.4,
+      "y1": 0.93
+     }
+    ]
+   },
+   "pop": {
+    "icon": "plane",
+    "word": "avioneta",
+    "x": 0.82,
+    "y": 0.4,
+    "size": 180
+   },
+   "ambience": [
+    "waves",
+    "steeldrum"
+   ]
+  }
  }
 }
