@@ -1,104 +1,55 @@
 {
- "fecha": "2026-12-27",
- "generado": "2026-12-27 01:08",
+ "fecha": "2026-12-28",
+ "generado": "2026-12-28 01:05",
  "ofertas": [
   {
-   "row": 202,
-   "destino": "Lisboa",
-   "precio_oferta": 3384924,
-   "fechas": "2027-06-05/2027-06-12",
-   "dias_libres": 4,
+   "row": 204,
+   "destino": "Barranquilla",
+   "precio_oferta": 253079,
+   "fechas": "2027-02-10/2027-02-13",
+   "dias_libres": 3,
    "en_vivo": {
-    "precio": 3384924,
+    "precio": 265238,
     "aerolineas": [
-     "Air Canada"
+     "JetSMART"
     ],
     "escalas": 1,
-    "duracion_min": 1100,
+    "duracion_min": 190,
     "escalas_detalle": [
      {
-      "ciudad": "Aeropuerto Internacional Pierre Elliott Trudeau",
-      "aeropuerto": "YUL",
-      "min": 320,
+      "ciudad": "Aeropuerto Internacional José María Córdova",
+      "aeropuerto": "MDE",
+      "min": 45,
       "noche": false,
       "raw": {
-       "duration": 320
+       "duration": 45
       }
      }
     ],
-    "salida": "2027-06-05T09:00"
+    "salida": "2027-02-10T10:25"
    },
    "alternativa": {
-    "fechas": "2027-06-04/2027-06-10",
-    "dias_libres": 3,
-    "precio": 3386967,
+    "fechas": "2027-02-11/2027-02-13",
+    "dias_libres": 2,
+    "precio": 265238,
     "aerolineas": [
-     "Air Canada"
+     "JetSMART"
     ],
     "escalas": 1,
     "escalas_detalle": [
      {
-      "ciudad": "Aeropuerto Internacional Toronto Pearson",
-      "aeropuerto": "YYZ",
-      "min": 410,
+      "ciudad": "Aeropuerto Internacional José María Córdova",
+      "aeropuerto": "MDE",
+      "min": 274,
       "noche": false,
       "raw": {
-       "duration": 410
+       "duration": 274
       }
      }
     ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20LIS%20from%20BOG%20on%202027-06-04%20through%202027-06-10&curr=COP&hl=es-419"
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20BAQ%20from%20BOG%20on%202027-02-11%20through%202027-02-13&curr=COP&hl=es-419"
    },
-   "busquedas": 2
-  },
-  {
-   "row": 203,
-   "destino": "Ciudad de México",
-   "precio_oferta": 898089,
-   "fechas": "2027-06-06/2027-06-14",
-   "dias_libres": 5,
-   "en_vivo": {
-    "precio": 896051,
-    "aerolineas": [
-     "Viva"
-    ],
-    "escalas": 1,
-    "duracion_min": 664,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional de Cancún",
-      "aeropuerto": "CUN",
-      "min": 310,
-      "noche": false,
-      "raw": {
-       "duration": 310
-      }
-     }
-    ],
-    "salida": "2027-06-06T01:37"
-   },
-   "alternativa": {
-    "fechas": "2027-06-05/2027-06-12",
-    "dias_libres": 4,
-    "precio": 896051,
-    "aerolineas": [
-     "Viva"
-    ],
-    "escalas": 1,
-    "escalas_detalle": [
-     {
-      "ciudad": "Aeropuerto Internacional de Cancún",
-      "aeropuerto": "CUN",
-      "min": 310,
-      "noche": false,
-      "raw": {
-       "duration": 310
-      }
-     }
-    ],
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20NLU%20from%20BOG%20on%202027-06-05%20through%202027-06-12&curr=COP&hl=es-419"
-   },
-   "busquedas": 7
+   "busquedas": 9
   }
  ],
  "busquedas_total": 9
