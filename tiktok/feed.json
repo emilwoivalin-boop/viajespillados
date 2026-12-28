@@ -1,5 +1,21 @@
 [
  {
+  "kind": "video",
+  "title": "Reel: Datos de Toronto",
+  "files": [
+   "reels/toronto-2027-04-15/reel.mp4",
+   "reels/toronto-2027-04-15/cover_ig.jpg"
+  ],
+  "caption": "5 datos de Toronto que seguro no sabías 📍\n\n1. Allí se hablan más de 180 idiomas y dialectos\n2. La Torre CN (553 m) fue 32 años la estructura independiente más alta del mundo\n3. Bajo el centro está el PATH: más de 30 km de túneles con tiendas\n4. Casa Loma, un castillo de 98 habitaciones construido entre 1911 y 1914\n5. Su nombre viene del mohawk tkaronto: donde los árboles se paran en el agua\n\n¿Cuál te sorprendió más? ✈️\n\n#datoscuriosos #viajespillados #toronto #canada #ontario",
+  "yt_title": "Datos curiosos de Toronto 📍",
+  "instagram": "https://www.instagram.com/reel/DhgrD0CI6Wj/",
+  "at": "2026-12-28 18:23",
+  "id": "video-2026-12-28 18:23",
+  "destinos": [
+   "Toronto"
+  ]
+ },
+ {
   "kind": "photos",
   "title": "Ofertas: Lisboa",
   "files": [
@@ -941,23 +957,6 @@
   "id": "video-2026-12-03 10:52",
   "destinos": [
    "Lisboa"
-  ]
- },
- {
-  "kind": "photos",
-  "title": "Ofertas: Montego Bay, Tijuana",
-  "files": [
-   "instagram/img/montego-bay-2026-12-03-573517.jpg",
-   "instagram/img/tijuana-2026-12-03-922563.jpg"
-  ],
-  "caption": "2 destinos que tienes que conocer 🌎\n\n📍 Montego Bay, Jamaica\nRelájate en Doctor's Cave Beach, ve hasta las playas de Negril y sube las cascadas de Dunn's River en Ocho Ríos.\n\n📍 Tijuana, México\nRecorre la Avenida Revolución, prueba vinos en el Valle de Guadalupe y come langosta en Puerto Nuevo.\n\n🗺️ Tijuana: escala larga en Ciudad de México, con tiempo para salir a conocerla.\n\n¿Cuál eliges? 👇\nVuelos baratos desde Bogotá en viajespillados.com ✈️\n\n#viajes #montegobay #tijuana #viajespillados",
-  "yt_title": "2 destinos que tienes que conocer 🌎",
-  "instagram": "https://www.instagram.com/p/DgfZfjHG7hC/",
-  "at": "2026-12-03 09:58",
-  "id": "photos-2026-12-03 09:58",
-  "destinos": [
-   "Montego Bay",
-   "Tijuana"
   ]
  }
 ]
