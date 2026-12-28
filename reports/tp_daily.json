@@ -1,20 +1,8 @@
 {
- "fecha": "2026-12-27",
- "generado": "2026-12-27 01:04",
+ "fecha": "2026-12-28",
+ "generado": "2026-12-28 01:02",
  "marker": "824451",
  "links": [
-  {
-   "row": 188,
-   "destino": "Miami",
-   "precio_oferta": 1347770,
-   "resultado": "sin precio"
-  },
-  {
-   "row": 189,
-   "destino": "Curaçao",
-   "precio_oferta": 1434815,
-   "resultado": "sin precio"
-  },
   {
    "row": 192,
    "destino": "Punta Cana",
@@ -46,12 +34,6 @@
    "resultado": "sin precio"
   },
   {
-   "row": 200,
-   "destino": "Bali",
-   "precio_oferta": 6045580,
-   "resultado": "sin precio"
-  },
-  {
    "row": 201,
    "destino": "Puerto Plata",
    "precio_oferta": 584211,
@@ -60,37 +42,37 @@
   {
    "row": 202,
    "destino": "Lisboa",
-   "precio_oferta": 3384924,
+   "precio_oferta": 3386967,
    "resultado": "sin precio"
   },
   {
    "row": 203,
    "destino": "Ciudad de México",
-   "precio_oferta": 898089,
+   "precio_oferta": 896051,
    "resultado": "sin precio"
   }
  ],
  "deals": [
   {
-   "destino_iata": "ROM",
-   "precio": 3192912,
-   "ida": "2027-02-07T09:00",
-   "vuelta": "2027-02-21T09:55",
-   "escalas_ida": 1,
-   "escalas_vuelta": 2,
-   "aerolinea": "Air Canada",
-   "aerolinea_iata": "AC",
-   "duracion_ida_min": 845,
-   "duracion_vuelta_min": 985,
-   "buscado": "2026-12-25",
-   "link_aviasales": "https://www.aviasales.com/search/BOG0702ROM21021?t=AC18019908001802076900001075BOGYULFCO18032037001803360000002965FCOFRAYULBOG_372627329e724e3749f88951ebc215a1_76871&search_date=25122026&expected_price_uuid=01a2ab88-29f1-8040-a117-892d9288f3a0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Zuf8d1GUANDakXb30nnQLA&expected_price_source=share&expected_price_currency=cop&expected_price=3192912&marker=824451",
-   "mediana_cache": 4384461,
-   "bajo_mediana": 0.272,
-   "precios_en_cache": 4
+   "destino_iata": "BAQ",
+   "precio": 253079,
+   "ida": "2027-02-10T08:20",
+   "vuelta": "2027-02-13T19:04",
+   "escalas_ida": 0,
+   "escalas_vuelta": 0,
+   "aerolinea": "Jet Airways",
+   "aerolinea_iata": "J6",
+   "duracion_ida_min": 99,
+   "duracion_vuelta_min": 96,
+   "buscado": "2026-12-27",
+   "link_aviasales": "https://www.aviasales.com/search/BOG1002BAQ13021?t=JA18022476001802253540000099BOGBAQ18025454401802551200000096BAQBOG_7998688f2d0f4ed370dd740fcf6b925f_6083&search_date=27122026&expected_price_uuid=01a2b908-eacd-8031-6c99-4eb724f2e9af&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vV2tTkYUZNFCXhcGjBd7fQ&expected_price_source=share&expected_price_currency=cop&expected_price=253079&marker=824451",
+   "mediana_cache": 498046,
+   "bajo_mediana": 0.492,
+   "precios_en_cache": 15
   },
   {
    "destino_iata": "CUN",
-   "precio": 1126034,
+   "precio": 1130187,
    "ida": "2027-03-06T02:10",
    "vuelta": "2027-03-12T21:25",
    "escalas_ida": 1,
@@ -100,10 +82,10 @@
    "duracion_ida_min": 411,
    "duracion_vuelta_min": 199,
    "buscado": "2026-12-27",
-   "link_aviasales": "https://www.aviasales.com/search/BOG0603CUN12031?t=VB18042990001804337100000635BOGNLUCUN18048867001804898640000199CUNBOG_0ae8f060c877ad5f046e6e6a6e91dce7_27077&search_date=27122026&expected_price_uuid=01a2b4e0-7e07-8030-28f9-e244d2ad7c4d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zmcKh2liYd7HZOvgBraK_g&expected_price_source=share&expected_price_currency=cop&expected_price=1126034&marker=824451",
-   "mediana_cache": 1544901,
-   "bajo_mediana": 0.271,
-   "precios_en_cache": 5
+   "link_aviasales": "https://www.aviasales.com/search/BOG0603CUN12031?t=VB18042990001804337100000635BOGNLUCUN18048867001804898640000199CUNBOG_0ae8f060c877ad5f046e6e6a6e91dce7_27077&search_date=27122026&expected_price_uuid=01a2b4e0-7e07-8030-28f9-e244d2ad7c4d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zmcKh2liYd7HZOvgBraK_g&expected_price_source=share&expected_price_currency=cop&expected_price=1130187&marker=824451",
+   "mediana_cache": 1527114,
+   "bajo_mediana": 0.26,
+   "precios_en_cache": 8
   }
  ]
 }
