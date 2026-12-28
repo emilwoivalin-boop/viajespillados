@@ -1,0 +1,180 @@
+{
+ "id": "toronto-2027-04-15",
+ "lang": "es",
+ "city": "Toronto",
+ "country": "CAN",
+ "place": "Toronto, Canada",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "cover_q": "¿Hay una ciudad escondida debajo de Toronto?",
+ "facts": [
+  {
+   "text": "¿Sabías que en Toronto se hablan más de 180 idiomas y dialectos? Casi la mitad de su gente nació fuera de Canadá.",
+   "stickers": [
+    {
+     "emoji": "💬",
+     "x": 0.27,
+     "y": 0.4,
+     "size": 240,
+     "at": "idiomas",
+     "sfx": "pop"
+    }
+   ],
+   "stat": {
+    "big": "180",
+    "small": "idiomas y dialectos",
+    "at": "180",
+    "x": 0.62,
+    "y": 0.33,
+    "count": true,
+    "drumroll": true,
+    "sfx": "ding"
+   },
+   "stick": {
+    "beats": [
+     {
+      "action": "teach_walk",
+      "t": 0,
+      "x0": -0.15,
+      "x1": 0.17
+     },
+     {
+      "action": "teach",
+      "t": 2.4
+     }
+    ]
+   },
+   "source": "https://www.toronto.ca/city-government/data-research-maps/toronto-at-a-glance/"
+  },
+  {
+   "text": "La Torre CN mide 553 metros, y durante 32 años fue la estructura independiente más alta del planeta.",
+   "lat": 43.6426,
+   "lon": -79.3871,
+   "view": 1200,
+   "label": "Torre CN",
+   "photo": "File:CN Tower, Toronto, Ontario (29969151776).jpg",
+   "stick": {
+    "beats": [
+     {
+      "action": "tap",
+      "t": 0
+     },
+     {
+      "action": "teach",
+      "t": 2.0
+     }
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/CN_Tower"
+  },
+  {
+   "text": "Bajo el centro hay una ciudad escondida: el PATH, más de 30 kilómetros de túneles con tiendas y restaurantes.",
+   "stickers": [
+    {
+     "emoji": "⬇",
+     "x": 0.28,
+     "y": 0.42,
+     "size": 220,
+     "at": "escondida",
+     "sfx": "boing"
+    },
+    {
+     "emoji": "🧭",
+     "x": 0.76,
+     "y": 0.48,
+     "size": 200,
+     "at": "túneles",
+     "sfx": "pop"
+    }
+   ],
+   "stat": {
+    "big": "30 km",
+    "small": "de túneles",
+    "at": "30",
+    "y": 0.3,
+    "count": false,
+    "drumroll": false,
+    "sfx": "ding"
+   },
+   "stick": {
+    "beats": [
+     {
+      "action": "swing",
+      "t": 0
+     },
+     {
+      "action": "teach",
+      "t": 2.0
+     }
+    ]
+   },
+   "source": "https://www.toronto.ca/explore-enjoy/visitor-services/path-torontos-downtown-pedestrian-walkway/"
+  },
+  {
+   "text": "Y sí, Toronto tiene castillo: Casa Loma, con 98 habitaciones, lo construyó un millonario entre 1911 y 1914.",
+   "lat": 43.678,
+   "lon": -79.4094,
+   "view": 1100,
+   "label": "Casa Loma",
+   "photo": "File:Casa Loma (6264979940).jpg",
+   "stick": {
+    "beats": [
+     {
+      "action": "knock",
+      "t": 0
+     },
+     {
+      "action": "teach",
+      "t": 1.7
+     }
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Casa_Loma"
+  },
+  {
+   "text": "Hasta el nombre tiene historia: viene del mohawk tkaronto, que significa donde los árboles se paran en el agua.",
+   "stickers": [
+    {
+     "emoji": "🌳",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 260,
+     "at": "árboles",
+     "sfx": "sparkle"
+    },
+    {
+     "emoji": "🌊",
+     "x": 0.73,
+     "y": 0.5,
+     "size": 230,
+     "at": "agua",
+     "sfx": "bubbles"
+    }
+   ],
+   "stick": {
+    "beats": [
+     {
+      "action": "celebrate",
+      "t": 0
+     },
+     {
+      "action": "teach",
+      "t": 1.8
+     }
+    ]
+   },
+   "source": "https://www.thecanadianencyclopedia.ca/en/article/toronto"
+  }
+ ],
+ "end": {
+  "text": "",
+  "stick": {
+   "action": "wave",
+   "x0": 0.5,
+   "y": 0.86,
+   "size": 330
+  },
+  "title": "Datos de Toronto"
+ },
+ "caption": "5 datos de Toronto que seguro no sabías 📍\n\n1. Allí se hablan más de 180 idiomas y dialectos\n2. La Torre CN (553 m) fue 32 años la estructura independiente más alta del mundo\n3. Bajo el centro está el PATH: más de 30 km de túneles con tiendas\n4. Casa Loma, un castillo de 98 habitaciones construido entre 1911 y 1914\n5. Su nombre viene del mohawk tkaronto: donde los árboles se paran en el agua\n\n¿Cuál te sorprendió más? ✈️\n\n#datoscuriosos #viajespillados #toronto #canada #ontario"
+}
