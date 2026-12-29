@@ -1802,6 +1802,30 @@
       "published_at": "2026-12-28 23:43",
       "carousel": false,
       "captura": false
+    },
+    {
+      "id": "san-andres-2026-12-29-71700",
+      "destino": "San Andrés",
+      "precio": 71700,
+      "sheet_row": 205,
+      "media_id": "18080020097764684",
+      "permalink": "https://www.instagram.com/p/Dhi4JkCo7jY/",
+      "image": "https://viajespillados.com/instagram/img/san-andres-2026-12-29-71700.jpg",
+      "published_at": "2026-12-29 14:55",
+      "carousel": true,
+      "captura": false
+    },
+    {
+      "id": "tijuana-2026-12-29-458591",
+      "destino": "Tijuana",
+      "precio": 458591,
+      "sheet_row": 206,
+      "media_id": "18080020097764684",
+      "permalink": "https://www.instagram.com/p/Dhi4JkCo7jY/",
+      "image": "https://viajespillados.com/instagram/img/tijuana-2026-12-29-458591.jpg",
+      "published_at": "2026-12-29 14:55",
+      "carousel": true,
+      "captura": false
     }
   ]
 }
