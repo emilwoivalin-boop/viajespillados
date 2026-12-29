@@ -1,0 +1,62 @@
+{
+ "answer": "Ciudad de México",
+ "clues": [
+  {
+   "text": "aquí te saludan con un «¿qué onda?» y desayunas chilaquiles bañados en salsa verde.",
+   "stickers": [
+    {
+     "emoji": "💬",
+     "at": "onda",
+     "x": 0.3,
+     "y": 0.44,
+     "size": 230
+    },
+    {
+     "emoji": "🌶",
+     "at": "salsa",
+     "x": 0.7,
+     "y": 0.5,
+     "size": 240
+    }
+   ]
+  },
+  {
+   "text": "la ciudad se construyó encima de un lago, y todavía puedes pasear en trajineras de colores.",
+   "stickers": [
+    {
+     "emoji": "🌊",
+     "at": "lago",
+     "x": 0.28,
+     "y": 0.48,
+     "size": 240
+    },
+    {
+     "emoji": "🎨",
+     "at": "colores",
+     "x": 0.72,
+     "y": 0.43,
+     "size": 220
+    }
+   ]
+  },
+  {
+   "text": "es la capital de México, y a una hora tienes las pirámides del Sol y de la Luna.",
+   "stickers": [
+    {
+     "emoji": "🇲🇽",
+     "at": "México",
+     "x": 0.3,
+     "y": 0.42,
+     "size": 230
+    },
+    {
+     "emoji": "☀",
+     "at": "Sol",
+     "x": 0.7,
+     "y": 0.5,
+     "size": 240
+    }
+   ]
+  }
+ ]
+}

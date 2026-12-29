@@ -484,5 +484,12 @@
   "status": "published",
   "note": "No quedan destinos nuevos; con Reel hace 30+ días, el más antiguo es Ciudad de México (11 nov), pero su única oferta (6–12 may) es la misma del Reel anterior; sigue Toronto (último Reel 20 nov, hace 38 días). 15–21 abr: score 5 + 0 (sale en 108 días) − 2 (5 días libres) + 0 (7 días) = 3; 20% bajo el mínimo usual, Arajet 1 escala. 10–16 jun sin fila en el Price log; 28 ene–3 feb ya tuvo Reel. Primer Reel de datos de Toronto. Fotos: Torre CN (Scott Webb, CC0; la primera foto era del restaurante por dentro, cambiada) y Casa Loma (InSapphoWeTrust, CC BY-SA 2.0).",
   "permalink": "https://www.instagram.com/reel/DhgrD0CI6Wj/"
+ },
+ "2026-12-29": {
+  "id": "ciudad-de-mexico-2027-06-05",
+  "destino": "Ciudad de México",
+  "kind": "guess",
+  "status": "rendering",
+  "note": "último Reel de Ciudad de México hace 48 días (11 nov) – no hay destinos nuevos con oferta; el más antiguo primero"
  }
 }
