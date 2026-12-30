@@ -1,0 +1,79 @@
+{
+ "id": "san-andres-2027-01-31",
+ "kind": "plan",
+ "offer": {
+  "destino": "San Andrés",
+  "pais": "Colombia",
+  "region": "Caribe e islas",
+  "aerolinea": "JetSMART",
+  "precio": 421000,
+  "escalas": "directo",
+  "ida": "2027-01-31",
+  "vuelta": "2027-02-09",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20ADZ%20from%20BOG%20on%202027-01-31%20through%202027-02-09&curr=COP&hl=es-419",
+  "sheet_row": 179,
+  "escala_larga": ""
+ },
+ "note": "No quedan destinos nuevos. Con Reel hace 30+ días, el más antiguo es São Paulo (21 nov), pero su única oferta (15–21 abr) ya tuvo Reel; sigue Buenos Aires (22 nov), cuya única oferta (28 feb–6 mar) también ya tuvo Reel → San Andrés, último Reel diario hace 37 días (23 nov). Su única oferta sin Reel: 31 ene–9 feb (sin fila en el Price log; 7 días libres según el calendario, 10 días, sale en 32 días). JetSMART directo, $421.000. Sin ocasión (no hay festivos en esas fechas). Con compañera de viaje.",
+ "teaser": null,
+ "hora_salida": null,
+ "hook": "¿Diez días de isla caribeña sin pasaporte y sin cambiar de plata?",
+ "buddy": true,
+ "que_hacer": "Haz snorkel en El Acuario y Haynes Cay, recorre la isla en mula (carrito de golf) y mira el atardecer en West View.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "Por la ventanilla ya se ve que va a ser épico: vuelo directo pa'l Caribe y abajo el mar se pinta por capas de azul.",
+  "llegada": "Respira hondo… huele a sal: ¡San Andrés! Afuera del aeropuerto ya suena reggae y la brisa mueve las palmas.",
+  "dia1": "De entrada, la mula: le das la vuelta a la isla en carrito de golf, con el mar siempre al ladito.",
+  "dia2": "Al día siguiente, snorkel en El Acuario: el agua te da a la cintura y las mantarrayas pasan nadando cerquita.",
+  "dia3": "Mañanita en Johnny Cay: un cayito de arena blanquísima y palmeras, y de almuerzo pescado frito con patacón.",
+  "dia4": "Por la tarde, a West View: te lanzas desde el trampolín al agua clarita y te quedas hasta el atardecer.",
+  "dia5": "Pa' cerrar con broche de oro: La Loma, su iglesia bautista de madera y un rondón con leche de coco."
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white airplane flying, and far below a generic Caribbean sea with bands of dark blue, turquoise and light green water and a few tiny distant islands, no city, no landmarks. Calm light-blue sky in the top third.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a small, simple low tropical island airport terminal building with big glass windows, several tall coconut palm trees and bright pink bougainvillea, a glimpse of turquoise sea in the distance, sunny blue sky, calm top third. In the lower third a wide, completely empty light-grey sidewalk across the whole picture.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A sunny coastal road on a small Caribbean island: a white open-sided golf cart with a striped canopy parked on the side of the road, empty, the narrow road running along the turquoise sea with leaning coconut palms and small colourful wooden houses, calm blue sky in the top third. In the lower third a wide, completely empty stretch of road and sandy roadside across the picture.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A shallow crystal-clear turquoise sea next to a tiny islet with a few palms and a small wooden pier, several brown stingrays and colourful fish visible under the clear water, a small empty motorboat anchored nearby, bright sunny day, calm blue sky in the top third. In the lower third a wide, completely empty patch of very shallow water with white sand bottom across the picture.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A tiny Caribbean cay with very white sand, many tall coconut palms and a small rustic beach shack with a thatched roof, a wooden table with a plate of whole fried fish and golden fried plantain slices, turquoise water around, sunny midday, calm blue sky in the top third. A wide, completely empty stretch of white sand across the lower third.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A rocky Caribbean coast at sunset with an orange-pink sky: a small wooden diving platform with a tall slide-like wooden diving board over very clear turquoise water, a simple wooden deck with railings, colourful fish visible in the water, calm sky in the top third. In the lower third a wide, completely empty wooden deck across the picture.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A green hilltop on a Caribbean island: a white wooden church with a pointed bell tower and a red roof, coconut palms, the turquoise sea and a small island visible far below, beside it a table with a bowl of coconut-milk stew with fish, yuca and plantain, sunny afternoon, calm blue sky in the top third. In the lower third a wide, completely empty grassy path across the picture.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. ONE single continuous picture, one panel only, no split, no frames, no borders, no repeated parts. The most iconic colourful view of a Caribbean island sea of seven colours: stripes of deep blue, turquoise and pale green water, a tiny palm-covered islet with white sand in the middle-lower part, bright daylight. The middle of the picture is calm open blue sky. An empty white sand beach in the bottom fifth."
+ },
+ "caption_es": {
+  "hook": "¿San Andrés en 5 planes, del snorkel al atardecer? Pilla este plan, parce.",
+  "intro": "La isla del mar de siete colores, en pleno Caribe colombiano.",
+  "pais": "Colombia",
+  "dias": [
+   {
+    "titulo": "Vuelta en mula",
+    "texto": "recorre la isla en carrito de golf, con el mar siempre al lado."
+   },
+   {
+    "titulo": "El Acuario",
+    "texto": "haz snorkel en agua bajita, entre peces de colores y mantarrayas."
+   },
+   {
+    "titulo": "Johnny Cay",
+    "texto": "pasa el día en este cayo de arena blanca y almuerza pescado frito con patacón."
+   },
+   {
+    "titulo": "West View",
+    "texto": "lánzate desde el trampolín y quédate hasta el atardecer."
+   },
+   {
+    "titulo": "La Loma",
+    "texto": "sube a la iglesia bautista y prueba el rondón, el plato isleño con leche de coco."
+   }
+  ],
+  "dato": "el archipiélago de San Andrés, Providencia y Santa Catalina es la Reserva de Biosfera Seaflower de la UNESCO",
+  "para": "te gustan el mar, el snorkel y descansar sin complicarte",
+  "no_para": "no quieres pagar la tarjeta de turismo de la isla (tip: es más rápido pagarla en el aeropuerto de Bogotá)",
+  "versus": "Cartagena",
+  "hashtags": [
+   "#sanandres",
+   "#colombia",
+   "#quehacerensanandres"
+  ]
+ }
+}
