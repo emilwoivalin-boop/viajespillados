@@ -75,5 +75,325 @@
    "#colombia",
    "#quehacerensanandres"
   ]
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null,
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ]
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.86,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "Andrés",
+      "mood": "laugh"
+     },
+     {
+      "action": "dance",
+      "word": "reggae"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.86,
+     "size": 390,
+     "facing": 1,
+     "beats": [
+      {
+       "action": "suitcase",
+       "x0": -0.4,
+       "x1": 0.16
+      },
+      {
+       "action": "celebrate",
+       "word": "Andrés"
+      },
+      {
+       "action": "dance",
+       "word": "reggae",
+       "speed": 0.9
+      }
+     ]
+    }
+   ],
+   "pop": null,
+   "ambience": "steeldrum"
+  },
+  "dia1": {
+   "stick": {
+    "y": 0.9,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.32
+     },
+     {
+      "action": "point",
+      "word": "mula",
+      "mood": "laugh"
+     },
+     {
+      "action": "wave",
+      "word": "mar"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.89,
+     "size": 400,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "stand",
+       "x0": 0.62
+      },
+      {
+       "action": "laugh",
+       "word": "carrito",
+       "mood": "laugh"
+      },
+      {
+       "action": "selfie",
+       "word": "ladito"
+      }
+     ]
+    }
+   ],
+   "pop": null,
+   "ambience": "waves"
+  },
+  "dia2": {
+   "stick": {
+    "y": 0.83,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "wade",
+      "x0": -0.12,
+      "x1": 0.33
+     },
+     {
+      "action": "scared",
+      "word": "mantarrayas",
+      "mood": "scared"
+     },
+     {
+      "action": "swim",
+      "word": "nadando",
+      "x0": 0.28,
+      "x1": 0.36,
+      "y": 0.7,
+      "size": 360
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.85,
+     "size": 390,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "wade",
+       "x0": 1.12,
+       "x1": 0.8
+      },
+      {
+       "action": "point",
+       "word": "mantarrayas",
+       "mood": "wow"
+      },
+      {
+       "action": "laugh",
+       "word": "cerquita",
+       "mood": "laugh"
+      }
+     ]
+    }
+   ],
+   "pop": null,
+   "ambience": "waves",
+   "sfx": [
+    {
+     "kind": "splash",
+     "frac": 0.75
+    }
+   ]
+  },
+  "dia3": {
+   "stick": {
+    "y": 0.88,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.36
+     },
+     {
+      "action": "point",
+      "word": "Cay",
+      "mood": "wow"
+     },
+     {
+      "action": "eat",
+      "word": "pescado",
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "action": "relax",
+     "x0": 0.74,
+     "y": 0.8,
+     "size": 300,
+     "facing": -1
+    },
+    {
+     "action": "sip",
+     "x0": 0.12,
+     "y": 0.77,
+     "size": 260,
+     "facing": 1,
+     "speed": 0.9
+    }
+   ],
+   "pop": {
+    "icon": "pin",
+    "word": "Johnny",
+    "x": 0.5,
+    "y": 0.4,
+    "size": 190
+   },
+   "ambience": [
+    "waves",
+    "steeldrum"
+   ]
+  },
+  "dia4": {
+   "stick": {
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.75,
+      "x1": 0.42,
+      "y": 0.9,
+      "size": 420
+     },
+     {
+      "action": "dive",
+      "word": "lanzas",
+      "x0": 0.42,
+      "y": 0.75,
+      "size": 330,
+      "x1": 0.24,
+      "y1": 0.64
+     },
+     {
+      "action": "float",
+      "word": "atardecer",
+      "x0": 0.24,
+      "y": 0.64,
+      "size": 300,
+      "mood": "love"
+     }
+    ]
+   },
+   "crowd": [
+    {
+     "look": "buddy",
+     "y": 0.9,
+     "size": 400,
+     "facing": -1,
+     "beats": [
+      {
+       "action": "walk",
+       "x0": 1.12,
+       "x1": 0.74
+      },
+      {
+       "action": "photo",
+       "word": "lanzas"
+      },
+      {
+       "action": "sit",
+       "word": "atardecer",
+       "x0": 0.72,
+       "y": 0.76,
+       "size": 320,
+       "mood": "love"
+      }
+     ]
+    }
+   ],
+   "pop": null,
+   "ambience": "waves"
+  },
+  "dia5": {
+   "stick": {
+    "y": 0.87,
+    "size": 400,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "point",
+      "word": "iglesia",
+      "mood": "wow"
+     },
+     {
+      "action": "eat",
+      "word": "rondón",
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "pin",
+    "word": "Loma",
+    "x": 0.48,
+    "y": 0.5,
+    "size": 180
+   },
+   "ambience": "birds",
+   "sfx": [
+    {
+     "kind": "bell",
+     "frac": 0.4
+    }
+   ]
+  }
  }
 }
