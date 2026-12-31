@@ -1,0 +1,17 @@
+{
+ "id": "madrid-2027-02-12",
+ "kind": "facts",
+ "offer": {
+  "destino": "Madrid",
+  "pais": "España",
+  "region": "Europa",
+  "aerolinea": "Air Canada",
+  "precio": 2762358,
+  "escalas": "1 escala",
+  "ida": "2027-02-12",
+  "vuelta": "2027-02-25",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20MAD%20from%20BOG%20on%202027-02-12%20through%202027-02-25&curr=COP&hl=es-419",
+  "sheet_row": 175,
+  "escala_larga": "Montreal"
+ }
+}

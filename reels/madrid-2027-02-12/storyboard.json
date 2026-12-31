@@ -1,0 +1,179 @@
+{
+  "id": "madrid-2027-02-12",
+  "lang": "es",
+  "city": "Madrid",
+  "country": "ESP",
+  "place": "Madrid, España",
+  "voice": "es-CO-GonzaloNeural",
+  "rate": "+35%",
+  "cover_q": "¿Sabías que Madrid es la capital más alta de la UE?",
+  "facts": [
+    {
+      "text": "¿Sabías que Madrid es la capital más alta de la Unión Europea? Queda a unos 650 metros sobre el nivel del mar.",
+      "stickers": [
+        {
+          "emoji": "🏔",
+          "x": 0.27,
+          "y": 0.38,
+          "size": 240,
+          "at": "alta",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "650 m",
+        "small": "sobre el nivel del mar",
+        "at": "650",
+        "x": 0.62,
+        "y": 0.32,
+        "count": false,
+        "drumroll": false,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "teach_walk",
+            "t": 0,
+            "x0": -0.15,
+            "x1": 0.17
+          },
+          {
+            "action": "teach",
+            "t": 2.4
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Madrid"
+    },
+    {
+      "text": "La Plaza Mayor se terminó en 1619 y tiene 237 balcones. Ahí hubo mercados, corridas de toros y hasta coronaciones.",
+      "lat": 40.41548,
+      "lon": -3.70742,
+      "view": 1100,
+      "label": "Plaza Mayor",
+      "photo": "File:20180418 33 Madrid - Plaza Mayor (26779489437).jpg",
+      "stick": {
+        "beats": [
+          {
+            "action": "tap",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Plaza_Mayor,_Madrid"
+    },
+    {
+      "text": "Madrid es capital desde 1561, cuando el rey Felipe II trasladó la corte desde Toledo. ¡Antes era una villa pequeña!",
+      "stickers": [
+        {
+          "emoji": "👑",
+          "x": 0.3,
+          "y": 0.45,
+          "size": 260,
+          "at": "Felipe",
+          "sfx": "sparkle"
+        },
+        {
+          "emoji": "📜",
+          "x": 0.76,
+          "y": 0.5,
+          "size": 200,
+          "at": "Toledo",
+          "sfx": "pop"
+        }
+      ],
+      "stat": {
+        "big": "1561",
+        "small": "capital de España",
+        "at": "1561",
+        "y": 0.3,
+        "count": false,
+        "drumroll": true,
+        "sfx": "ding"
+      },
+      "stick": {
+        "beats": [
+          {
+            "action": "swing",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 2.0
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Madrid"
+    },
+    {
+      "text": "El Palacio Real tiene más de 3.400 habitaciones, el más grande de Europa occidental… ¡y el rey ni siquiera vive ahí!",
+      "lat": 40.41796,
+      "lon": -3.71431,
+      "view": 1300,
+      "label": "Palacio Real",
+      "photo": "File:Royal Palace of Madrid 08.JPG",
+      "stick": {
+        "beats": [
+          {
+            "action": "knock",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.7
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Royal_Palace_of_Madrid"
+    },
+    {
+      "text": "Y en la Puerta del Sol está el Kilómetro Cero: desde esa placa en el piso se miden las carreteras radiales de toda España.",
+      "stickers": [
+        {
+          "emoji": "📍",
+          "x": 0.3,
+          "y": 0.46,
+          "size": 250,
+          "at": "Kilómetro",
+          "sfx": "pop"
+        },
+        {
+          "emoji": "🧭",
+          "x": 0.74,
+          "y": 0.4,
+          "size": 220,
+          "at": "carreteras",
+          "sfx": "whistle"
+        }
+      ],
+      "stick": {
+        "beats": [
+          {
+            "action": "celebrate",
+            "t": 0
+          },
+          {
+            "action": "teach",
+            "t": 1.8
+          }
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/Puerta_del_Sol"
+    }
+  ],
+  "end": {
+    "text": "",
+    "stick": {
+      "action": "wave",
+      "x0": 0.5,
+      "y": 0.86,
+      "size": 330
+    }
+  },
+  "caption": "5 datos de Madrid que seguro no sabías 📍\n\n1. Es la capital más alta de la Unión Europea (unos 650 m)\n2. La Plaza Mayor se terminó en 1619 y tiene 237 balcones\n3. Es capital desde 1561, cuando Felipe II trajo la corte desde Toledo\n4. El Palacio Real tiene más de 3.400 habitaciones… y el rey no vive ahí\n5. En la Puerta del Sol está el Kilómetro Cero de las carreteras de España\n\n¿Cuál te sorprendió más? ✈️\n\n#datoscuriosos #viajespillados #madrid #españa #europa"
+}
