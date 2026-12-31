@@ -1850,6 +1850,18 @@
       "published_at": "2026-12-30 18:21",
       "carousel": false,
       "captura": false
+    },
+    {
+      "id": "caracas-2026-12-30-720570",
+      "destino": "Caracas",
+      "precio": 720570,
+      "sheet_row": 211,
+      "media_id": "17943629247126721",
+      "permalink": "https://www.instagram.com/p/DhmSp4ukdgK/",
+      "image": "https://raw.githubusercontent.com/emilwoivalin-boop/viajespillados/main/instagram/img/caracas-2026-12-30-720570.jpg",
+      "published_at": "2026-12-30 22:44",
+      "carousel": false,
+      "captura": false
     }
   ]
 }
