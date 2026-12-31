@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31 07:02",
+ "generado": "2026-12-31 08:32",
  "errores": {},
  "filas": [
   {
@@ -108,7 +108,7 @@
    "titulo": "Caracas",
    "enlace": "https://www.instagram.com/p/DhmSp4ukdgK/",
    "metrica": "alcance",
-   "valor": 5
+   "valor": 6
   },
   {
    "fecha": "2026-12-31",
@@ -120,175 +120,175 @@
    "titulo": "Caracas",
    "enlace": "https://www.instagram.com/p/DhmSp4ukdgK/",
    "metrica": "vistas",
+   "valor": 15
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "post",
+   "id": "17943629247126721",
+   "publicado": "2026-12-31 03:44",
+   "destinos": "Caracas",
+   "titulo": "Caracas",
+   "enlace": "https://www.instagram.com/p/DhmSp4ukdgK/",
+   "metrica": "guardados",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "post",
+   "id": "17943629247126721",
+   "publicado": "2026-12-31 03:44",
+   "destinos": "Caracas",
+   "titulo": "Caracas",
+   "enlace": "https://www.instagram.com/p/DhmSp4ukdgK/",
+   "metrica": "compartidos",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "post",
+   "id": "17943629247126721",
+   "publicado": "2026-12-31 03:44",
+   "destinos": "Caracas",
+   "titulo": "Caracas",
+   "enlace": "https://www.instagram.com/p/DhmSp4ukdgK/",
+   "metrica": "interacciones",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18352930003250120",
+   "publicado": "2026-12-30 23:24",
+   "destinos": "San Andrés",
+   "titulo": "San Andrés",
+   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
+   "metrica": "me_gusta",
+   "valor": 10
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18352930003250120",
+   "publicado": "2026-12-30 23:24",
+   "destinos": "San Andrés",
+   "titulo": "San Andrés",
+   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
+   "metrica": "comentarios",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18352930003250120",
+   "publicado": "2026-12-30 23:24",
+   "destinos": "San Andrés",
+   "titulo": "San Andrés",
+   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
+   "metrica": "alcance",
+   "valor": 414
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18352930003250120",
+   "publicado": "2026-12-30 23:24",
+   "destinos": "San Andrés",
+   "titulo": "San Andrés",
+   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
+   "metrica": "vistas",
+   "valor": 445
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18352930003250120",
+   "publicado": "2026-12-30 23:24",
+   "destinos": "San Andrés",
+   "titulo": "San Andrés",
+   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
+   "metrica": "guardados",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18352930003250120",
+   "publicado": "2026-12-30 23:24",
+   "destinos": "San Andrés",
+   "titulo": "San Andrés",
+   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
+   "metrica": "compartidos",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "reel",
+   "id": "18352930003250120",
+   "publicado": "2026-12-30 23:24",
+   "destinos": "San Andrés",
+   "titulo": "San Andrés",
+   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
+   "metrica": "interacciones",
+   "valor": 10
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "post",
+   "id": "18092074670335137",
+   "publicado": "2026-12-30 23:21",
+   "destinos": "Bucaramanga",
+   "titulo": "Bucaramanga",
+   "enlace": "https://www.instagram.com/p/Dhl0ev6m6vP/",
+   "metrica": "me_gusta",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "post",
+   "id": "18092074670335137",
+   "publicado": "2026-12-30 23:21",
+   "destinos": "Bucaramanga",
+   "titulo": "Bucaramanga",
+   "enlace": "https://www.instagram.com/p/Dhl0ev6m6vP/",
+   "metrica": "comentarios",
+   "valor": 0
+  },
+  {
+   "fecha": "2026-12-31",
+   "canal": "instagram",
+   "tipo": "post",
+   "id": "18092074670335137",
+   "publicado": "2026-12-30 23:21",
+   "destinos": "Bucaramanga",
+   "titulo": "Bucaramanga",
+   "enlace": "https://www.instagram.com/p/Dhl0ev6m6vP/",
+   "metrica": "alcance",
    "valor": 14
   },
   {
    "fecha": "2026-12-31",
    "canal": "instagram",
    "tipo": "post",
-   "id": "17943629247126721",
-   "publicado": "2026-12-31 03:44",
-   "destinos": "Caracas",
-   "titulo": "Caracas",
-   "enlace": "https://www.instagram.com/p/DhmSp4ukdgK/",
-   "metrica": "guardados",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "17943629247126721",
-   "publicado": "2026-12-31 03:44",
-   "destinos": "Caracas",
-   "titulo": "Caracas",
-   "enlace": "https://www.instagram.com/p/DhmSp4ukdgK/",
-   "metrica": "compartidos",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "17943629247126721",
-   "publicado": "2026-12-31 03:44",
-   "destinos": "Caracas",
-   "titulo": "Caracas",
-   "enlace": "https://www.instagram.com/p/DhmSp4ukdgK/",
-   "metrica": "interacciones",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18352930003250120",
-   "publicado": "2026-12-30 23:24",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
-   "metrica": "me_gusta",
-   "valor": 8
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18352930003250120",
-   "publicado": "2026-12-30 23:24",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
-   "metrica": "comentarios",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18352930003250120",
-   "publicado": "2026-12-30 23:24",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
-   "metrica": "alcance",
-   "valor": 365
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18352930003250120",
-   "publicado": "2026-12-30 23:24",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
-   "metrica": "vistas",
-   "valor": 394
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18352930003250120",
-   "publicado": "2026-12-30 23:24",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
-   "metrica": "guardados",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18352930003250120",
-   "publicado": "2026-12-30 23:24",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
-   "metrica": "compartidos",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "reel",
-   "id": "18352930003250120",
-   "publicado": "2026-12-30 23:24",
-   "destinos": "San Andrés",
-   "titulo": "San Andrés",
-   "enlace": "https://www.instagram.com/reel/Dhl0zBmO_YR/",
-   "metrica": "interacciones",
-   "valor": 8
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18092074670335137",
-   "publicado": "2026-12-30 23:21",
-   "destinos": "Bucaramanga",
-   "titulo": "Bucaramanga",
-   "enlace": "https://www.instagram.com/p/Dhl0ev6m6vP/",
-   "metrica": "me_gusta",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18092074670335137",
-   "publicado": "2026-12-30 23:21",
-   "destinos": "Bucaramanga",
-   "titulo": "Bucaramanga",
-   "enlace": "https://www.instagram.com/p/Dhl0ev6m6vP/",
-   "metrica": "comentarios",
-   "valor": 0
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "post",
-   "id": "18092074670335137",
-   "publicado": "2026-12-30 23:21",
-   "destinos": "Bucaramanga",
-   "titulo": "Bucaramanga",
-   "enlace": "https://www.instagram.com/p/Dhl0ev6m6vP/",
-   "metrica": "alcance",
-   "valor": 12
-  },
-  {
-   "fecha": "2026-12-31",
-   "canal": "instagram",
-   "tipo": "post",
    "id": "18092074670335137",
    "publicado": "2026-12-30 23:21",
    "destinos": "Bucaramanga",
    "titulo": "Bucaramanga",
    "enlace": "https://www.instagram.com/p/Dhl0ev6m6vP/",
    "metrica": "vistas",
-   "valor": 24
+   "valor": 28
   },
   {
    "fecha": "2026-12-31",
@@ -540,7 +540,7 @@
    "titulo": "San Andrés, Tijuana",
    "enlace": "https://www.instagram.com/p/Dhi4JkCo7jY/",
    "metrica": "vistas",
-   "valor": 22
+   "valor": 23
   },
   {
    "fecha": "2026-12-31",
@@ -612,7 +612,7 @@
    "titulo": "Ciudad de México",
    "enlace": "https://www.instagram.com/p/DhhPszjFj0y/",
    "metrica": "alcance",
-   "valor": 11
+   "valor": 12
   },
   {
    "fecha": "2026-12-31",
@@ -624,7 +624,7 @@
    "titulo": "Ciudad de México",
    "enlace": "https://www.instagram.com/p/DhhPszjFj0y/",
    "metrica": "vistas",
-   "valor": 21
+   "valor": 22
   },
   {
    "fecha": "2026-12-31",
@@ -2544,7 +2544,7 @@
    "titulo": "Montego Bay, Cancún",
    "enlace": "https://www.instagram.com/p/DhJxRCslP88/",
    "metrica": "alcance",
-   "valor": 15
+   "valor": 16
   },
   {
    "fecha": "2026-12-31",
@@ -2556,7 +2556,7 @@
    "titulo": "Montego Bay, Cancún",
    "enlace": "https://www.instagram.com/p/DhJxRCslP88/",
    "metrica": "vistas",
-   "valor": 47
+   "valor": 49
   },
   {
    "fecha": "2026-12-31",
@@ -5868,7 +5868,7 @@
    "titulo": "Ofertas: Caracas",
    "enlace": "https://x.com/viajespillados/status/2138481518515560490",
    "metrica": "vistas",
-   "valor": 2
+   "valor": 3
   },
   {
    "fecha": "2026-12-31",
