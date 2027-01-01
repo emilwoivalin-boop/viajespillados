@@ -1,20 +1,8 @@
 {
- "fecha": "2026-12-31",
- "generado": "2026-12-31 01:07",
+ "fecha": "2027-01-01",
+ "generado": "2027-01-01 01:06",
  "marker": "824451",
  "links": [
-  {
-   "row": 202,
-   "destino": "Lisboa",
-   "precio_oferta": 3395940,
-   "resultado": "sin precio"
-  },
-  {
-   "row": 203,
-   "destino": "Ciudad de México",
-   "precio_oferta": 898195,
-   "resultado": "sin precio"
-  },
   {
    "row": 205,
    "destino": "San Andrés",
@@ -46,12 +34,6 @@
    "resultado": "sin precio"
   },
   {
-   "row": 212,
-   "destino": "Estambul",
-   "precio_oferta": 4334506,
-   "resultado": "sin precio"
-  },
-  {
    "row": 214,
    "destino": "Montego Bay",
    "precio_oferta": 575777,
@@ -62,26 +44,39 @@
    "destino": "San Andrés",
    "precio_oferta": 173700,
    "resultado": "sin precio"
+  },
+  {
+   "row": 216,
+   "destino": "Santa Marta",
+   "precio_oferta": 233990,
+   "resultado": "sin precio"
+  },
+  {
+   "row": 217,
+   "destino": "Malta",
+   "precio_oferta": 3086180,
+   "resultado": "sin precio"
+  },
+  {
+   "row": 218,
+   "destino": "Monterrey",
+   "precio_oferta": 1047619,
+   "resultado": "sin precio"
+  },
+  {
+   "row": 219,
+   "destino": "Punta Cana",
+   "precio_oferta": 1101799,
+   "resultado": "sin precio"
+  },
+  {
+   "row": 220,
+   "destino": "Miami",
+   "precio_oferta": 1354550,
+   "resultado": "sin precio"
   }
  ],
  "deals": [
-  {
-   "destino_iata": "SMR",
-   "precio": 255197,
-   "ida": "2027-04-08T14:40",
-   "vuelta": "2027-04-11T07:33",
-   "escalas_ida": 0,
-   "escalas_vuelta": 0,
-   "aerolinea": "JetSMART",
-   "aerolinea_iata": "JA",
-   "duracion_ida_min": 99,
-   "duracion_vuelta_min": 92,
-   "buscado": "2026-12-30",
-   "link_aviasales": "https://www.aviasales.com/search/BOG0804SMR11041?t=JA18071952001807201140000099BOGSMR18074287801807434300000092SMRBOG_54960ecc468e35bf1aa7e268eb045293_6189&search_date=30122026&expected_price_uuid=01a2c921-f2ba-8040-6a93-75fb435a9556&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oeo-pABSMCytGETibNRRRw&expected_price_source=share&expected_price_currency=cop&expected_price=255197&marker=824451",
-   "mediana_cache": 435520,
-   "bajo_mediana": 0.414,
-   "precios_en_cache": 17
-  },
   {
    "destino_iata": "NYC",
    "precio": 1371545,
@@ -98,40 +93,6 @@
    "mediana_cache": 1678257,
    "bajo_mediana": 0.183,
    "precios_en_cache": 3
-  },
-  {
-   "destino_iata": "CLO",
-   "precio": 150739,
-   "ida": "2027-01-26T05:35",
-   "vuelta": "2027-02-04T17:08",
-   "escalas_ida": 0,
-   "escalas_vuelta": 0,
-   "aerolinea": "JetSMART",
-   "aerolinea_iata": "JA",
-   "duracion_ida_min": 74,
-   "duracion_vuelta_min": 67,
-   "buscado": "2026-12-29",
-   "link_aviasales": "https://www.aviasales.com/search/BOG2601CLO04021?t=JA18009417001800946140000074BOGCLO18017608801801764900000067CLOBOG_c2d28b7335911981b3f056afd8fe3c3f_3609&search_date=29122026&expected_price_uuid=01a2c2f2-7128-8040-2177-3ae2bbc7923c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=z7S13Wo7K822ugR_THeGeA&expected_price_source=share&expected_price_currency=cop&expected_price=150739&marker=824451",
-   "mediana_cache": 184034,
-   "bajo_mediana": 0.181,
-   "precios_en_cache": 6
-  },
-  {
-   "destino_iata": "FLL",
-   "precio": 1486503,
-   "ida": "2027-01-26T08:40",
-   "vuelta": "2027-02-02T17:09",
-   "escalas_ida": 1,
-   "escalas_vuelta": 1,
-   "aerolinea": "COPA",
-   "aerolinea_iata": "CM",
-   "duracion_ida_min": 310,
-   "duracion_vuelta_min": 295,
-   "buscado": "2026-12-29",
-   "link_aviasales": "https://www.aviasales.com/search/BOG2601FLL02021?t=CM18009528001800977100000405BOGPTYFLL18015881401801608900000346FLLPTYBOG_4fcf0c9cb908c9bf8cf76d365c743f9f_35590&search_date=29122026&expected_price_uuid=01a2c2f5-8471-8040-a147-c1770aca0210&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ejRnKv7_gDGo9cX-rkQcZQ&expected_price_source=share&expected_price_currency=cop&expected_price=1486503&marker=824451",
-   "mediana_cache": 1783477,
-   "bajo_mediana": 0.167,
-   "precios_en_cache": 4
   }
  ]
 }
