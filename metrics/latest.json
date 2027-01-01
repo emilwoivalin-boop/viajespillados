@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 07:02",
+ "generado": "2027-01-01 08:58",
  "errores": {},
  "filas": [
   {
@@ -108,7 +108,7 @@
    "titulo": "Santa Marta",
    "enlace": "https://www.instagram.com/p/Dho39xFDa27/",
    "metrica": "alcance",
-   "valor": 7
+   "valor": 8
   },
   {
    "fecha": "2027-01-01",
@@ -120,7 +120,7 @@
    "titulo": "Santa Marta",
    "enlace": "https://www.instagram.com/p/Dho39xFDa27/",
    "metrica": "vistas",
-   "valor": 23
+   "valor": 25
   },
   {
    "fecha": "2027-01-01",
@@ -168,7 +168,7 @@
    "titulo": "Madrid",
    "enlace": "https://www.instagram.com/reel/DhoF5oMNHJD/",
    "metrica": "me_gusta",
-   "valor": 3
+   "valor": 5
   },
   {
    "fecha": "2027-01-01",
@@ -192,7 +192,7 @@
    "titulo": "Madrid",
    "enlace": "https://www.instagram.com/reel/DhoF5oMNHJD/",
    "metrica": "alcance",
-   "valor": 262
+   "valor": 339
   },
   {
    "fecha": "2027-01-01",
@@ -204,7 +204,7 @@
    "titulo": "Madrid",
    "enlace": "https://www.instagram.com/reel/DhoF5oMNHJD/",
    "metrica": "vistas",
-   "valor": 311
+   "valor": 406
   },
   {
    "fecha": "2027-01-01",
@@ -240,7 +240,7 @@
    "titulo": "Madrid",
    "enlace": "https://www.instagram.com/reel/DhoF5oMNHJD/",
    "metrica": "interacciones",
-   "valor": 3
+   "valor": 5
   },
   {
    "fecha": "2027-01-01",
@@ -3648,7 +3648,7 @@
    "titulo": "Seúl",
    "enlace": "https://www.instagram.com/reel/Dg_92m3BByG/",
    "metrica": "vistas",
-   "valor": 2194
+   "valor": 2195
   },
   {
    "fecha": "2027-01-01",
@@ -5868,7 +5868,7 @@
    "titulo": "Ofertas: Santa Marta",
    "enlace": "https://x.com/viajespillados/status/2138845050851266727",
    "metrica": "vistas",
-   "valor": 6
+   "valor": 7
   },
   {
    "fecha": "2027-01-01",
@@ -5928,7 +5928,7 @@
    "titulo": "Reel: Datos de Madrid",
    "enlace": "https://x.com/viajespillados/status/2138735134509510701",
    "metrica": "vistas",
-   "valor": 60
+   "valor": 61
   },
   {
    "fecha": "2027-01-01",
