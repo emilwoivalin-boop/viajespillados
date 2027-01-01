@@ -1,5 +1,21 @@
 [
  {
+  "kind": "video",
+  "title": "Reel: santa-marta-2027-04-09",
+  "files": [
+   "reels/santa-marta-2027-04-09/reel.mp4",
+   "reels/santa-marta-2027-04-09/cover_ig.jpg"
+  ],
+  "caption": "¿Adivinas el destino? 🤔 Tres pistas, y la respuesta está al final del video.\n\n¿Le atinaste? Cuéntanos en los comentarios 👇\n\nVuelos baratos desde Bogotá en viajespillados.com (link en la bio).\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #adivinaeldestino #viajarbarato",
+  "yt_title": "¿Adivinas el destino? 🤔 3 pistas",
+  "instagram": "https://www.instagram.com/reel/DhqtBN_xaln/",
+  "at": "2027-01-01 15:52",
+  "id": "video-2027-01-01 15:52",
+  "destinos": [
+   "Santa Marta"
+  ]
+ },
+ {
   "kind": "photos",
   "title": "Ofertas: Malta, Punta Cana",
   "files": [
@@ -937,22 +953,6 @@
   "id": "photos-2026-12-08 03:11",
   "destinos": [
    "Aruba"
-  ]
- },
- {
-  "kind": "video",
-  "title": "Reel: la-paz-2027-06-03",
-  "files": [
-   "reels/la-paz-2027-06-03/reel.mp4",
-   "reels/la-paz-2027-06-03/cover_ig.jpg"
-  ],
-  "caption": "¿Adivinas el destino? 🤔 Tres pistas, y la respuesta está al final del video.\n\n¿Le atinaste? Cuéntanos en los comentarios 👇\n\nVuelos baratos desde Bogotá en viajespillados.com (link en la bio).\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #adivinaeldestino #viajarbarato",
-  "yt_title": "¿Adivinas el destino? 🤔 3 pistas",
-  "instagram": "https://www.instagram.com/reel/DgrNHDUyY97/",
-  "at": "2026-12-08 00:02",
-  "id": "video-2026-12-08 00:02",
-  "destinos": [
-   "La Paz"
   ]
  }
 ]
