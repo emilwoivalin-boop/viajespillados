@@ -509,5 +509,12 @@
   "status": "published",
   "note": "Sin destino nuevo disponible; São Paulo y Buenos Aires (Reels más antiguos) solo tienen la misma oferta ya usada → Madrid, último Reel hace 37 días (24 nov). Oferta nueva 12–25 feb, Air Canada 1 escala (Montreal), sin fila coincidente en el Price log.",
   "permalink": "https://www.instagram.com/reel/DhoF5oMNHJD/"
+ },
+ "2027-01-01": {
+  "id": "santa-marta-2027-04-09",
+  "destino": "Santa Marta",
+  "kind": "guess",
+  "status": "rendering",
+  "note": "Destino nuevo (primer Reel de Santa Marta). Única oferta de un destino sin Reel: 9–11 abr 2027 (vie–dom, 0 días libres, 3 días), JetSMART directo, $233.990."
  }
 }

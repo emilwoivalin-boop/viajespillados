@@ -1,0 +1,62 @@
+{
+ "answer": "Santa Marta",
+ "clues": [
+  {
+   "text": "la fundaron en 1525 y es la ciudad más antigua que sigue en pie en su país.",
+   "stickers": [
+    {
+     "emoji": "📜",
+     "at": "1525",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 240
+    },
+    {
+     "emoji": "🏛️",
+     "at": "antigua",
+     "x": 0.7,
+     "y": 0.5,
+     "size": 230
+    }
+   ]
+  },
+  {
+   "text": "desde sus playas, en días despejados, ves los picos nevados de la montaña costera más alta del mundo.",
+   "stickers": [
+    {
+     "emoji": "🏖️",
+     "at": "playas",
+     "x": 0.28,
+     "y": 0.47,
+     "size": 240
+    },
+    {
+     "emoji": "🏔️",
+     "at": "nevados",
+     "x": 0.72,
+     "y": 0.44,
+     "size": 250
+    }
+   ]
+  },
+  {
+   "text": "en el Caribe colombiano: aquí murió Simón Bolívar y es la puerta al Parque Tayrona.",
+   "stickers": [
+    {
+     "emoji": "🇨🇴",
+     "at": "colombiano",
+     "x": 0.3,
+     "y": 0.45,
+     "size": 230
+    },
+    {
+     "emoji": "🌴",
+     "at": "Tayrona",
+     "x": 0.7,
+     "y": 0.5,
+     "size": 250
+    }
+   ]
+  }
+ ]
+}

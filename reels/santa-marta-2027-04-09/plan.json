@@ -1,0 +1,18 @@
+{
+ "id": "santa-marta-2027-04-09",
+ "kind": "guess",
+ "offer": {
+  "destino": "Santa Marta",
+  "pais": "Colombia",
+  "region": "Colombia",
+  "aerolinea": "JetSMART",
+  "precio": 233990,
+  "escalas": "directo",
+  "ida": "2027-04-09",
+  "vuelta": "2027-04-11",
+  "fechas": "2027-04-09/2027-04-11",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20SMR%20from%20BOG%20on%202027-04-09%20through%202027-04-11&curr=COP&hl=es-419",
+  "sheet_row": 216
+ },
+ "note": "Destino nuevo (primer Reel de Santa Marta). Única oferta de un destino sin Reel: 9–11 abr 2027 (vie–dom, 0 días libres, 3 días), JetSMART directo, $233.990."
+}
