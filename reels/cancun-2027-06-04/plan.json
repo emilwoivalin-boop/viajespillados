@@ -82,5 +82,215 @@
    "#mexico",
    "#quehacerencancun"
   ]
+ },
+ "scenes": {
+  "vuelo": {
+   "stick": null,
+   "pop": null,
+   "ambience": null,
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ]
+  },
+  "llegada": {
+   "stick": {
+    "y": 0.9,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "Cancún",
+      "mood": "laugh"
+     },
+     {
+      "action": "stand",
+      "word": "abraza",
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "sun",
+    "word": "calorcito",
+    "x": 0.17,
+    "y": 0.36,
+    "size": 200
+   },
+   "ambience": "birds"
+  },
+  "dia1": {
+   "stick": {
+    "y": 0.88,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.34
+     },
+     {
+      "action": "point",
+      "word": "banderas",
+      "mood": "wow"
+     },
+     {
+      "action": "wade",
+      "word": "meterte",
+      "x0": 0.2,
+      "x1": 0.12,
+      "y": 0.66,
+      "size": 280,
+      "facing": -1
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "waves"
+  },
+  "dia2": {
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.2,
+      "x1": 0.5,
+      "y": 0.86,
+      "size": 400
+     },
+     {
+      "action": "dive",
+      "word": "tiras",
+      "x0": 0.5,
+      "y": 0.86,
+      "size": 400,
+      "x1": 0.68,
+      "y1": 0.7
+     },
+     {
+      "action": "float",
+      "word": "fresquita",
+      "x0": 0.68,
+      "y": 0.7,
+      "size": 300,
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "birds"
+  },
+  "dia3": {
+   "stick": {
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.38,
+      "x1": 0.55,
+      "y": 0.97,
+      "y1": 0.78,
+      "size": 470,
+      "size1": 270
+     },
+     {
+      "action": "point",
+      "word": "ruinas",
+      "facing": -1,
+      "mood": "wow"
+     },
+     {
+      "action": "photo",
+      "word": "Miguelito",
+      "facing": -1
+     }
+    ]
+   },
+   "pop": {
+    "icon": "pin",
+    "word": "Maya",
+    "x": 0.88,
+    "y": 0.42,
+    "size": 180
+   },
+   "ambience": "birds"
+  },
+  "dia4": {
+   "stick": {
+    "y": 0.88,
+    "size": 430,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.12,
+      "x1": 0.62
+     },
+     {
+      "action": "wave",
+      "word": "ferry",
+      "mood": "laugh"
+     },
+     {
+      "action": "relax",
+      "word": "arena",
+      "x0": 0.55,
+      "y": 0.9,
+      "size": 420,
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": null,
+   "ambience": "waves",
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.3
+    }
+   ]
+  },
+  "dia5": {
+   "stick": {
+    "y": 0.95,
+    "size": 470,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.36
+     },
+     {
+      "action": "point",
+      "word": "tacos",
+      "mood": "wow"
+     },
+     {
+      "action": "eat",
+      "word": "achiote",
+      "mood": "love"
+     }
+    ]
+   },
+   "pop": {
+    "icon": "heart",
+    "word": "cochinita",
+    "x": 0.72,
+    "y": 0.46,
+    "size": 180
+   },
+   "ambience": null
+  }
  }
 }

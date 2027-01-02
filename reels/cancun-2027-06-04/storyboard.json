@@ -44,7 +44,12 @@
    "pops": [],
    "ambience": [],
    "crowd": [],
-   "sfx": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.05
+    }
+   ],
    "steps": false,
    "action_sfx": true
   },
@@ -56,14 +61,43 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.9,
+    "size": 420,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "suitcase",
+      "x0": -0.12,
+      "x1": 0.42
+     },
+     {
+      "action": "celebrate",
+      "word": "Cancún",
+      "mood": "laugh"
+     },
+     {
+      "action": "stand",
+      "word": "abraza",
+      "mood": "love"
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
+   "pops": [
+    {
+     "icon": "sun",
+     "word": "calorcito",
+     "x": 0.17,
+     "y": 0.36,
+     "size": 200
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Arrancamos en Playa Delfines: arena blanquísima, mar turquesa y ojo con las banderas antes de meterte.",
@@ -73,14 +107,39 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.88,
+    "size": 430,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.34
+     },
+     {
+      "action": "point",
+      "word": "banderas",
+      "mood": "wow"
+     },
+     {
+      "action": "wade",
+      "word": "meterte",
+      "x0": 0.2,
+      "x1": 0.12,
+      "y": 0.66,
+      "size": 280,
+      "facing": -1
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
+   "ambience": [
+    "waves"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Al otro día, a un cenote: bajas por la escalera de madera y te tiras a un agua fresquita y transparente.",
@@ -90,14 +149,42 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.2,
+      "x1": 0.5,
+      "y": 0.86,
+      "size": 400
+     },
+     {
+      "action": "dive",
+      "word": "tiras",
+      "x0": 0.5,
+      "y": 0.86,
+      "size": 400,
+      "x1": 0.68,
+      "y1": 0.7
+     },
+     {
+      "action": "float",
+      "word": "fresquita",
+      "x0": 0.68,
+      "y": 0.7,
+      "size": 300,
+      "mood": "love"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Mañanita de historia en el Museo Maya: piezas antiguas y un sendero que te lleva a las ruinas de San Miguelito.",
@@ -107,14 +194,46 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 0.38,
+      "x1": 0.55,
+      "y": 0.97,
+      "y1": 0.78,
+      "size": 470,
+      "size1": 270
+     },
+     {
+      "action": "point",
+      "word": "ruinas",
+      "facing": -1,
+      "mood": "wow"
+     },
+     {
+      "action": "photo",
+      "word": "Miguelito",
+      "facing": -1
+     }
+    ]
    },
-   "pops": [],
-   "ambience": [],
+   "pops": [
+    {
+     "icon": "pin",
+     "word": "Maya",
+     "x": 0.88,
+     "y": 0.42,
+     "size": 180
+    }
+   ],
+   "ambience": [
+    "birds"
+   ],
    "crowd": [],
    "sfx": [],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Lunes festivo allá en Colombia y tú en ferry rumbo a Isla Mujeres, a la arena blanca de Playa Norte.",
@@ -124,14 +243,43 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.88,
+    "size": 430,
+    "facing": -1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": 1.12,
+      "x1": 0.62
+     },
+     {
+      "action": "wave",
+      "word": "ferry",
+      "mood": "laugh"
+     },
+     {
+      "action": "relax",
+      "word": "arena",
+      "x0": 0.55,
+      "y": 0.9,
+      "size": 420,
+      "mood": "love"
+     }
+    ]
    },
    "pops": [],
-   "ambience": [],
+   "ambience": [
+    "waves"
+   ],
    "crowd": [],
-   "sfx": [],
+   "sfx": [
+    {
+     "kind": "engine",
+     "frac": 0.3
+    }
+   ],
    "steps": false,
-   "action_sfx": true
+   "action_sfx": false
   },
   {
    "text": "Antes de volver, al centro: tacos de cochinita pibil, cerdo adobado en achiote, en un puestico del mercado.",
@@ -141,9 +289,36 @@
     "focus": 0.5
    },
    "stick": {
-    "action": "none"
+    "y": 0.95,
+    "size": 470,
+    "facing": 1,
+    "beats": [
+     {
+      "action": "walk",
+      "x0": -0.12,
+      "x1": 0.36
+     },
+     {
+      "action": "point",
+      "word": "tacos",
+      "mood": "wow"
+     },
+     {
+      "action": "eat",
+      "word": "achiote",
+      "mood": "love"
+     }
+    ]
    },
-   "pops": [],
+   "pops": [
+    {
+     "icon": "heart",
+     "word": "cochinita",
+     "x": 0.72,
+     "y": 0.46,
+     "size": 180
+    }
+   ],
    "ambience": [],
    "crowd": [],
    "sfx": [],
