@@ -1,0 +1,190 @@
+{
+ "id": "cancun-2027-06-04",
+ "offer_id": "",
+ "voice": "es-CO-GonzaloNeural",
+ "rate": "+35%",
+ "pad": 0.3,
+ "stick_style": "classic",
+ "caption_margin": 400,
+ "caption_align": 8,
+ "banner": {
+  "logo": false
+ },
+ "scenes": [
+  {
+   "text": "¿Y si este puente festivo lo pasas nadando en un cenote de agua cristalina? Viernes 4 de junio. Llegas al aeropuerto El Dorado. ¡Agarra la maleta, que nos vamos pa' Centroamérica!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-day.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.2,
+    "x1": 0.5,
+    "y": 0.97,
+    "y1": 0.68,
+    "size": 520,
+    "size1": 260
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  },
+  {
+   "text": "Audífonos puestos y la ventanilla abierta: una escala, y abajo la selva verde se choca con un mar turquesa.",
+   "media": {
+    "type": "file",
+    "path": "reels/cancun-2027-06-04/img/vuelo.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Redoble de tambores… ¡Cancún, justo pa'l puente festivo! Sales del aeropuerto y el calorcito caribeño te abraza.",
+   "media": {
+    "type": "file",
+    "path": "reels/cancun-2027-06-04/img/llegada.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Arrancamos en Playa Delfines: arena blanquísima, mar turquesa y ojo con las banderas antes de meterte.",
+   "media": {
+    "type": "file",
+    "path": "reels/cancun-2027-06-04/img/dia1.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Al otro día, a un cenote: bajas por la escalera de madera y te tiras a un agua fresquita y transparente.",
+   "media": {
+    "type": "file",
+    "path": "reels/cancun-2027-06-04/img/dia2.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Mañanita de historia en el Museo Maya: piezas antiguas y un sendero que te lleva a las ruinas de San Miguelito.",
+   "media": {
+    "type": "file",
+    "path": "reels/cancun-2027-06-04/img/dia3.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Lunes festivo allá en Colombia y tú en ferry rumbo a Isla Mujeres, a la arena blanca de Playa Norte.",
+   "media": {
+    "type": "file",
+    "path": "reels/cancun-2027-06-04/img/dia4.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "Antes de volver, al centro: tacos de cochinita pibil, cerdo adobado en achiote, en un puestico del mercado.",
+   "media": {
+    "type": "file",
+    "path": "reels/cancun-2027-06-04/img/dia5.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "none"
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": [],
+   "sfx": [],
+   "steps": false,
+   "action_sfx": true
+  },
+  {
+   "text": "El domingo aterrizas en Bogotá, feliz y descansado. ¡Y solo pediste cuatro días libres!",
+   "media": {
+    "type": "file",
+    "path": "reels/common/eldorado-night.jpg",
+    "focus": 0.5
+   },
+   "stick": {
+    "action": "suitcase",
+    "x0": 0.5,
+    "x1": 0.75,
+    "y": 0.68,
+    "y1": 0.97,
+    "size": 260,
+    "size1": 520
+   },
+   "pops": [],
+   "ambience": [],
+   "crowd": []
+  }
+ ],
+ "end": {
+  "text": "Y ahora el dato que importa: ida y vuelta con Viva, por 961 mil pesos. Esta y más ofertas en viajespillados punto com.",
+  "title": "10 días en Cancún",
+  "kicker": "",
+  "airline": "Viva · 1 escala",
+  "price": "$961.189",
+  "detail": "ida y vuelta · 4 jun – 13 jun",
+  "cta": "viajespillados.com",
+  "small": "Mira esta oferta y muchas más · link en la bio",
+  "media": {
+   "type": "file",
+   "path": "reels/cancun-2027-06-04/img/dia1.jpg",
+   "focus": 0.5
+  }
+ },
+ "caption": "10 días en Cancún desde Bogotá ✈️ Puente festivo en Cancún. Báñate en las playas de la Zona Hotelera, nada en un cenote de la Riviera Maya y visita Tulum o Isla Mujeres. Ida y vuelta con Viva desde $961.189 (4 jun – 13 jun). Mira la oferta en viajespillados.com – link en la bio.\n\n#viajespillados #vuelosbaratos #vuelosdesdebogota #cancun #ofertasdevuelos"
+}

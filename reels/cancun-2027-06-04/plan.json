@@ -1,0 +1,86 @@
+{
+ "id": "cancun-2027-06-04",
+ "kind": "plan",
+ "offer": {
+  "destino": "Cancún",
+  "pais": "México",
+  "region": "Norteamérica",
+  "aerolinea": "Viva",
+  "precio": 961189,
+  "escalas": "1 escala",
+  "ida": "2027-06-04",
+  "vuelta": "2027-06-13",
+  "link": "https://www.google.com/travel/flights?q=Flights%20to%20CUN%20from%20BOG%20on%202027-06-04%20through%202027-06-13&curr=COP&hl=es-419",
+  "sheet_row": 171,
+  "escala_larga": ""
+ },
+ "note": "No quedan destinos nuevos con oferta. Con Reel hace 30+ días, el más antiguo con oferta sin usar es Cancún (último Reel 25 nov, hace 38 días; Atenas no tiene ofertas, São Paulo y Buenos Aires solo ofertas ya usadas). Única oferta sin Reel: 4–13 jun (vie–dom, 10 días). Price log: score 5 − 1 (sale en 153 días) − 2 (5 días libres) − 1 (10 días) = 1; 26% bajo el mínimo usual. Viva 1 escala (Ciudad de México), ~10 h. Ocasión: puente festivo del Sagrado Corazón (lun 7 jun). Sin compañera de viaje.",
+ "teaser": null,
+ "hora_salida": null,
+ "hook": "¿Y si este puente festivo lo pasas nadando en un cenote de agua cristalina?",
+ "buddy": false,
+ "ocasion": {
+  "nombre": "Puente festivo del Sagrado Corazón (Colombia)",
+  "fechas": "sáb 5 – lun 7 jun 2027",
+  "fuente": "fecha fija (festivo colombiano, Price log pestaña Holidays)"
+ },
+ "que_hacer": "Puente festivo en Cancún. Báñate en las playas de la Zona Hotelera, nada en un cenote de la Riviera Maya y visita Tulum o Isla Mujeres.",
+ "end_image": "dia1",
+ "lines": {
+  "vuelo": "Audífonos puestos y la ventanilla abierta: una escala, y abajo la selva verde se choca con un mar turquesa.",
+  "llegada": "Redoble de tambores… ¡Cancún, justo pa'l puente festivo! Sales del aeropuerto y el calorcito caribeño te abraza.",
+  "dia1": "Arrancamos en Playa Delfines: arena blanquísima, mar turquesa y ojo con las banderas antes de meterte.",
+  "dia2": "Al otro día, a un cenote: bajas por la escalera de madera y te tiras a un agua fresquita y transparente.",
+  "dia3": "Mañanita de historia en el Museo Maya: piezas antiguas y un sendero que te lleva a las ruinas de San Miguelito.",
+  "dia4": "Lunes festivo allá en Colombia y tú en ferry rumbo a Isla Mujeres, a la arena blanca de Playa Norte.",
+  "dia5": "Antes de volver, al centro: tacos de cochinita pibil, cerdo adobado en achiote, en un puestico del mercado."
+ },
+ "prompts": {
+  "vuelo": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. View from high above fluffy white clouds with a small white airplane flying, and far below a generic tropical coastline: flat green jungle meeting a long strip of white sand and a bright turquoise sea, no city, no buildings, no landmarks. Calm light-blue sky in the top third.",
+  "llegada": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Outside a modern, simple tropical airport terminal building with a big curved white roof and glass front, tall coconut palm trees and low green jungle plants around it, bright sunny blue sky, calm top third. In the lower third a wide, completely empty light-grey sidewalk across the whole picture.",
+  "dia1": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A wide open Caribbean beach with very white sand and bright turquoise sea with gentle waves, a tall wooden lifeguard tower with a small red flag and a small yellow flag on poles, a few green dunes with low plants, a row of tall white hotel buildings tiny in the far distance, sunny day, calm blue sky in the top third. A wide, completely empty stretch of white sand across the lower third.",
+  "dia2": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Inside a round open cenote: a big circular opening in the limestone rock above with hanging green vines and tree roots, sunlight beams falling into a deep pool of clear turquoise water, a simple wooden staircase and small wooden platform at the water's edge, calm top third with the round opening showing blue sky. In the lower third a wide, completely empty wooden platform at the water's edge across the picture.",
+  "dia3": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. Small ancient Maya stone ruins: a low stepped grey stone pyramid platform and a few small stone temple buildings among green tropical trees, a narrow jungle path of pale stones leading to them, a modern white museum building with glass walls partly visible at the side, sunny morning, calm blue sky in the top third. The stone path is clearly visible and empty in the lower third.",
+  "dia4": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A white ferry boat sailing on bright turquoise Caribbean water towards a small flat island with a long beach of very white sand, coconut palms and a few small colourful low buildings, shallow clear water near the shore, sunny day, calm blue sky in the top third. In the lower third a wide, completely empty stretch of white sand and very shallow water across the picture.",
+  "dia5": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. A colourful Mexican market food stall under a simple red and yellow awning, a wooden counter with a plate of three soft tacos filled with orange shredded pork and pink pickled onions, a clay pot and limes, papel picado style plain coloured paper flags without any letters, warm afternoon light, calm sky in the top third. In the lower third a wide, completely empty tiled floor in front of the counter across the picture.",
+  "cover": "Very simple flat cartoon illustration, clean bold black outlines, flat bright colors, minimal detail, no gradients, children's book style. Empty scenery only: no people, no human figures, no stick figures, no silhouettes, no characters, no text, no letters, vertical 9:16. ONE single continuous picture, one panel only, no split, no frames, no borders, no repeated parts. The most iconic colourful view of a Caribbean beach in Mexico: very white sand, bright turquoise sea in several shades, a few leaning coconut palms, a small Maya stone temple on a low cliff at one side above the sea, bright daylight. The middle of the picture is calm open blue sky. An empty white sand beach in the bottom fifth."
+ },
+ "caption_es": {
+  "hook": "¿Cancún en 5 planes, de la playa al cenote? Pilla este plan pa'l puente, parce.",
+  "intro": "Una franja de arena blanca entre el mar Caribe y una laguna enorme.",
+  "pais": "México",
+  "dias": [
+   {
+    "titulo": "Playa Delfines",
+    "texto": "camina esta playa abierta y revisa las banderas antes de meterte al mar."
+   },
+   {
+    "titulo": "Un cenote",
+    "texto": "nada en el agua fresca y transparente de un cenote de la Riviera Maya."
+   },
+   {
+    "titulo": "Museo Maya",
+    "texto": "mira las piezas mayas y sigue el sendero hasta las ruinas de San Miguelito."
+   },
+   {
+    "titulo": "Isla Mujeres",
+    "texto": "toma el ferry y pasa el día en la arena blanca de Playa Norte."
+   },
+   {
+    "titulo": "Sabores del centro",
+    "texto": "busca cochinita pibil en un puesto del mercado o un restaurantico."
+   }
+  ],
+  "bonus": "De noche, a Punta Cancún: bares y discotecas en la curva más movida de la Zona Hotelera.",
+  "dato": "desde el Museo Maya de Cancún sale un sendero que te lleva directo a un asentamiento prehispánico",
+  "epoca": "enero, febrero, abril y mayo",
+  "para": "te gustan la playa, los resorts y salir de noche",
+  "no_para": "quieres un pueblito costero tranquilo y no te gustan los hoteles grandes ni la rumba",
+  "versus": "Roatán",
+  "hashtags": [
+   "#cancun",
+   "#mexico",
+   "#quehacerencancun"
+  ]
+ }
+}
